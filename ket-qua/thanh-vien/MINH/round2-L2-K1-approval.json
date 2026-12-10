@@ -1,6 +1,6 @@
 {
   "stage": "round2_L2_K1",
-  "status": "reviewed_waiting_MINH_approval",
+  "status": "applied_exported_ready_for_K2",
   "task_id": 45,
   "job_id": 44,
   "assigned_reviewer": "MINH",
@@ -10,9 +10,9 @@
   "source_sha256_bytes": "3e03f85b587490d7476f9b753bf43d7b731b083992113eb6f47eca13d6473ce9",
   "source_sha256_normalized_LF": "a08c70070a43543d57225d50c7df28e95b9b762cf31a47ccc178696eb38c4632",
   "current_cuboids": 65,
-  "annotation_mutations_this_review": 0,
-  "official_K1_snapshot_exported": false,
-  "ready_for_K2": false,
+  "annotation_mutations_this_review": 7,
+  "official_K1_snapshot_exported": true,
+  "ready_for_K2": true,
   "quality_passed": false,
   "groups": [
     {
@@ -29,8 +29,8 @@
         7421,
         7437
       ],
-      "approved": false,
-      "applied": false,
+      "approved": true,
+      "applied": true,
       "geometry_changes": false,
       "cases": [
         {
@@ -68,7 +68,8 @@
           "frame": "s05f19",
           "reason": "Car đen bị cây/cột và dải cây che trên các góc bên; còn phần thân xe nhận diện được."
         }
-      ]
+      ],
+      "approval_source": "Explicit MINH approval: Tôi duyệt O7 in this chat"
     }
   ],
   "held_cases": [
@@ -116,5 +117,7 @@
       63.7
     ],
     "decision": "Do not add: observed vehicle cluster is beyond 50 m; ROI is not an exact center measurement"
-  }
+  },
+  "export": "ket-qua/snapshots/r2_L2_K1.csv",
+  "provenance": "ket-qua/thanh-vien/MINH/round2-L2-K1-provenance.json"
 }

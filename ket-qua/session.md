@@ -1,3 +1,5 @@
+> K1 L2 vòng2 đã bàn giao: MINH duyệt O7, đã lưu task45/job44 và xuất snapshots/r2_L2_K1.csv thật,65hộp/6frame. Chỉ đổi occluded7ID7379/7395/7413/7417/7419/7421/7437; readback xác nhận hình học/lớp/ID và mọi trường khác không đổi. Audit MINH có7E8 lượt2; VAN nhận K2L2 theo thanh-vien/MINH/round2-L2-K1-handoff.md sau khi bàn giao K1L1. Root kết thúc sửa task45; các ca khuất/chưa rõ giữ choK2, chưa ký đạt/Release.
+
 > K1 L2 vòng2: AI hỗ trợ MINH đã rà65hộp/6frame, API khớp bảnT của VU. Đề nghị bật occluded7ID:7379/7395/7413/7417/7419/7421/7437; chờ MINH duyệt tại thanh-vien/MINH/round2-L2-K1-review.md. Chưa sửa task45/job44, chưa xuất K1 cuối, VAN chưa nhận K2L2. Các ca khuất/không rõ lớp giữ riêng; không ký đạt. VAN kiểm K1L1/task43, VU có thể kiểm K1L3/task44 song song.
 
 > Vòng2L1 T đã hoàn tất sau MINH duyệtD/G/O:57→51hộp,xóa6ID7191/7194/7227/7229/7233/7257;căn7448 z=-0.82785,h=1.9043;occluded7201/7271/7272=1. APIreadback đúng thay đổi,không sửaL2/L3; xuất snapshots/r2_L1_T.csv thật. VAN nhận K1 task43/job42 theo MINH/round2-L1-T-handoff.md sau fetch. Root đã kết thúc thao tác task43. Các ca còn phân xử và9cờscript giữ rõ,không ký đạt hoặcRelease.
