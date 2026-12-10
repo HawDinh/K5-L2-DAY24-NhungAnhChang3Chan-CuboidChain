@@ -1,3 +1,5 @@
+> Cập nhật nộp trước: đã đủ snapshot T/K1 của ba phần và gom 5 lỗi có mã vào audit_log_r1.csv. Đã chạy script_eval_r1.json trên 6 snapshot: 45 cờ, khớp 1/5 lỗi, recall 0,20 và precision tối thiểu 0,022. Audit chưa đầy đủ, số này không phải hiệu quả toàn vòng hay Gold. Tám sự kiện xóa L2 chưa có mã lỗi nằm riêng trong nhật ký VAN. Báo cáo trước đây dưới đây giữ làm lịch sử.
+
 # Báo cáo Sprint Script (Giai đoạn trước kiểm K1/K2) · NhungAnhChang3Chan
 
 - **Công cụ chính:** [ket-qua/checks.py](checks.py) (tổng cộng **6 luật**: 3 starter + 3 luật đóng góp từ 3 thành viên).

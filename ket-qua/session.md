@@ -1,3 +1,5 @@
+> Cập nhật nộp trước 11/12/2026: tích hợp VU K1 L1 (55 hộp), VAN K1 L2 (62 hộp, b423110 xác nhận giữ xóa), VU K2 L3 (94 hộp, rà AI có giới hạn), và MINH K2 L2 (62 hộp đọc server, không sửa thêm). PDF hiện tại: bao-cao-nop-truoc.pdf. Còn thiếu K2 L1, r0 L3, vòng2 và QC5/Gold; HOLD. Thông tin trạng thái cũ bên dưới không thay thế cập nhật này.
+
 > Trạng thái mới nhất 10/12/2026: MINH chọn làm tiếp trên máy MINH. VU kiểm K1 L1 task43/job42; VAN kiểm K1 L2 task45/job44 (bản sao 70 hộp/42 ảnh). MINH đã xuất K1 L3 task44/job43: 94 hộp, ba sửa đổi đã duyệt, hai lỗi E1/E8 đã xác minh. Snapshot `r1_L3_K1.csv`, audit riêng MINH và provenance giữ nguồn AI hỗ trợ. Chờ VU K2 L3, VAN K2 L1 và VAN bàn giao K1 L2 cho MINH K2. Các mô tả chờ K1 L3 online hoặc L2 trên máy VU phía dưới là lịch sử; task online chưa đổi. Chuyển bản sao là ngoại lệ RULES.md, chưa có xác nhận coach. Chưa hoàn tất vòng1 hoặc Release.
 
 # Session Day 24 · NhungAnhChang3Chan

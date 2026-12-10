@@ -1,0 +1,15 @@
+{
+  "stage": "r1_L2_K2",
+  "task_id": 45,
+  "job_id": 44,
+  "exported_at_utc": "2026-12-10T17:00:44.676937+00:00",
+  "cuboids": 62,
+  "reviewer": "MINH with AI assistance",
+  "review_scope": "expedited structural/server consistency check and overview of source camera/BEV montages; no per-object geometric measurement",
+  "changes": 0,
+  "new_verified_errors": 0,
+  "quality_passed": false,
+  "scope_check_passed": true,
+  "pending": "MINH confirmed keeping the six VAN deletions in the VAN chat (b423110); geometric classification and E5 review remain incomplete, not a pending user deletion decision",
+  "snapshot_sha256": "427e0d72f9bce971117a3f5fb4442ba1c1db904f69f6220c6e81a66cd0815726"
+}
