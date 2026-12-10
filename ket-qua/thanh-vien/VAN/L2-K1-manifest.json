@@ -20,5 +20,20 @@
   "retained_shapes_exactly_unchanged": true,
   "human_confirmation": "VAN requested deletion of six candidates; no per-box geometric measurement provided",
   "official_original_task_updated": false,
-  "K2_performed": false
+  "K2_performed": false,
+  "minh_disposition_confirmation": {
+    "source": "User relayed in this chat",
+    "quote": "minh chốt xóa như văn",
+    "source_ids": [
+      4729,
+      4778,
+      4798,
+      4824,
+      4836,
+      4837
+    ],
+    "decision": "keep deleted",
+    "geometric_measurements_provided": false
+  },
+  "pending_deletion_decisions": []
 }

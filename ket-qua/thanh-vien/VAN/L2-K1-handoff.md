@@ -18,9 +18,9 @@ chưa đo lại đáy/tâm/kích thước hay xác nhận không còn E5/E8.
   không có số đo hoặc kết luận riêng cho từng cờ E2/E3/E7.
 - AI xóa thêm 4830 và 4831 theo phạm vi tâm ngang ≤50 m của guideline.
   Số đo từ bản T và lý do từng ca nằm trong `L2-K1-decisions.csv`.
-- Không tự kết luận các cờ là lỗi hình học đã xác minh. Minh cần quyết định
-  việc giữ xóa hay khôi phục 6 ca trên sau khi kiểm camera và Side/Front.
-  Riêng 4837 cần kiểm lớp Truck và chiều rộng gần 4 m trước khi khôi phục/sửa.
+- Minh đã chốt qua người dùng trong chat: **“minh chốt xóa như văn”**.
+  Giữ quyết định xóa 6 ca trên; không còn chờ Minh quyết định xóa/khôi phục.
+  Xác nhận này là quyết định xử lý, chưa cung cấp số đo chứng minh cờ hình học.
 
 ## Lưu và xuất
 
@@ -38,11 +38,10 @@ Bản sao trước sửa nằm trong `local/L2-before-K1.json` của worktree.
   precision/recall hoặc thống kê lỗi đã xác minh. Minh cần phân xử và phân loại
   trước khi ghép vào audit tổng có yêu cầu mã E1–E8.
 
-## Phần Minh cần quyết định ở K2 L2
+## Phần còn lại ở K2 L2
 
-1. Kiểm lại 4778, 4824, 4836 (cờ đáy), 4837 (Truck rộng gần 4 m),
-   4729, 4798 (cờ tâm), hiện đã xóa theo Văn. Nếu vật đủ điều kiện gán nhãn,
-   khôi phục hoặc vẽ lại thay vì coi xóa là sửa được lỗi hình học.
+1. Quyết định xóa 4778, 4824, 4836, 4837, 4729, 4798 đã được Minh chốt như Văn.
+   Không dùng quyết định xóa làm bằng chứng đo xác minh E2/E3/E7.
 2. Rà chi tiết đủ 6 frame, nhất là E5 sau xóa và ngưỡng che khuất R-NAC-01.
 3. Ghi rõ ngoại lệ dùng bản local; task gốc của Vũ chưa thay đổi.
 
