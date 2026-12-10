@@ -1,0 +1,9 @@
+frame,source_id,local_id,candidate,action,decision_by,evidence,human_geometric_verification
+s01f44,4729,7391,E7,delete,VAN via chat,"VAN user decision in chat: bỏ toàn bộ (six named candidates); deletion confirmed, original geometric flag not independently verified",not claimed
+s01f44,4830,7396,OUT_OF_SCOPE,delete,AI applies guideline,horizontal_radius=59.646943m; guideline scope <=50m,not claimed
+s03f36,4831,7408,OUT_OF_SCOPE,delete,AI applies guideline,horizontal_radius=65.548749m; guideline scope <=50m,not claimed
+s03f50,4778,7415,E2,delete,VAN via chat,"VAN user decision in chat: bỏ toàn bộ (six named candidates); deletion confirmed, original geometric flag not independently verified",not claimed
+s04f38,4798,7430,E7,delete,VAN via chat,"VAN user decision in chat: bỏ toàn bộ (six named candidates); deletion confirmed, original geometric flag not independently verified",not claimed
+s05f19,4824,7442,E2,delete,VAN via chat,"VAN user decision in chat: bỏ toàn bộ (six named candidates); deletion confirmed, original geometric flag not independently verified",not claimed
+s05f19,4836,7443,E2,delete,VAN via chat,"VAN user decision in chat: bỏ toàn bộ (six named candidates); deletion confirmed, original geometric flag not independently verified",not claimed
+s05f19,4837,7444,E3,delete,VAN via chat,"VAN user decision in chat: bỏ toàn bộ (six named candidates); deletion confirmed, original geometric flag not independently verified",not claimed
