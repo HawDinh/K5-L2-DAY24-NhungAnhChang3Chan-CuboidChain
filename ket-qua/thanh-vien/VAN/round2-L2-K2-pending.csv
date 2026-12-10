@@ -1,0 +1,9 @@
+round,lat,frame,box_id,reviewer,luot,action,AI_observation,VAN_new_confirmation,next_decider
+2,L2,s01f44,7377,VAN,3,retain_pending,Occlusion threshold remains uncertain; retain occluded0,none received,MINH
+2,L2,s01f44,7385,VAN,3,retain_pending,Cyclist vs vegetation/post ambiguous; no deletion evidence,none received,MINH
+2,L2,s01f44,7386,VAN,3,retain_pending,Cyclist behind tree; no conclusive presence/class adjudication,none received,MINH
+2,L2,s01f44,7392,VAN,3,retain_pending,Riding vs standing/pushing bicycle unclear; retain Cyclist pending Minh,none received,MINH
+2,L2,s01f44,7395,VAN,3,retain_pending,Cargo vs passenger van unclear; retain Truck and occluded1,none received,MINH
+2,L2,s01f44,7451,VAN,3,retain_pending,E7 candidate; partial visible return does not establish center offset; retain geometry/occluded1,none received,MINH
+2,L2,s05f19,7452,VAN,3,retain_pending,E2 candidate; no reliable local ground directly under object; retain geometry/occluded1,none received,MINH
+2,L2,s05f19,7453,VAN,3,retain_pending,"Truck length11.9724m,width2.8m; front real but rear hidden; retain geometry, no full-length measurement asserted",none received,MINH
