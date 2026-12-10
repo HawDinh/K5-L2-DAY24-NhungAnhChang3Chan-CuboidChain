@@ -1,0 +1,75 @@
+{
+  "confirmation": "User relayed VAN image decisions: add, add, do not label, add, do not label",
+  "date": "2026-12-11",
+  "added": [
+    {
+      "case": 1,
+      "frame": "s01f15",
+      "camera": "cam03",
+      "label": "Bus",
+      "x": 5.17,
+      "y": -28.45,
+      "z": -0.35,
+      "l": 10.2,
+      "w": 2.65,
+      "h": 3.25,
+      "yaw": 4.71238898038469,
+      "occluded": true,
+      "note": "Rear and roof supported by camera/LiDAR; length initially estimated by AI due to hidden front. VAN reviewed the projected cuboid image and explicitly approved retaining 10.2 m on 2026-12-11; length decision closed.",
+      "lidar_points_inside": 355,
+      "distance": 28.9159367823351,
+      "local_id": 7445,
+      "length_confirmation": {
+        "reviewer": "VAN",
+        "date": "2026-12-11",
+        "source": "Explicit user message in this chat after viewing projected cuboid image",
+        "decision": "keep length",
+        "length_m": 10.2,
+        "quote": "Văn chốt giữ chiều dài Bus #7445 là 10,2 m",
+        "scope": "Disposition approved; does not assert a new full-body measurement or full K2 signoff"
+      }
+    },
+    {
+      "case": 2,
+      "frame": "s02f23",
+      "camera": "cam07",
+      "label": "Pedestrian",
+      "x": -11.729362755987635,
+      "y": -13.915119388651503,
+      "z": -0.5806552348090327,
+      "l": 0.8,
+      "w": 0.7,
+      "h": 2.1,
+      "yaw": 1.5707963267948966,
+      "occluded": false,
+      "note": "Black-clothed pedestrian selected by VAN; size and heading estimated from camera and local LiDAR.",
+      "lidar_points_inside": 109,
+      "distance": 18.199134547059508,
+      "local_id": 7446
+    },
+    {
+      "case": 4,
+      "frame": "s04f52",
+      "camera": "cam03",
+      "label": "Cyclist",
+      "x": -5.13,
+      "y": -30.2,
+      "z": -0.93,
+      "l": 2.05,
+      "w": 0.85,
+      "h": 1.8,
+      "yaw": 4.71238898038469,
+      "occluded": false,
+      "note": "One cuboid includes motorbike and rider; local road and visible returns used for fit.",
+      "lidar_points_inside": 53,
+      "distance": 30.632611707133297,
+      "local_id": 7447
+    }
+  ],
+  "not_label_cases": [
+    3,
+    5
+  ],
+  "human_scope": "Object presence and add/no-label decisions; VAN additionally approved Bus 7445 length 10.2m after image review; other numeric geometry estimated by AI",
+  "remaining_geometry_uncertainty": "Bus front remains occluded and initial length was estimated; retention of 10.2m is approved by VAN, no pending length decision"
+}

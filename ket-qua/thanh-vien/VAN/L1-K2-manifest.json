@@ -6,8 +6,8 @@
   "K1_published_commit": "de8d8ed",
   "input_snapshot_sha256": "fc3cad35cdcafa42cff6e4efa2421b5ccf2156de11a2c4ad1ffdc484a30ad537",
   "input_snapshot_normalized_lf_sha256": "cfc02ed95f899a19a0c2495cddaf432d1e6780a4e8693a27bbfe476824e56121",
-  "output_snapshot_sha256": "6cf7b3007577d0cc1b46ddacbbb4a4104049200f09eccfc8ac92437040b8086b",
-  "count": 51,
+  "output_snapshot_sha256": "be41bb15cb1726463f832af2e2e79336f868e8c7d3a7a4567d2c768bc571caf2",
+  "count": 54,
   "frames": [
     "s01f15",
     "s02f23",
@@ -16,8 +16,8 @@
     "s05f32",
     "s05f59"
   ],
-  "annotation_changes": 4,
-  "export_method": "CVAT SDK DELETE; server readback verified exact four deletions and 51 remaining shapes unchanged; actual saved annotations exported",
+  "annotation_changes": 7,
+  "export_method": "CVAT SDK DELETE/CREATE; readback verified 4 deletions, 3 additions, all 51 retained shapes unchanged; actual saved annotations exported",
   "AI_visual_review": "6 existing montages / 42 camera views / 6 BEV; 12 candidate BEV and longitudinal side crops",
   "visual_assets_version": "existing author T montages; exclude IDs 7230,7246,7277 already deleted by K1; candidate geometry unchanged from K1",
   "VAN_confirmed_cases": [
@@ -37,7 +37,7 @@
   "pending_flag_rows": 0,
   "pending_box_count": 0,
   "full_K2_quality_signoff": false,
-  "audit": "12 disposition-only action rows; no verified E1-E8 classification asserted",
+  "audit": "12 disposition-only rows plus 3 E5 confirmed-object additions with AI geometry; keep these evidence types separate",
   "other_tasks_modified": false,
   "deleted_ids": [
     7189,
@@ -55,5 +55,20 @@
     7250,
     7280
   ],
-  "remaining_pending": "E5 candidates and full-quality review remain unresolved"
+  "remaining_pending": "No pending decisions for the five E5 image groups or Bus 7445 length; full K2 quality signoff not claimed",
+  "added_ids": [
+    7445,
+    7446,
+    7447
+  ],
+  "E5_decisions_complete": true,
+  "bus_7445_length_confirmation": {
+    "reviewer": "VAN",
+    "date": "2026-12-11",
+    "source": "Explicit user message in this chat after viewing projected cuboid image",
+    "decision": "keep length",
+    "length_m": 10.2,
+    "quote": "Văn chốt giữ chiều dài Bus #7445 là 10,2 m",
+    "scope": "Disposition approved; does not assert a new full-body measurement or full K2 signoff"
+  }
 }
