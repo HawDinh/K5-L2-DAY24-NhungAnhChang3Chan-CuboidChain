@@ -1,0 +1,11 @@
+round,lat,frame,box_id,assigned_author,observed_by,stage,action,changed,new_vu_case_confirmation,note
+2,L2,s01f44,,VU,AI,T,overview_review,no,not_received,Đã mở frame trên task45/job44; camera cam01/cam03/cam05 và toàn cảnh LiDAR; 21 hộp; rà nhanh không chứng nhận từng hộp
+2,L2,s02f54,,VU,AI,T,overview_review,no,not_received,Đã mở frame trên task45/job44; camera cam01/cam03/cam05 và toàn cảnh LiDAR; 7 hộp; chưa quét E5 đầy đủ
+2,L2,s03f36,,VU,AI,T,overview_review,no,not_received,Đã mở frame trên task45/job44; camera cam01/cam03/cam05 và toàn cảnh LiDAR; 4 hộp; giữ bản POST_REVIEW
+2,L2,s03f50,,VU,AI,T,overview_review,no,not_received,Đã mở frame trên task45/job44; camera cam01/cam03/cam05 và toàn cảnh LiDAR; 10 hộp; chưa có căn cứ sửa thêm
+2,L2,s04f38,,VU,AI,T,overview_review,no,not_received,Đã mở frame trên task45/job44; camera cam01/cam03/cam05 và toàn cảnh LiDAR; 12 hộp; giữ bản POST_REVIEW
+2,L2,s05f19,,VU,AI,T,overview_review,no,not_received,Đã mở frame trên task45/job44; camera cam01/cam03/cam05 và toàn cảnh LiDAR; 11 hộp; rà riêng Truck7453
+2,L2,s01f44,7451,VU,AI,T,retain_pending_geometry,no,not_received,Khôi phục theo MINH đã duyệt trước lượt này; Car thật ở cam03/cam01; 51 điểm; occluded=1; cờ E7 chưa xác minh; không tự dời tâm
+2,L2,s05f19,7452,VU,AI,T,retain_pending_ground,no,not_received,Khôi phục theo MINH đã duyệt trước lượt này; Car trắng sau cây ở cam09/cam08; 236 điểm; occluded=1; chưa dịch z theo R_DAY
+2,L2,s05f19,7453,VU,AI,T,retain_pending_length,no,not_received,Khôi phục theo MINH đã duyệt trước lượt này; Truck thật cam05/cam09/cam08; 226 điểm; W=2.8 và tâm mới giữ nguyên; L=11.972394219222522 còn thiếu căn cứ phần khuất
+2,L2,,,VU,AI,T,save_and_export,no,not_received,Đã Save trên job44 rồi đọc toàn bộ nhãn server và xuất r2_L2_T.csv 65 hộp; không import K1/K2 cũ; không thêm lỗi kiểm chéo chưa diễn ra
