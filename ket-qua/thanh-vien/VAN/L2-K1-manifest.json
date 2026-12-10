@@ -1,0 +1,24 @@
+{
+  "task_id": 45,
+  "job_id": 44,
+  "review_mode": "expedited AI-assisted local K1; limited visual review",
+  "source_sha256": "ddbc69e0d092a63d39d06d61d8752481e57459b75b78ba0d8247c6f435417720",
+  "snapshot_sha256": "427e0d72f9bce971117a3f5fb4442ba1c1db904f69f6220c6e81a66cd0815726",
+  "before": 70,
+  "after": 62,
+  "deleted_source_ids": [
+    4729,
+    4778,
+    4798,
+    4824,
+    4830,
+    4831,
+    4836,
+    4837
+  ],
+  "save_method": "CVAT SDK annotation DELETE; server readback verifies saved state",
+  "retained_shapes_exactly_unchanged": true,
+  "human_confirmation": "VAN requested deletion of six candidates; no per-box geometric measurement provided",
+  "official_original_task_updated": false,
+  "K2_performed": false
+}
