@@ -128,11 +128,30 @@ Không coi việc starter mở được là đã kết nối CVAT thành công.
 
 Kết quả chuẩn bị trên máy hiện tại: đã tạo `.venv` với Python 3.11.7, cài numpy,
 matplotlib và cvat-sdk 2.83.0. `check_setup.py` chạy không có tham số đã mở được
-các lệnh starter; `pip check` không phát hiện xung đột phụ thuộc. Chưa xác minh
-đăng nhập CVAT hoặc dữ liệu VF của buổi lab24.
+các lệnh starter; `pip check` không phát hiện xung đột phụ thuộc. Đã kiểm tra
+cấu trúc dữ liệu VF như bên dưới; chưa xác minh đăng nhập CVAT.
+
+**Cập nhật dữ liệu coach chỉ định:** gói trên máy MINH nằm ở
+`C:\Users\ADMIN\Downloads\Data-VF`, nhưng thư mục gốc dùng cho `--data-vf` là
+**`C:\Users\ADMIN\Downloads\Data-VF\Data-VF`** vì có thêm một cấp lồng.
+Chọn thư mục chứa trực tiếp `sequence_01` đến `sequence_05`, không chọn thư mục ngoài.
+Đã chạy `check_setup.py --data-vf` đạt trên đường dẫn này. Có 300 BIN, không có
+BIN rỗng hoặc sai bội số 16 byte; mỗi sequence có 7 thư mục camera và 420 tệp
+camera. Đây là kiểm tra cấu trúc, chưa xác nhận nội dung hay việc khớp camera–LiDAR.
+
+Máy MINH đã có cấu hình trong `local/data-vf.ps1` (Git bỏ qua). Nạp biến đường
+dẫn cho terminal hiện tại rồi truyền vào các lệnh lab:
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 check_setup.py --cvat-url http://localhost:8080 --cvat-user TEN_DANG_NHAP --data-vf "DUONG_DAN_DATA_VF"
+. .\local\data-vf.ps1
+.\.venv\Scripts\python.exe -X utf8 check_setup.py --data-vf "$env:DATA_VF"
+```
+
+Máy VU và VAN đặt `$env:DATA_VF` theo thư mục gốc thật trên máy mình. Dùng đúng
+gói coach cấp và cùng danh sách frame; không sao chép dữ liệu vào fork Public.
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 check_setup.py --cvat-url http://localhost:8080 --cvat-user TEN_DANG_NHAP --data-vf "$env:DATA_VF"
 ```
 
 Mật khẩu nhập tương tác trong terminal riêng. Sau khi nhận danh sách thật, MINH
