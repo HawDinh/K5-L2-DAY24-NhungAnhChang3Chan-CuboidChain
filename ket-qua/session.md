@@ -1,6 +1,6 @@
 # Session Day 24 · NhungAnhChang3Chan
 
-Trạng thái: đã chốt frame và lịch hai vòng ngày 10/12/2026; đã tạo task L1 và nạp pre-label, chưa kiểm/sửa nhãn bằng người.
+Trạng thái: đã có snapshot tác giả L1/L2/L3 (58/70/94 hộp); đang rà ngoại tuyến và chờ hoàn tất các lượt kiểm chéo trực tiếp. Xem [kết quả rà và bước tiếp theo](REVIEW_NEXT_STEPS.md).
 
 - Level: L2
 - Thành viên theo thứ tự session.py: MINH, VU, VAN
@@ -24,7 +24,7 @@ Trạng thái: đã chốt frame và lịch hai vòng ngày 10/12/2026; đã t�
 
 ## Nhận bàn giao từ VU và VAN
 
-Đã fetch và ghép nhánh VU đến `2d4b2c7` (gồm `52f8308`), VAN đến `91a6b79`.
+Đã nhận L1 T tại `1eed1a1`; fetch và ghép VU đến `fd434ee`, VAN đến `24ce0b0`, MINH đến `4276b40`.
 Đây là tiếp nhận hồ sơ, chưa phải xác nhận nhãn đạt hoặc hoàn thành kiểm chéo.
 
 - VU: r0 L2 123 hộp, r1 L2 T 70 hộp; 2 hộp ngoài phạm vi 50 m cần rà (#4830, #4831). Các cờ starter #4778, #4824, #4836 (E2), #4837 (E3) là đầu vào cho VAN kiểm K1, chưa tự coi là lỗi đã xác minh. Trên nhánh `lab24/vu` (`fd434ee`), VU đã sửa làm rõ `R-NAC-01` trong `guideline_v0.md` và lập checklist K1 L1.

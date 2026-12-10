@@ -1,0 +1,230 @@
+{
+  "L1": {
+    "snapshot_rows": 58,
+    "classes": {
+      "Car": 51,
+      "Cyclist": 5,
+      "Pedestrian": 2
+    },
+    "outside_50m": [],
+    "non_upright": [],
+    "flags": [
+      {
+        "frame": "s01f15",
+        "box_id": "7187",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s01f15",
+        "box_id": "7189",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s02f23",
+        "box_id": "7197",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s02f23",
+        "box_id": "7201",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s02f23",
+        "box_id": "7216",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s03f06",
+        "box_id": "7223",
+        "ma_loi": "E1",
+        "luat": "R_REVERSE"
+      },
+      {
+        "frame": "s03f06",
+        "box_id": "7230",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s03f06",
+        "box_id": "7230",
+        "ma_loi": "E1",
+        "luat": "R_REVERSE"
+      },
+      {
+        "frame": "s03f06",
+        "box_id": "7231",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s03f06",
+        "box_id": "7234",
+        "ma_loi": "E7",
+        "luat": "R_OFFSET"
+      },
+      {
+        "frame": "s04f52",
+        "box_id": "7241",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s04f52",
+        "box_id": "7243",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s04f52",
+        "box_id": "7243",
+        "ma_loi": "E3",
+        "luat": "R_SIZE"
+      },
+      {
+        "frame": "s05f32",
+        "box_id": "7250",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s05f59",
+        "box_id": "7277",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s05f59",
+        "box_id": "7280",
+        "ma_loi": "E3",
+        "luat": "R_SIZE"
+      }
+    ],
+    "review_state": "offline_candidates_not_K1_K2"
+  },
+  "L2": {
+    "snapshot_rows": 70,
+    "classes": {
+      "Car": 50,
+      "Cyclist": 15,
+      "Truck": 4,
+      "Bus": 1
+    },
+    "outside_50m": [
+      {
+        "frame": "s01f44",
+        "id": "4830",
+        "distance_m": 59.65
+      },
+      {
+        "frame": "s03f36",
+        "id": "4831",
+        "distance_m": 65.55
+      }
+    ],
+    "non_upright": [],
+    "flags": [
+      {
+        "frame": "s01f44",
+        "box_id": "4729",
+        "ma_loi": "E7",
+        "luat": "R_OFFSET"
+      },
+      {
+        "frame": "s03f50",
+        "box_id": "4778",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s04f38",
+        "box_id": "4798",
+        "ma_loi": "E7",
+        "luat": "R_OFFSET"
+      },
+      {
+        "frame": "s05f19",
+        "box_id": "4824",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s05f19",
+        "box_id": "4836",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s05f19",
+        "box_id": "4837",
+        "ma_loi": "E3",
+        "luat": "R_SIZE"
+      }
+    ],
+    "review_state": "offline_candidates_not_K1_K2"
+  },
+  "L3": {
+    "snapshot_rows": 94,
+    "classes": {
+      "Car": 66,
+      "Truck": 2,
+      "Pedestrian": 18,
+      "Cyclist": 4,
+      "Bus": 4
+    },
+    "outside_50m": [],
+    "non_upright": [
+      {
+        "frame": "s01f27",
+        "id": "2013981746",
+        "rx": "0.03",
+        "ry": "-0.0"
+      }
+    ],
+    "flags": [
+      {
+        "frame": "s01f27",
+        "box_id": "2013981742",
+        "ma_loi": "E2",
+        "luat": "R_DAY"
+      },
+      {
+        "frame": "s02f07",
+        "box_id": "2013981764",
+        "ma_loi": "E7",
+        "luat": "R_OFFSET"
+      },
+      {
+        "frame": "s02f42",
+        "box_id": "2013981786",
+        "ma_loi": "E1",
+        "luat": "R_REVERSE"
+      },
+      {
+        "frame": "s04f10",
+        "box_id": "2013981805",
+        "ma_loi": "E1",
+        "luat": "R_REVERSE"
+      },
+      {
+        "frame": "s04f10",
+        "box_id": "2013981809",
+        "ma_loi": "E7",
+        "luat": "R_OFFSET"
+      },
+      {
+        "frame": "s05f01",
+        "box_id": "2013981826",
+        "ma_loi": "E7",
+        "luat": "R_OFFSET"
+      }
+    ],
+    "review_state": "offline_candidates_not_K1_K2"
+  }
+}
