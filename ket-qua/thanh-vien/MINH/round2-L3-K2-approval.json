@@ -1,0 +1,147 @@
+{
+  "stage": "round2_L3_K2",
+  "status": "reviewed_waiting_MINH_D1_O6_approval",
+  "task_id": 44,
+  "job_id": 43,
+  "assigned_reviewer": "MINH",
+  "actual_method": "AI-assisted camera/LiDAR review for MINH; no independent human full-task quality signoff claimed",
+  "prepared_at_utc": "2026-12-10T19:37:52.899121+00:00",
+  "integrated_K1_commit": "fee30eacfc239efaf4eedf6e5706ea42ac8e63dc",
+  "source_snapshot": "ket-qua/snapshots/r2_L3_K1.csv",
+  "source_sha256_bytes": "c82fe6cc4092ab45db348550435b96e5e0e56bb33e267947327d4d585a85609a",
+  "source_sha256_normalized_LF": "f27edaecf4e8d2df25d07dbb3f32aceaac8771d6876808617a85bdb605c47236",
+  "current_cuboids": 93,
+  "annotation_mutations_this_review": 0,
+  "official_K2_snapshot_exported": false,
+  "ready_to_lock": false,
+  "quality_passed": false,
+  "groups": [
+    {
+      "group": "D1",
+      "action": "delete",
+      "local_ids": [
+        7326
+      ],
+      "candidate_error": "E6",
+      "approved": false,
+      "applied": false,
+      "cases": [
+        {
+          "id": 7326,
+          "frame": "s02f07",
+          "reason": "Pedestrian chiếu vào gốc cây trên cam05/cam06, chưa thấy người tương ứng. Footprint có75 điểm từ z=-1.200 đến4.590m,46 điểm trên đỉnh hộp; chuỗi thẳng đứng nối lên thân cây. Đề nghị xóa E6, chờ MINH xác nhận ảnh."
+        }
+      ]
+    },
+    {
+      "group": "O6",
+      "action": "set_occluded",
+      "old": 0,
+      "new": 1,
+      "local_ids": [
+        7284,
+        7285,
+        7287,
+        7297,
+        7346,
+        7351
+      ],
+      "candidate_error": "E8",
+      "approved": false,
+      "applied": false,
+      "geometry_changes": false,
+      "cases": [
+        {
+          "id": 7284,
+          "frame": "s01f27",
+          "reason": "Car trắng phía đối diện bị dải cây che phần dưới ở cam05 và xe khác che một phần ở cam09; giữ toàn bộ hình học."
+        },
+        {
+          "id": 7285,
+          "frame": "s01f27",
+          "reason": "Car/MPV đen có thật trên cam06/cam05; dải cây che phần dưới thân/bánh đáng kể."
+        },
+        {
+          "id": 7287,
+          "frame": "s01f27",
+          "reason": "Car đen phía đối diện bị dải cây che phần dưới thân và bánh; xác nhận thân xe ở cam06, không xóa."
+        },
+        {
+          "id": 7297,
+          "frame": "s01f27",
+          "reason": "Pedestrian áo xanh/xám có thật cạnh bãi xe; cây thấp che phần chân trên cam01/cam07, không tự đổi lớp sang Cyclist."
+        },
+        {
+          "id": 7346,
+          "frame": "s03f24",
+          "reason": "Pedestrian có thật trên cam09; lan can che phần dưới người ở cam08, đề nghị occluded1."
+        },
+        {
+          "id": 7351,
+          "frame": "s04f10",
+          "reason": "Car đen phía đối diện bị lan can vàng che phần thân dưới trên cam09/cam05."
+        }
+      ]
+    }
+  ],
+  "held_cases": [
+    {
+      "id": 7291,
+      "reason": "Giữ quyết định trước: Car/occluded1, không sửa z hoặc kích thước. Chỉ1 ô nền đủ mẫu; ring q05=-0.816m không phải nền dưới xe đã xác minh. 247 điểm và hình ảnh bị xe/cây che.",
+      "new_change_requested": false
+    },
+    {
+      "id": 7353,
+      "reason": "Giữ yaw4.75rad. Cam03/cam01/cam07 thấy đuôi xe trước LiDAR; cờ R_REVERSE/E1 chưa được camera xác nhận.",
+      "new_change_requested": false
+    },
+    {
+      "id": 7357,
+      "reason": "Giữ tâm/occluded1 theo quyết định trước. 227 điểm dồn phía nhìn thấy; nền fit30/35 ô cho gap=-0.13054m, dưới ngưỡng0.30m. Không tự dịch tâm theo centroid.",
+      "new_change_requested": false
+    },
+    {
+      "id": 7374,
+      "reason": "Giữ L7m và tâm(-0.2482419745,11.2500098450) đã duyệt;2910 điểm. Fit nền148/154 ô cho gap=-0.03265m. Chưa thấy đuôi nên không xác nhận chiều dài toàn thân/Gold và không xin duyệt lại quyết định cũ.",
+      "new_change_requested": false
+    },
+    {
+      "id": 7288,
+      "reason": "Car47.477m/43 điểm, phần lớn bị xe gần che; chỉ một camera có hình chiếu đủ. Giữ LOW_VISIBILITY, chưa đủ căn cứ xóa hay đổi lớp.",
+      "new_change_requested": false
+    },
+    {
+      "id": 7327,
+      "reason": "Pedestrian29 điểm; các điểm trong footprint chỉ cao từ-1.750 đến-0.231m, khác cây7326 có chuỗi tới4.59m. Giữ tạm, không xóa theo cùng quyết định với7326.",
+      "new_change_requested": false
+    },
+    {
+      "id": 7329,
+      "reason": "Giữ Pedestrian39.277m/15 điểm. Một camera chồng với Cyclist trắng gần hơn (7314); không đổi lớp theo ảnh chồng một góc. Cần phân biệt độ sâu/đúng vật.",
+      "new_change_requested": false
+    },
+    {
+      "id": 7335,
+      "reason": "Car47.404m chỉ5 điểm, đangoccluded1; chưa đủ nhận dạng toàn thân, không xóa chỉ theo số điểm.",
+      "new_change_requested": false
+    },
+    {
+      "id": 7343,
+      "reason": "Car36.339m/27 điểm, đáy+0.345m ở vùng lối vào/cây/công trình. Chưa phân biệt xe trên nền cao với cây/công trình; không tự hạ về mặt đường xe thu dữ liệu hoặc xóa.",
+      "new_change_requested": false
+    }
+  ],
+  "projected_count_if_both_groups_approved": 92,
+  "excluded_E5_candidate": {
+    "case": "E5-L3-RIDER",
+    "frame": "s04f10",
+    "camera": "cam09",
+    "roi_points": 23,
+    "near_cluster_points": 21,
+    "observed_radius_m": [
+      51.136,
+      52.2
+    ],
+    "decision": "Observed cluster beyond50m; do not add. ROI is not an exact center/whole-bike measurement."
+  }
+}

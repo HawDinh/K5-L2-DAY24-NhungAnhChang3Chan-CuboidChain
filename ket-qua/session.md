@@ -1,3 +1,5 @@
+> K2L3 vòng2: đã nhận VU K1 fee30ea/93hộp qua origin/main2be6c88; API task44/job43 khớp. AI hỗ trợ MINH đã rà93ID/6frame và18ca sâu; đề nghị D1:xóaPedestrian7326 nghi cây, O6:bậtoccluded7284/7285/7287/7297/7346/7351. Chờ MINH duyệt tại thanh-vien/MINH/round2-L3-K2-review.md; chưa sửa task44/chưa xuấtK2cuối. Giữ các quyết định cũ7291/7357/Truck7374L7m+tâm đã sửa; chưa ký đạt/khóaQC.
+
 > K1 L2 vòng2 đã bàn giao: MINH duyệt O7, đã lưu task45/job44 và xuất snapshots/r2_L2_K1.csv thật,65hộp/6frame. Chỉ đổi occluded7ID7379/7395/7413/7417/7419/7421/7437; readback xác nhận hình học/lớp/ID và mọi trường khác không đổi. Audit MINH có7E8 lượt2; VAN nhận K2L2 theo thanh-vien/MINH/round2-L2-K1-handoff.md sau khi bàn giao K1L1. Root kết thúc sửa task45; các ca khuất/chưa rõ giữ choK2, chưa ký đạt/Release.
 
 > K1 L2 vòng2: AI hỗ trợ MINH đã rà65hộp/6frame, API khớp bảnT của VU. Đề nghị bật occluded7ID:7379/7395/7413/7417/7419/7421/7437; chờ MINH duyệt tại thanh-vien/MINH/round2-L2-K1-review.md. Chưa sửa task45/job44, chưa xuất K1 cuối, VAN chưa nhận K2L2. Các ca khuất/không rõ lớp giữ riêng; không ký đạt. VAN kiểm K1L1/task43, VU có thể kiểm K1L3/task44 song song.
