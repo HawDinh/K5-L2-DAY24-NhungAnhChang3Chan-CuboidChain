@@ -1,0 +1,129 @@
+{
+  "stage": "POST_K2_MINH_flag_review",
+  "status": "reviewed_waiting_MINH_G1_G2_O1_decisions",
+  "prepared_at_utc": "2026-12-10T20:11:31.750397+00:00",
+  "integrated_main": "001ecba",
+  "MINH_L1_decisions_commit": "37c8aca",
+  "actual_method": "AI-assisted camera/LiDAR review; new post-K2 changes require MINH approval, no full-task quality signoff",
+  "flag_rows_reviewed": 15,
+  "unique_objects_reviewed": 14,
+  "current_total_cuboids": 205,
+  "annotation_mutations_this_review": 0,
+  "sources": {
+    "L1": {
+      "task_id": 43,
+      "job_id": 42,
+      "snapshot": "ket-qua/snapshots/r2_L1_K2.csv",
+      "sha256_normalized_LF": "3228ea6b6f206241c4ed3da824d5b4ad69a0f94dcba693e75af5780a76be9bf3"
+    },
+    "L2": {
+      "task_id": 45,
+      "job_id": 44,
+      "snapshot": "ket-qua/snapshots/r2_L2_K2.csv",
+      "sha256_normalized_LF": "1e084c65000786302b644e79dcb98a91783ceb1ee21e3d497baf6c37b66d5bc2"
+    },
+    "L3": {
+      "task_id": 44,
+      "job_id": 43,
+      "snapshot": "ket-qua/snapshots/r2_L3_K2.csv",
+      "sha256_normalized_LF": "9b96f2f8d5b9a82d67e8b6a3138df2fe58184a06dcbfad788942d475872bdbf3"
+    }
+  },
+  "groups": [
+    {
+      "group": "G1",
+      "part": "L2",
+      "id": 7392,
+      "frame": "s01f44",
+      "old": {
+        "l": 1.5567818292620632
+      },
+      "new": {
+        "l": 0.8
+      },
+      "old_points_in_box": 132,
+      "draft_points_in_box": 132,
+      "old_points_retained": 132,
+      "old_points_excluded": 0,
+      "newly_included_points": 0,
+      "full_height_and_lower_body_not_certified": true,
+      "unchanged_fields": [
+        "x",
+        "y",
+        "z",
+        "h",
+        "yaw",
+        "class",
+        "occluded",
+        "id",
+        "frame"
+      ],
+      "action": "update_geometry",
+      "approved": false,
+      "applied": false,
+      "candidate_error": "E3",
+      "reason": "Chiều dài cũ còn theo footprint Cyclist; camera cam01/cam07 xác nhận người ở vùng hộp mới. Giữ đủ132 điểm cũ với L0.8m; không đổi tâm/W/H/yaw/lớp."
+    },
+    {
+      "group": "G2",
+      "part": "L1",
+      "id": 7243,
+      "frame": "s04f52",
+      "old": {
+        "l": 0.3695229813664796,
+        "w": 1.117487699282675
+      },
+      "new": {
+        "l": 0.6,
+        "w": 0.7
+      },
+      "old_points_in_box": 103,
+      "draft_points_in_box": 107,
+      "old_points_retained": 103,
+      "old_points_excluded": 0,
+      "newly_included_points": 4,
+      "full_height_and_lower_body_not_certified": true,
+      "unchanged_fields": [
+        "x",
+        "y",
+        "z",
+        "h",
+        "yaw",
+        "class",
+        "occluded",
+        "id",
+        "frame"
+      ],
+      "action": "update_geometry",
+      "approved": false,
+      "applied": false,
+      "candidate_error": "E3",
+      "reason": "Cụm thân nhìn thấy hẹp hơn W1.1175m. Đổi L0.6,W0.7 giữ đủ103 điểm cũ và bao thêm4 điểm lân cận; camera đối chiếu hỗ trợ footprint. Giữ z/H vì chân khuất và nền sát ngưỡng."
+    },
+    {
+      "group": "O1",
+      "part": "L2",
+      "id": 7392,
+      "frame": "s01f44",
+      "action": "set_occluded",
+      "old": {
+        "occluded": 0
+      },
+      "new": {
+        "occluded": 1
+      },
+      "approved": false,
+      "applied": false,
+      "candidate_error": "E8",
+      "reason": "Khi rà kích thước, camera cam01/cam07 cho thấy phần chân/thân dưới bị cây thấp và xe đạp phía trước che đáng kể. Đề nghị bật occluded; MINH xác nhận ngưỡng che. Đây là đề nghị bổ sung, không phải cờ trong15dòng script."
+    }
+  ],
+  "counts_if_all_approved": {
+    "L1": 48,
+    "L2": 65,
+    "L3": 92
+  },
+  "apply_policy": "After approval, re-read server; apply only approved fields; preserve original K2 snapshots/audits. Export new POST_REVIEW snapshots for changed parts and separate MINH post-K2 action/error log; do not attribute changes to VU/VAN K2.",
+  "quality_passed": false,
+  "coach_CR_approval_claimed": false
+}

@@ -1,0 +1,29 @@
+{
+  "verified_at_utc": "2026-12-10T20:09:59.741705+00:00",
+  "scope": "read_only_K2_consistency_before_proposed_post_K2_amendments",
+  "annotation_mutations_this_review": 0,
+  "parts": [
+    {
+      "part": "L1",
+      "task_id": 43,
+      "shapes": 48,
+      "matches_K2_snapshot": true,
+      "sha256_normalized_LF": "3228ea6b6f206241c4ed3da824d5b4ad69a0f94dcba693e75af5780a76be9bf3"
+    },
+    {
+      "part": "L2",
+      "task_id": 45,
+      "shapes": 65,
+      "matches_K2_snapshot": true,
+      "sha256_normalized_LF": "1e084c65000786302b644e79dcb98a91783ceb1ee21e3d497baf6c37b66d5bc2"
+    },
+    {
+      "part": "L3",
+      "task_id": 44,
+      "shapes": 92,
+      "matches_K2_snapshot": true,
+      "sha256_normalized_LF": "9b96f2f8d5b9a82d67e8b6a3138df2fe58184a06dcbfad788942d475872bdbf3"
+    }
+  ],
+  "temporary_read_token_removed": true
+}

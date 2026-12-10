@@ -1,3 +1,5 @@
+> Đã nhận main001ecba và15quyết địnhL1 tại37c8aca; snapshotK2 vẫn48/65/92. Rà bổ sung15cờ có đề nghị G1/G2/O1 chờMinh duyệt, xem [bảng rà](thanh-vien/MINH/post-K2-flags-review.md). Chưa thay bộK2 hoặc audit bên dưới.
+
 # Tích hợp kết quả vòng 2 — 11/12/2026
 
 Đã có đủ chín snapshot T/K1/K2 vòng 2, gồm **205 hộp K2**. API xác nhận cả ba
