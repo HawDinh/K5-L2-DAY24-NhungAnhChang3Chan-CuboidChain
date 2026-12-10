@@ -1,0 +1,61 @@
+{
+  "round": 2,
+  "lat": "L1",
+  "role": "K1",
+  "reviewer": "VAN",
+  "task_id": 43,
+  "job_id": 42,
+  "base_commit": "5e6de50",
+  "source": "ket-qua/snapshots/r2_L1_T.csv",
+  "source_sha256": "e359730c2853a7462ecfa9944ad7fd12962f3b8d9836b3230f8d58ca0823bf92",
+  "export": "ket-qua/snapshots/r2_L1_K1.csv",
+  "export_sha256": "ce6457fd81d5acaf13993d299f6a467ee04c42b9e2e6fa4bdbddfe8dd5dc451e",
+  "before": 51,
+  "after": 47,
+  "deleted_ids": [
+    7244,
+    7245,
+    7279,
+    7446
+  ],
+  "confirmed_keep_ids": [
+    7243,
+    7255,
+    7280
+  ],
+  "ordered_ids": [
+    7243,
+    7244,
+    7245,
+    7255,
+    7279,
+    7280,
+    7446
+  ],
+  "ordered_decisions": [
+    "keep",
+    "delete",
+    "delete",
+    "keep",
+    "delete",
+    "keep",
+    "delete"
+  ],
+  "confirmation_source": "Two consecutive user messages: five decisions then two; explicit statement all seven correspond to seven images in order",
+  "VAN_confirmation_scope": "Keep/delete dispositions only; no newly confirmed error type or measured geometry; keep 7280 class Car",
+  "AI_work": "Live state matched T; new camera/BEV renderings across six frames, 42 cameras; detailed BEV/longitudinal/transverse sheets for ten priorities and five additional flagged boxes; six-rule scan; apply exact user decisions and verify save",
+  "retained_47_shapes_exactly_unchanged": true,
+  "save_method": "CVAT SDK DELETE then GET; verified exact four deletions; no historical import",
+  "effective_rules": "guideline_v1 effective v0; pending coach CR not applied",
+  "remaining_review": [
+    "7243 dimensions/occluded body",
+    "7255 depth association",
+    "7280 Car vs cargo van ambiguity despite keep disposition",
+    "7445 approved 10.2m length remains estimated",
+    "7450 48.865m retain position; sparse distant geometry",
+    "E5 visual scan not exhaustive; no new object confirmed"
+  ],
+  "quality_signoff": false,
+  "other_tasks_modified": false,
+  "cross_review_audit": "No E1-E8 rows added without explicit verified error classification; seven disposition records in separate decisions CSV"
+}
