@@ -1,5 +1,22 @@
 # Bàn giao K2 L3 sau Vũ duyệt — 11/12/2026
 
+## Cập nhật cuối: Truck 7374 dài 7 m; 7291 chốt không sửa
+
+Hai xác nhận mới thay thế trạng thái chờ bên dưới: người dùng chốt **“7374 chốt truck dài 7m”**, sau đó **“7291 chốt không sửa”**.
+
+- AI đã sửa riêng chiều dài local #7374 từ 13,9 xuống **7,0 m** trên task44/job43, Save, đọc lại dữ liệu đã lưu và xuất lại K2. Tâm, yaw, rộng 2,86 m, cao 3,45 m và occluded=1 giữ nguyên.
+- #7291 giữ nguyên hình học/thuộc tính theo quyết định chốt không sửa. Không ghi E2 là lỗi xác nhận.
+- #7313 vẫn đã xóa; #7357 giữ; #7353 giữ hướng. **Không còn ca chờ trong năm ca ưu tiên này.** Điều đó không xác nhận toàn bộ 93 hộp đạt hoặc hoàn tất quét E5.
+- Audit VU hiện có hai lỗi K2 L3: E6 #7313 và E3 #7374, đều lượt 3, ID local K1. Ba lỗi K1 L1 giữ nguyên.
+- K2 vẫn **93 hộp / 6 frame**. So với bản 40ef8d3 chỉ trường l của #7374 đổi 13,9 → 7,0; mọi trường khác không đổi trong sai số <1e-9. So với K1 thêm khác biệt xóa #7313.
+- SHA256 snapshot K2 hiện tại: `32722e36432218ad136ed46a0ec3c9d692a43d9890af0d157bc5afcad3ad2150`. Bản trước 7 m còn trong lịch sử commit `40ef8d3`; dữ liệu đọc lại và bản sao trước/sau giữ ở local.
+- Nhật ký quyết định, provenance và cờ script sau sửa đã cập nhật. Cờ còn lại không tự biến thành lỗi thật; giới hạn quan sát trước đó vẫn được lưu trong lịch sử.
+- **Cờ mới sau sửa #7374:** R_PTS/E6, hộp 7 m giữ tâm cũ chứa dưới 5 điểm LiDAR. Camera có xe tải thật; cờ chưa phải lỗi E6 được xác nhận. Ghi ứng viên hậu kiểm trong provenance để MINH đối chiếu vị trí/cụm điểm. Không tự dịch tâm, không xóa xe, không tự đổi lại chiều dài người dùng đã chốt. Các quyết định chờ trước đó đã được người dùng chốt; cờ mới này vẫn chưa được xác minh.
+
+MINH fetch nhánh `vu-k2-l3-20261210` để nhận cập nhật rồi gom audit và chạy lại báo cáo phụ thuộc. Không sửa file MINH hoặc các báo cáo nhóm trong lần này; bản online của VAN không đổi.
+
+## Lịch sử sau duyệt lần đầu — thay thế bởi cập nhật cuối ở trên
+
 **Trạng thái hiện tại thay thế phần lịch sử bên dưới.** Vũ đã duyệt trong chat: “7291 chờ; 7313 xóa; 7357 giữ; 7374 chờ; 7353 giữ hướng.”
 
 | ID local K1 | Quyết định Vũ | Kết quả đã lưu |

@@ -1,6 +1,6 @@
 round,lat,frame,box_id,class,assigned_reviewer,observed_by,luot,candidate,status,changed,vu_confirmation,note
-1,L3,s01f27,7291,Car,VU,AI,3,E2,unresolved,no,VU_chờ_2026-12-11,Vũ duyệt 7291 chờ; giữ hình học và occluded=1; chưa xác nhận E2
+1,L3,s01f27,7291,Car,VU,AI,3,E2,confirmed_keep,no,VU_chốt_không_sửa_2026-12-11,Người dùng chốt 7291 không sửa thay quyết định chờ trước đó; giữ hình học và occluded=1; không ghi E2 là lỗi thật
 1,L3,s02f07,7313,Car,VU,AI,3,E6,confirmed_delete,yes,VU_xóa_2026-12-11,Vũ duyệt 7313 xóa; AI xóa rồi Save; cờ trước đó là E7 nhưng không ghi E7 là lỗi thật
 1,L3,s04f10,7357,Car,VU,AI,3,E7,confirmed_keep,no,VU_giữ_2026-12-11,Vũ duyệt 7357 giữ; giữ tâm và occluded=1; không ghi E7 là lỗi xác nhận
-1,L3,s05f01,7374,Truck,VU,AI,3,E7,LOW_VISIBILITY_unresolved,no,VU_chờ_2026-12-11,Vũ duyệt 7374 chờ; giữ chiều dài 13.9 m và LOW_VISIBILITY chờ phân xử
+1,L3,s05f01,7374,Truck,VU,AI,3,E3,confirmed_length_7m,yes,VU_chốt_7m_2026-12-11,Người dùng chốt Truck dài 7m thay quyết định chờ trước đó; AI sửa l=13.9 thành 7.0 rồi Save; giữ tâm yaw rộng cao occluded; không ghi E7 thành lỗi xác nhận
 1,L3,s04f10,7353,Car,VU,AI,3,E1,confirmed_keep_heading,no,VU_giữ_hướng_2026-12-11,Vũ duyệt 7353 giữ hướng; giữ yaw=4.75; không xoay theo R_REVERSE
