@@ -1,0 +1,132 @@
+{
+  "date_local": "2026-12-11",
+  "status": "all_round2_snapshots_integrated_QC_HOLD_not_locked",
+  "integrated_handoffs": {
+    "L1_K1": "0351518",
+    "L1_K2": "de5dd00",
+    "L2_K2": "dc27414",
+    "L3_K1": "fee30ea",
+    "L3_K2": "MINH approved D1/O6 in current chat"
+  },
+  "total_K2_cuboids": 205,
+  "parts": [
+    {
+      "part": "L1",
+      "task_id": 43,
+      "job_id": 42,
+      "counts_by_stage": {
+        "T": 51,
+        "K1": 47,
+        "K2": 48
+      },
+      "snapshot": "ket-qua/snapshots/r2_L1_K2.csv",
+      "sha256_normalized_LF": "3228ea6b6f206241c4ed3da824d5b4ad69a0f94dcba693e75af5780a76be9bf3",
+      "counts_by_class": {
+        "Car": 41,
+        "Bus": 1,
+        "Cyclist": 3,
+        "Pedestrian": 3
+      },
+      "K2_added_ids": [
+        7454
+      ],
+      "K2_deleted_ids": [],
+      "K2_changed_fields": {}
+    },
+    {
+      "part": "L2",
+      "task_id": 45,
+      "job_id": 44,
+      "counts_by_stage": {
+        "T": 65,
+        "K1": 65,
+        "K2": 65
+      },
+      "snapshot": "ket-qua/snapshots/r2_L2_K2.csv",
+      "sha256_normalized_LF": "1e084c65000786302b644e79dcb98a91783ceb1ee21e3d497baf6c37b66d5bc2",
+      "counts_by_class": {
+        "Car": 45,
+        "Cyclist": 14,
+        "Pedestrian": 1,
+        "Truck": 4,
+        "Bus": 1
+      },
+      "K2_added_ids": [],
+      "K2_deleted_ids": [],
+      "K2_changed_fields": {
+        "7377": [
+          "occluded"
+        ],
+        "7392": [
+          "class"
+        ]
+      }
+    },
+    {
+      "part": "L3",
+      "task_id": 44,
+      "job_id": 43,
+      "counts_by_stage": {
+        "T": 93,
+        "K1": 93,
+        "K2": 92
+      },
+      "snapshot": "ket-qua/snapshots/r2_L3_K2.csv",
+      "sha256_normalized_LF": "9b96f2f8d5b9a82d67e8b6a3138df2fe58184a06dcbfad788942d475872bdbf3",
+      "counts_by_class": {
+        "Car": 65,
+        "Truck": 2,
+        "Pedestrian": 17,
+        "Cyclist": 4,
+        "Bus": 4
+      },
+      "K2_added_ids": [],
+      "K2_deleted_ids": [
+        7326
+      ],
+      "K2_changed_fields": {
+        "7284": [
+          "occluded"
+        ],
+        "7285": [
+          "occluded"
+        ],
+        "7287": [
+          "occluded"
+        ],
+        "7297": [
+          "occluded"
+        ],
+        "7346": [
+          "occluded"
+        ],
+        "7351": [
+          "occluded"
+        ]
+      }
+    }
+  ],
+  "audit_coded_rows": 17,
+  "audit_by_code": {
+    "E5": 1,
+    "E8": 14,
+    "E4": 1,
+    "E6": 1
+  },
+  "audit_by_source": {
+    "K1": 1,
+    "T": 16
+  },
+  "operation_only_rows_included_in_error_metrics": false,
+  "quality_passed": false,
+  "QC5_complete": false,
+  "Gold_available": false,
+  "coach_CR_approval_claimed": false,
+  "limitations": [
+    "AI-assisted review scopes retained; no independent full-task signoff inferred",
+    "L1 deleted regions7244/7245/7279 and retained geometry/class cases remain evidence-limited",
+    "L2 eight VAN decisions closed; Truck rear and some geometry still unmeasured",
+    "L3 D1/O6 resolved; prior LOW_VISIBILITY/evidence limitations retained",
+    "Coach CR approval, coach hard frames, QC5, Gold and historical r0 L3 remain missing"
+  ]
+}

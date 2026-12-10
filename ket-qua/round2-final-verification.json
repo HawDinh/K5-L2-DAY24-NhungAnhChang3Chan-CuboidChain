@@ -1,0 +1,37 @@
+{
+  "verified_at_utc": "2026-12-10T19:53:03.805166+00:00",
+  "scope": "API_snapshot_consistency_not_quality_or_human_signoff",
+  "parts": [
+    {
+      "part": "L1",
+      "task_id": 43,
+      "job_id": 42,
+      "shapes": 48,
+      "snapshot": "ket-qua/snapshots/r2_L1_K2.csv",
+      "sha256_normalized_LF": "3228ea6b6f206241c4ed3da824d5b4ad69a0f94dcba693e75af5780a76be9bf3",
+      "matches_saved_server_state": true,
+      "differences": []
+    },
+    {
+      "part": "L2",
+      "task_id": 45,
+      "job_id": 44,
+      "shapes": 65,
+      "snapshot": "ket-qua/snapshots/r2_L2_K2.csv",
+      "sha256_normalized_LF": "1e084c65000786302b644e79dcb98a91783ceb1ee21e3d497baf6c37b66d5bc2",
+      "matches_saved_server_state": true,
+      "differences": []
+    },
+    {
+      "part": "L3",
+      "task_id": 44,
+      "job_id": 43,
+      "shapes": 92,
+      "snapshot": "ket-qua/snapshots/r2_L3_K2.csv",
+      "sha256_normalized_LF": "9b96f2f8d5b9a82d67e8b6a3138df2fe58184a06dcbfad788942d475872bdbf3",
+      "matches_saved_server_state": true,
+      "differences": []
+    }
+  ],
+  "temporary_read_token_removed": true
+}

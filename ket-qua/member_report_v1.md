@@ -1,0 +1,57 @@
+# Báo cáo điểm yếu v1 — audit vòng 2
+
+Ngày tổng hợp: 11/12/2026. Nguồn: audit_log_r2.csv, 17 dòng có mã, các snapshot
+vòng 2 và round2-final-verification.json. Báo cáo giữ rõ phạm vi AI hỗ trợ và
+các quyết định Minh/Văn xác nhận; chưa phải Gold hoặc ký đạt toàn task.
+
+## Bảng 1 — lỗi nguồn T theo tác giả được giao
+
+| Tác giả | E1 | E2 | E3 | E4 | E5 | E6 | E7 | E8 | Tổng |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| MINH | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| VU | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 8 | 9 |
+| VAN | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 6 | 7 |
+
+Một E5 nguồn K1 không tính như lỗi tác giả Minh: người cũ #7446 có ở T nhưng
+bị xóa trong K1, sau Minh duyệt đã khôi phục thành #7454 ở K2. Có 16 dòng nguồn
+T và một dòng nguồn K1. Các thao tác xóa chưa phân loại của Văn giữ riêng.
+
+## Bảng 2 — lỗi còn sau K1 và lỗi tạo trong K1
+
+| K1 theo lịch | E4 còn sót | E6 còn sót | E8 còn sót | Tổng nguồn T/PL còn sót | Ghi nhận lỗi nguồn K1 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| MINH | 1 | 0 | 1 | 2 | 0 dòng hiện có |
+| VU | 0 | 1 | 6 | 7 | 0 dòng hiện có |
+| VAN | 0 | 0 | 0 | 0 | 1 E5 nặng, đã khôi phục #7454 sau Minh duyệt |
+
+Số 0 nghĩa là chưa có dòng lỗi tương ứng, không chứng minh đã hết lỗi. Phạm vi
+rà và người thực sự xác nhận nằm trong provenance/handoff; không dùng bảng
+xếp hạng thành viên hoặc gọi lượt AI thành kiểm độc lập của người.
+
+## Kết quả và mục tiêu tiếp theo
+
+- **L1: 51 → 47 → 48 hộp.** Đã khôi phục #7454. Kiểm E5 ở ba vùng xóa
+  #7244, #7245, #7279; phân biệt vật khuất với cây/trụ.
+- **L2: 65 → 65 → 65 hộp.** Minh sửa bảy cờ occluded; Văn sửa #7377 và
+  #7392, đóng tám quyết định. #7392 đổi sang Pedestrian nhưng dài 1,5568 m
+  nên có cờ E3; kiểm hình học khi QC, giữ lớp đã duyệt. Đuôi Truck #7453
+  chưa đo được toàn thân.
+- **L3: 93 → 93 → 92 hộp.** Minh duyệt xóa cây #7326 và bật sáu cờ occluded.
+  Giữ yaw #7353, tâm #7357, Truck #7374 dài 7 m và tâm đã sửa; bằng chứng
+  về nền/đuôi ở các ca khuất còn hạn chế.
+
+Script so được 16 lỗi trên sáu snapshot trước sửa, một E5 ngoài mẫu, 28 cờ,
+0 khớp. Recall/precision tối thiểu bằng 0 trên audit này, không phải độ chính
+xác nhãn. Ưu tiên camera/LiDAR để rà thuộc tính, lớp và cây có nhiều điểm mà
+sáu luật chưa bắt. Mười lăm cờ K2 vẫn là ứng viên.
+
+Không dùng tổng lỗi hai vòng làm tỷ lệ cải thiện vì phạm vi rà và khả năng quan
+sát khác nhau; chưa có cùng bộ Gold để đo. Chưa ghi thành viên tự xác nhận mục
+tiêu nếu chưa có xác nhận thật.
+
+## CR, QC5 và Gold
+
+Ba CR vẫn chờ duyệt; guideline v1 tiếp tục phần hiệu lực v0. Đủ chín snapshot
+vòng 2 và 205 hộp K2, nhưng chưa khóa chất lượng, chưa có 60 mẫu QC, frame khó
+coach chỉ định hoặc Gold; r0 L3 lịch sử còn thiếu. Giữ **HOLD**, chưa ký Release.
+Xem round2-integration.md để lấy mốc/hashes và thứ tự hoàn thành.

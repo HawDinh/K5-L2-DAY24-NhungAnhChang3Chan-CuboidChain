@@ -1,0 +1,16 @@
+part,snapshot,frame,box_id,ma_loi,luat,status
+L1,r2_L1_K2.csv,s01f15,7187,E2,R_DAY,candidate_not_confirmed_error
+L1,r2_L1_K2.csv,s01f15,7445,E7,R_OFFSET,candidate_not_confirmed_error
+L1,r2_L1_K2.csv,s02f23,7197,E2,R_DAY,candidate_not_confirmed_error
+L1,r2_L1_K2.csv,s02f23,7201,E2,R_DAY,candidate_not_confirmed_error
+L1,r2_L1_K2.csv,s03f06,7234,E7,R_OFFSET,candidate_not_confirmed_error
+L1,r2_L1_K2.csv,s04f52,7243,E2,R_DAY,candidate_not_confirmed_error
+L1,r2_L1_K2.csv,s04f52,7243,E3,R_SIZE,candidate_not_confirmed_error
+L1,r2_L1_K2.csv,s05f32,7250,E2,R_DAY,candidate_not_confirmed_error
+L1,r2_L1_K2.csv,s05f59,7280,E3,R_SIZE,candidate_not_confirmed_error
+L2,r2_L2_K2.csv,s01f44,7392,E3,R_SIZE,candidate_not_confirmed_error
+L2,r2_L2_K2.csv,s01f44,7451,E7,R_OFFSET,candidate_not_confirmed_error
+L2,r2_L2_K2.csv,s05f19,7452,E2,R_DAY,candidate_not_confirmed_error
+L3,r2_L3_K2.csv,s01f27,7291,E2,R_DAY,candidate_not_confirmed_error
+L3,r2_L3_K2.csv,s04f10,7353,E1,R_REVERSE,candidate_not_confirmed_error
+L3,r2_L3_K2.csv,s04f10,7357,E7,R_OFFSET,candidate_not_confirmed_error

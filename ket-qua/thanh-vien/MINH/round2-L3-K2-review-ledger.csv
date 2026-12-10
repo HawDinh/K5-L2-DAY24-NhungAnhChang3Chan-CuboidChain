@@ -2,10 +2,10 @@ round,lat,stage,frame,local_id,class,review_status,proposed_action,script_candid
 2,L3,K2,s01f27,7281,Car,AI_reviewed_retain_or_hold,retain,,1479,7.131,,AI assisting MINH,not_claimed
 2,L3,K2,s01f27,7282,Car,AI_reviewed_retain_or_hold,retain,,148,25.751,,AI assisting MINH,not_claimed
 2,L3,K2,s01f27,7283,Car,AI_reviewed_retain_or_hold,retain,,462,18.115,,AI assisting MINH,not_claimed
-2,L3,K2,s01f27,7284,Car,AI_reviewed_pending_MINH_decision,occluded_0_to_1_pending_approval,,336,27.196,Car trắng phía đối diện bị dải cây che phần dưới ở cam05 và xe khác che một phần ở cam09; giữ toàn bộ hình học.,AI assisting MINH,not_claimed
-2,L3,K2,s01f27,7285,Car,AI_reviewed_pending_MINH_decision,occluded_0_to_1_pending_approval,,1436,11.802,Car/MPV đen có thật trên cam06/cam05; dải cây che phần dưới thân/bánh đáng kể.,AI assisting MINH,not_claimed
+2,L3,K2,s01f27,7284,Car,MINH_D1_O6_approved_saved_readback,occluded_0_to_1_applied,,336,27.196,Car trắng phía đối diện bị dải cây che phần dưới ở cam05 và xe khác che một phần ở cam09; giữ toàn bộ hình học. MINH duyệt D1/O6; đã áp dụng/đọc lại; không ký chất lượng toàntask.,AI assisting MINH,not_claimed
+2,L3,K2,s01f27,7285,Car,MINH_D1_O6_approved_saved_readback,occluded_0_to_1_applied,,1436,11.802,Car/MPV đen có thật trên cam06/cam05; dải cây che phần dưới thân/bánh đáng kể. MINH duyệt D1/O6; đã áp dụng/đọc lại; không ký chất lượng toàntask.,AI assisting MINH,not_claimed
 2,L3,K2,s01f27,7286,Car,AI_reviewed_retain_or_hold,retain,,90,48.13,,AI assisting MINH,not_claimed
-2,L3,K2,s01f27,7287,Car,AI_reviewed_pending_MINH_decision,occluded_0_to_1_pending_approval,,836,13.262,"Car đen phía đối diện bị dải cây che phần dưới thân và bánh; xác nhận thân xe ở cam06, không xóa.",AI assisting MINH,not_claimed
+2,L3,K2,s01f27,7287,Car,MINH_D1_O6_approved_saved_readback,occluded_0_to_1_applied,,836,13.262,"Car đen phía đối diện bị dải cây che phần dưới thân và bánh; xác nhận thân xe ở cam06, không xóa. MINH duyệt D1/O6; đã áp dụng/đọc lại; không ký chất lượng toàntask.",AI assisting MINH,not_claimed
 2,L3,K2,s01f27,7288,Car,AI_reviewed_retain_or_hold,retain,,43,47.477,"Car47.477m/43 điểm, phần lớn bị xe gần che; chỉ một camera có hình chiếu đủ. Giữ LOW_VISIBILITY, chưa đủ căn cứ xóa hay đổi lớp.",AI assisting MINH,not_claimed
 2,L3,K2,s01f27,7289,Car,AI_reviewed_retain_or_hold,retain,,83,40.528,,AI assisting MINH,not_claimed
 2,L3,K2,s01f27,7290,Car,AI_reviewed_retain_or_hold,retain,,196,20.762,,AI assisting MINH,not_claimed
@@ -15,7 +15,7 @@ round,lat,stage,frame,local_id,class,review_status,proposed_action,script_candid
 2,L3,K2,s01f27,7294,Car,AI_reviewed_retain_or_hold,retain,,214,30.976,,AI assisting MINH,not_claimed
 2,L3,K2,s01f27,7295,Truck,AI_reviewed_retain_or_hold,retain,,934,19.786,,AI assisting MINH,not_claimed
 2,L3,K2,s01f27,7296,Pedestrian,AI_reviewed_retain_or_hold,retain,,99,14.648,,AI assisting MINH,not_claimed
-2,L3,K2,s01f27,7297,Pedestrian,AI_reviewed_pending_MINH_decision,occluded_0_to_1_pending_approval,,78,14.516,"Pedestrian áo xanh/xám có thật cạnh bãi xe; cây thấp che phần chân trên cam01/cam07, không tự đổi lớp sang Cyclist.",AI assisting MINH,not_claimed
+2,L3,K2,s01f27,7297,Pedestrian,MINH_D1_O6_approved_saved_readback,occluded_0_to_1_applied,,78,14.516,"Pedestrian áo xanh/xám có thật cạnh bãi xe; cây thấp che phần chân trên cam01/cam07, không tự đổi lớp sang Cyclist. MINH duyệt D1/O6; đã áp dụng/đọc lại; không ký chất lượng toàntask.",AI assisting MINH,not_claimed
 2,L3,K2,s01f27,7298,Pedestrian,AI_reviewed_retain_or_hold,retain,,22,41.731,,AI assisting MINH,not_claimed
 2,L3,K2,s01f27,7299,Pedestrian,AI_reviewed_retain_or_hold,retain,,13,45.487,,AI assisting MINH,not_claimed
 2,L3,K2,s01f27,7300,Car,AI_reviewed_retain_or_hold,retain,,832,12.309,,AI assisting MINH,not_claimed
@@ -43,7 +43,7 @@ round,lat,stage,frame,local_id,class,review_status,proposed_action,script_candid
 2,L3,K2,s02f07,7323,Pedestrian,AI_reviewed_retain_or_hold,retain,,16,48.171,,AI assisting MINH,not_claimed
 2,L3,K2,s02f07,7324,Pedestrian,AI_reviewed_retain_or_hold,retain,,59,22.802,,AI assisting MINH,not_claimed
 2,L3,K2,s02f07,7325,Pedestrian,AI_reviewed_retain_or_hold,retain,,32,30.31,,AI assisting MINH,not_claimed
-2,L3,K2,s02f07,7326,Pedestrian,AI_reviewed_pending_MINH_decision,delete_pending_approval,,29,32.685,"Pedestrian chiếu vào gốc cây trên cam05/cam06, chưa thấy người tương ứng. Footprint có75 điểm từ z=-1.200 đến4.590m,46 điểm trên đỉnh hộp; chuỗi thẳng đứng nối lên thân cây. Đề nghị xóa E6, chờ MINH xác nhận ảnh.",AI assisting MINH,not_claimed
+2,L3,K2,s02f07,7326,Pedestrian,MINH_D1_O6_approved_saved_readback,delete_applied,,29,32.685,"Pedestrian chiếu vào gốc cây trên cam05/cam06, chưa thấy người tương ứng. Footprint có75 điểm từ z=-1.200 đến4.590m,46 điểm trên đỉnh hộp; chuỗi thẳng đứng nối lên thân cây. Đề nghị xóa E6, chờ MINH xác nhận ảnh. MINH duyệt D1/O6; đã áp dụng/đọc lại; không ký chất lượng toàntask.",AI assisting MINH,not_claimed
 2,L3,K2,s02f07,7327,Pedestrian,AI_reviewed_retain_or_hold,retain,,29,31.92,"Pedestrian29 điểm; các điểm trong footprint chỉ cao từ-1.750 đến-0.231m, khác cây7326 có chuỗi tới4.59m. Giữ tạm, không xóa theo cùng quyết định với7326.",AI assisting MINH,not_claimed
 2,L3,K2,s02f07,7328,Pedestrian,AI_reviewed_retain_or_hold,retain,,29,29.599,,AI assisting MINH,not_claimed
 2,L3,K2,s02f07,7329,Pedestrian,AI_reviewed_retain_or_hold,retain,,15,39.277,Giữ Pedestrian39.277m/15 điểm. Một camera chồng với Cyclist trắng gần hơn (7314); không đổi lớp theo ảnh chồng một góc. Cần phân biệt độ sâu/đúng vật.,AI assisting MINH,not_claimed
@@ -63,12 +63,12 @@ round,lat,stage,frame,local_id,class,review_status,proposed_action,script_candid
 2,L3,K2,s03f24,7343,Car,AI_reviewed_retain_or_hold,retain,,27,36.339,"Car36.339m/27 điểm, đáy+0.345m ở vùng lối vào/cây/công trình. Chưa phân biệt xe trên nền cao với cây/công trình; không tự hạ về mặt đường xe thu dữ liệu hoặc xóa.",AI assisting MINH,not_claimed
 2,L3,K2,s03f24,7344,Car,AI_reviewed_retain_or_hold,retain,,59,49.205,,AI assisting MINH,not_claimed
 2,L3,K2,s03f24,7345,Car,AI_reviewed_retain_or_hold,retain,,44,43.362,,AI assisting MINH,not_claimed
-2,L3,K2,s03f24,7346,Pedestrian,AI_reviewed_pending_MINH_decision,occluded_0_to_1_pending_approval,,30,34.326,"Pedestrian có thật trên cam09; lan can che phần dưới người ở cam08, đề nghị occluded1.",AI assisting MINH,not_claimed
+2,L3,K2,s03f24,7346,Pedestrian,MINH_D1_O6_approved_saved_readback,occluded_0_to_1_applied,,30,34.326,"Pedestrian có thật trên cam09; lan can che phần dưới người ở cam08, đề nghị occluded1. MINH duyệt D1/O6; đã áp dụng/đọc lại; không ký chất lượng toàntask.",AI assisting MINH,not_claimed
 2,L3,K2,s03f24,7347,Car,AI_reviewed_retain_or_hold,retain,,78,46.326,,AI assisting MINH,not_claimed
 2,L3,K2,s04f10,7348,Car,AI_reviewed_retain_or_hold,retain,,3356,4.645,,AI assisting MINH,not_claimed
 2,L3,K2,s04f10,7349,Car,AI_reviewed_retain_or_hold,retain,,739,15.119,,AI assisting MINH,not_claimed
 2,L3,K2,s04f10,7350,Car,AI_reviewed_retain_or_hold,retain,,127,30.563,,AI assisting MINH,not_claimed
-2,L3,K2,s04f10,7351,Car,AI_reviewed_pending_MINH_decision,occluded_0_to_1_pending_approval,,659,15.274,Car đen phía đối diện bị lan can vàng che phần thân dưới trên cam09/cam05.,AI assisting MINH,not_claimed
+2,L3,K2,s04f10,7351,Car,MINH_D1_O6_approved_saved_readback,occluded_0_to_1_applied,,659,15.274,Car đen phía đối diện bị lan can vàng che phần thân dưới trên cam09/cam05. MINH duyệt D1/O6; đã áp dụng/đọc lại; không ký chất lượng toàntask.,AI assisting MINH,not_claimed
 2,L3,K2,s04f10,7352,Car,AI_reviewed_retain_or_hold,retain,,93,29.227,,AI assisting MINH,not_claimed
 2,L3,K2,s04f10,7353,Car,AI_reviewed_retain_or_hold,retain,E1:R_REVERSE,669,14.642,Giữ yaw4.75rad. Cam03/cam01/cam07 thấy đuôi xe trước LiDAR; cờ R_REVERSE/E1 chưa được camera xác nhận.,AI assisting MINH,not_claimed
 2,L3,K2,s04f10,7354,Car,AI_reviewed_retain_or_hold,retain,,145,23.451,,AI assisting MINH,not_claimed
