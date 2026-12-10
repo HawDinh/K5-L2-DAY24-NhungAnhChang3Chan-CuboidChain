@@ -1,0 +1,120 @@
+{
+  "stage": "round2_L2_K1",
+  "status": "reviewed_waiting_MINH_approval",
+  "task_id": 45,
+  "job_id": 44,
+  "assigned_reviewer": "MINH",
+  "actual_method": "AI-assisted camera/LiDAR review for MINH; no independent human quality signoff claimed",
+  "prepared_at_utc": "2026-12-10T18:49:28.873387+00:00",
+  "source_snapshot": "ket-qua/snapshots/r2_L2_T.csv",
+  "source_sha256_bytes": "3e03f85b587490d7476f9b753bf43d7b731b083992113eb6f47eca13d6473ce9",
+  "source_sha256_normalized_LF": "a08c70070a43543d57225d50c7df28e95b9b762cf31a47ccc178696eb38c4632",
+  "current_cuboids": 65,
+  "annotation_mutations_this_review": 0,
+  "official_K1_snapshot_exported": false,
+  "ready_for_K2": false,
+  "quality_passed": false,
+  "groups": [
+    {
+      "group": "O",
+      "action": "set_occluded",
+      "old": 0,
+      "new": 1,
+      "local_ids": [
+        7379,
+        7395,
+        7413,
+        7417,
+        7419,
+        7421,
+        7437
+      ],
+      "approved": false,
+      "applied": false,
+      "geometry_changes": false,
+      "cases": [
+        {
+          "id": 7379,
+          "frame": "s01f44",
+          "reason": "Car phía xa bị các xe gần che phần thân; còn vật thật tương ứng, không xóa hoặc gộp với 7377."
+        },
+        {
+          "id": 7395,
+          "frame": "s01f44",
+          "reason": "Van/Truck phía xa bị xe trắng phía trước che phần thân. Chỉ đề nghị occluded; lớp chở hàng/chở người chưa đủ rõ."
+        },
+        {
+          "id": 7413,
+          "frame": "s03f50",
+          "reason": "Car phía xa bị hatchback trắng gần hơn che; giữ tâm và kích thước."
+        },
+        {
+          "id": 7417,
+          "frame": "s03f50",
+          "reason": "Người và xe đạp có thật; lan can che phần chân/bánh trên camera đối chiếu."
+        },
+        {
+          "id": 7419,
+          "frame": "s03f50",
+          "reason": "Người/xe bị Car trắng và lan can che một phần đáng kể; không xóa do ít điểm."
+        },
+        {
+          "id": 7421,
+          "frame": "s04f38",
+          "reason": "Car bị lan can che phần thân ở góc camera bên; đối chiếu góc khác xác nhận xe, không sửa hình học."
+        },
+        {
+          "id": 7437,
+          "frame": "s05f19",
+          "reason": "Car đen bị cây/cột và dải cây che trên các góc bên; còn phần thân xe nhận diện được."
+        }
+      ]
+    }
+  ],
+  "held_cases": [
+    {
+      "id": 7377,
+      "reason": "Mức che tại góc xe gần chưa đủ chắc vượt ngưỡng; giữ occluded=0, không tính E8 đã xác minh."
+    },
+    {
+      "id": 7385,
+      "reason": "Cyclist phía xa trùng vùng cây/người khuất; chưa đủ phân biệt rider với cây, giữ chờ phân xử."
+    },
+    {
+      "id": 7386,
+      "reason": "Cyclist phía xa bị cây che; chưa đủ bằng chứng xóa hoặc đổi lớp."
+    },
+    {
+      "id": 7392,
+      "reason": "Cần phân biệt người đang đi xe với người đứng cạnh/dắt xe; giữ Cyclist, chưa chốt E1."
+    },
+    {
+      "id": 7395,
+      "reason": "Giữ Truck hiện tại: chưa thấy đủ thân hông/cửa sổ để phân biệt van chở hàng với van chở người."
+    },
+    {
+      "id": 7451,
+      "reason": "Giữ Car/occluded=1. 51 điểm, bị xe gần che; chưa xác minh E7. Fit nền 51/58 ô, gap 0.0131 m nên không đề nghị sửa đáy."
+    },
+    {
+      "id": 7452,
+      "reason": "Giữ Car/occluded=1. Cờ R_DAY/E2 chưa xác minh: không có ô nền đủ dùng; không sửa z theo ring percentile."
+    },
+    {
+      "id": 7453,
+      "reason": "Giữ Truck L=11.9724 m/W=2.8 m. Mặt trước có thật nhưng đuôi khuất; chỉ 2 ô nền, không tự rút chiều dài hoặc dịch tâm."
+    }
+  ],
+  "excluded_E5_candidate": {
+    "frame": "s03f36",
+    "camera": "cam03",
+    "description": "White Car beyond front Mercedes",
+    "roi_points": 15,
+    "near_cluster_points": 14,
+    "near_cluster_radius_m": [
+      63.4,
+      63.7
+    ],
+    "decision": "Do not add: observed vehicle cluster is beyond 50 m; ROI is not an exact center measurement"
+  }
+}

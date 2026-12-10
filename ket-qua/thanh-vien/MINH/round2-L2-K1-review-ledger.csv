@@ -1,0 +1,66 @@
+round,lat,stage,frame,local_id,class,review_status,proposed_action,script_candidates,points_in_box,center_radius_m,notes,observed_by,quality_signoff
+2,L2,K1,s01f44,7375,Car,AI_reviewed_no_new_change_proposed,retain,,887,10.677,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7376,Car,AI_reviewed_no_new_change_proposed,retain,,1548,8.922,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7377,Car,AI_reviewed_pending_MINH_decision,retain,,432,16.677,"Mức che tại góc xe gần chưa đủ chắc vượt ngưỡng; giữ occluded=0, không tính E8 đã xác minh.",AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7378,Car,AI_reviewed_no_new_change_proposed,retain,,2491,6.479,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7379,Car,AI_reviewed_pending_MINH_decision,occluded_0_to_1_pending_approval,,92,22.882,"Car phía xa bị các xe gần che phần thân; còn vật thật tương ứng, không xóa hoặc gộp với 7377.",AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7380,Car,AI_reviewed_no_new_change_proposed,retain,,665,13.049,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7381,Car,AI_reviewed_no_new_change_proposed,retain,,82,34.338,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7382,Car,AI_reviewed_no_new_change_proposed,retain,,57,29.431,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7383,Cyclist,AI_reviewed_no_new_change_proposed,retain,,87,19.433,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7384,Cyclist,AI_reviewed_no_new_change_proposed,retain,,47,24.022,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7385,Cyclist,AI_reviewed_pending_MINH_decision,retain,,56,25.841,"Cyclist phía xa trùng vùng cây/người khuất; chưa đủ phân biệt rider với cây, giữ chờ phân xử.",AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7386,Cyclist,AI_reviewed_pending_MINH_decision,retain,,96,20.04,Cyclist phía xa bị cây che; chưa đủ bằng chứng xóa hoặc đổi lớp.,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7387,Cyclist,AI_reviewed_no_new_change_proposed,retain,,18,46.324,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7388,Car,AI_reviewed_no_new_change_proposed,retain,,242,26.476,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7389,Cyclist,AI_reviewed_no_new_change_proposed,retain,,47,26.043,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7390,Cyclist,AI_reviewed_no_new_change_proposed,retain,,168,15.683,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7392,Cyclist,AI_reviewed_pending_MINH_decision,retain,,132,13.62,"Cần phân biệt người đang đi xe với người đứng cạnh/dắt xe; giữ Cyclist, chưa chốt E1.",AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7393,Cyclist,AI_reviewed_no_new_change_proposed,retain,,360,11.084,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7394,Cyclist,AI_reviewed_no_new_change_proposed,retain,,483,9.378,,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7395,Truck,AI_reviewed_pending_MINH_decision,occluded_0_to_1_pending_approval,,154,35.869,Van/Truck phía xa bị xe trắng phía trước che phần thân. Chỉ đề nghị occluded; lớp chở hàng/chở người chưa đủ rõ. Giữ Truck hiện tại: chưa thấy đủ thân hông/cửa sổ để phân biệt van chở hàng với van chở người.,AI assisting MINH,not_claimed
+2,L2,K1,s01f44,7451,Car,AI_reviewed_pending_MINH_decision,retain,E7:R_OFFSET,51,21.114,"Giữ Car/occluded=1. 51 điểm, bị xe gần che; chưa xác minh E7. Fit nền 51/58 ô, gap 0.0131 m nên không đề nghị sửa đáy.",AI assisting MINH,not_claimed
+2,L2,K1,s02f54,7397,Car,AI_reviewed_no_new_change_proposed,retain,,815,13.809,,AI assisting MINH,not_claimed
+2,L2,K1,s02f54,7398,Car,AI_reviewed_no_new_change_proposed,retain,,1104,10.319,,AI assisting MINH,not_claimed
+2,L2,K1,s02f54,7399,Car,AI_reviewed_no_new_change_proposed,retain,,152,28.893,,AI assisting MINH,not_claimed
+2,L2,K1,s02f54,7400,Car,AI_reviewed_no_new_change_proposed,retain,,267,22.338,,AI assisting MINH,not_claimed
+2,L2,K1,s02f54,7401,Car,AI_reviewed_no_new_change_proposed,retain,,319,20.129,,AI assisting MINH,not_claimed
+2,L2,K1,s02f54,7402,Car,AI_reviewed_no_new_change_proposed,retain,,147,32.198,,AI assisting MINH,not_claimed
+2,L2,K1,s02f54,7403,Car,AI_reviewed_no_new_change_proposed,retain,,26,44.053,,AI assisting MINH,not_claimed
+2,L2,K1,s03f36,7404,Car,AI_reviewed_no_new_change_proposed,retain,,992,12.086,,AI assisting MINH,not_claimed
+2,L2,K1,s03f36,7405,Car,AI_reviewed_no_new_change_proposed,retain,,134,27.554,,AI assisting MINH,not_claimed
+2,L2,K1,s03f36,7406,Cyclist,AI_reviewed_no_new_change_proposed,retain,,68,24.427,,AI assisting MINH,not_claimed
+2,L2,K1,s03f36,7407,Cyclist,AI_reviewed_no_new_change_proposed,retain,,392,10.055,,AI assisting MINH,not_claimed
+2,L2,K1,s03f50,7409,Car,AI_reviewed_no_new_change_proposed,retain,,703,14.902,,AI assisting MINH,not_claimed
+2,L2,K1,s03f50,7410,Car,AI_reviewed_no_new_change_proposed,retain,,194,24.346,,AI assisting MINH,not_claimed
+2,L2,K1,s03f50,7411,Car,AI_reviewed_no_new_change_proposed,retain,,966,9.465,,AI assisting MINH,not_claimed
+2,L2,K1,s03f50,7412,Car,AI_reviewed_no_new_change_proposed,retain,,1224,7.912,,AI assisting MINH,not_claimed
+2,L2,K1,s03f50,7413,Car,AI_reviewed_pending_MINH_decision,occluded_0_to_1_pending_approval,,67,21.804,Car phía xa bị hatchback trắng gần hơn che; giữ tâm và kích thước.,AI assisting MINH,not_claimed
+2,L2,K1,s03f50,7414,Car,AI_reviewed_no_new_change_proposed,retain,,26,39.414,,AI assisting MINH,not_claimed
+2,L2,K1,s03f50,7416,Car,AI_reviewed_no_new_change_proposed,retain,,13,32.741,,AI assisting MINH,not_claimed
+2,L2,K1,s03f50,7417,Cyclist,AI_reviewed_pending_MINH_decision,occluded_0_to_1_pending_approval,,498,7.493,Người và xe đạp có thật; lan can che phần chân/bánh trên camera đối chiếu.,AI assisting MINH,not_claimed
+2,L2,K1,s03f50,7418,Bus,AI_reviewed_no_new_change_proposed,retain,,315,38.247,,AI assisting MINH,not_claimed
+2,L2,K1,s03f50,7419,Cyclist,AI_reviewed_pending_MINH_decision,occluded_0_to_1_pending_approval,,56,22.644,Người/xe bị Car trắng và lan can che một phần đáng kể; không xóa do ít điểm.,AI assisting MINH,not_claimed
+2,L2,K1,s04f38,7420,Car,AI_reviewed_no_new_change_proposed,retain,,1403,8.565,,AI assisting MINH,not_claimed
+2,L2,K1,s04f38,7421,Car,AI_reviewed_pending_MINH_decision,occluded_0_to_1_pending_approval,,1263,10.918,"Car bị lan can che phần thân ở góc camera bên; đối chiếu góc khác xác nhận xe, không sửa hình học.",AI assisting MINH,not_claimed
+2,L2,K1,s04f38,7422,Car,AI_reviewed_no_new_change_proposed,retain,,852,12.397,,AI assisting MINH,not_claimed
+2,L2,K1,s04f38,7423,Car,AI_reviewed_no_new_change_proposed,retain,,3430,5.752,,AI assisting MINH,not_claimed
+2,L2,K1,s04f38,7424,Car,AI_reviewed_no_new_change_proposed,retain,,197,26.039,,AI assisting MINH,not_claimed
+2,L2,K1,s04f38,7425,Car,AI_reviewed_no_new_change_proposed,retain,,54,46.371,,AI assisting MINH,not_claimed
+2,L2,K1,s04f38,7426,Car,AI_reviewed_no_new_change_proposed,retain,,252,27.03,,AI assisting MINH,not_claimed
+2,L2,K1,s04f38,7427,Car,AI_reviewed_no_new_change_proposed,retain,,45,48.113,,AI assisting MINH,not_claimed
+2,L2,K1,s04f38,7428,Car,AI_reviewed_no_new_change_proposed,retain,,82,40.663,,AI assisting MINH,not_claimed
+2,L2,K1,s04f38,7429,Car,AI_reviewed_no_new_change_proposed,retain,,111,35.46,,AI assisting MINH,not_claimed
+2,L2,K1,s04f38,7431,Truck,AI_reviewed_no_new_change_proposed,retain,,1768,15.546,,AI assisting MINH,not_claimed
+2,L2,K1,s04f38,7432,Cyclist,AI_reviewed_no_new_change_proposed,retain,,87,14.564,,AI assisting MINH,not_claimed
+2,L2,K1,s05f19,7433,Car,AI_reviewed_no_new_change_proposed,retain,,1088,11.078,,AI assisting MINH,not_claimed
+2,L2,K1,s05f19,7434,Car,AI_reviewed_no_new_change_proposed,retain,,360,25.584,,AI assisting MINH,not_claimed
+2,L2,K1,s05f19,7435,Car,AI_reviewed_no_new_change_proposed,retain,,1018,12.774,,AI assisting MINH,not_claimed
+2,L2,K1,s05f19,7436,Car,AI_reviewed_no_new_change_proposed,retain,,1448,10.47,,AI assisting MINH,not_claimed
+2,L2,K1,s05f19,7437,Car,AI_reviewed_pending_MINH_decision,occluded_0_to_1_pending_approval,,852,14.018,Car đen bị cây/cột và dải cây che trên các góc bên; còn phần thân xe nhận diện được.,AI assisting MINH,not_claimed
+2,L2,K1,s05f19,7438,Car,AI_reviewed_no_new_change_proposed,retain,,145,28.361,,AI assisting MINH,not_claimed
+2,L2,K1,s05f19,7439,Truck,AI_reviewed_no_new_change_proposed,retain,,111,36.031,,AI assisting MINH,not_claimed
+2,L2,K1,s05f19,7440,Car,AI_reviewed_no_new_change_proposed,retain,,238,28.157,,AI assisting MINH,not_claimed
+2,L2,K1,s05f19,7441,Car,AI_reviewed_no_new_change_proposed,retain,,79,37.471,,AI assisting MINH,not_claimed
+2,L2,K1,s05f19,7452,Car,AI_reviewed_pending_MINH_decision,retain,E2:R_DAY,236,22.376,Giữ Car/occluded=1. Cờ R_DAY/E2 chưa xác minh: không có ô nền đủ dùng; không sửa z theo ring percentile.,AI assisting MINH,not_claimed
+2,L2,K1,s05f19,7453,Truck,AI_reviewed_pending_MINH_decision,retain,,226,47.177,"Giữ Truck L=11.9724 m/W=2.8 m. Mặt trước có thật nhưng đuôi khuất; chỉ 2 ô nền, không tự rút chiều dài hoặc dịch tâm.",AI assisting MINH,not_claimed
