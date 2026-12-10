@@ -1,3 +1,5 @@
+> **Đã áp dụng sau MINH duyệt O7:** task45/job44 đã lưu 7 cờ occluded và đọc lại toàn bộ 65 hộp; hình học/lớp/ID và mọi trường khác không đổi. Đã xuất `snapshots/r2_L2_K1.csv`, ghi 7 lỗi E8 vào audit MINH vòng2 lượt2. VAN có thể nhận K2 theo `round2-L2-K1-handoff.md`. Những câu chờ duyệt/chưa áp dụng bên dưới là hồ sơ lúc đề xuất; các ca giữ nguyên vẫn cần K2 rà, chưa ký đạt toàn task.
+
 # K1 L2 vòng 2 — chờ MINH duyệt
 
 Task 45 / job 44: http://localhost:8080/tasks/45/jobs/44.
@@ -40,7 +42,7 @@ chưa duyệt vào thống kê E1–E8.
 | 7377 | Mức che tại góc xe gần chưa đủ chắc vượt ngưỡng; giữ occluded=0, không tính E8 đã xác minh. |
 | 7385 | Cyclist phía xa trùng vùng cây/người khuất; chưa đủ phân biệt rider với cây, giữ chờ phân xử. |
 | 7386 | Cyclist phía xa bị cây che; chưa đủ bằng chứng xóa hoặc đổi lớp. |
-| 7392 | Cần phân biệt người đang đi xe với người đứng cạnh/dắt xe; giữ Cyclist, chưa chốt E1. |
+| 7392 | Cần phân biệt người đang đi xe với người đứng cạnh/dắt xe; giữ Cyclist, chưa chốt E4. |
 | 7395 | Giữ Truck hiện tại: chưa thấy đủ thân hông/cửa sổ để phân biệt van chở hàng với van chở người. |
 | 7451 | Giữ Car/occluded=1. 51 điểm, bị xe gần che; chưa xác minh E7. Fit nền 51/58 ô, gap 0.0131 m nên không đề nghị sửa đáy. |
 | 7452 | Giữ Car/occluded=1. Cờ R_DAY/E2 chưa xác minh: không có ô nền đủ dùng; không sửa z theo ring percentile. |

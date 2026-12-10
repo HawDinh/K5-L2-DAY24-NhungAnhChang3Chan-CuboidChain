@@ -1,0 +1,57 @@
+{
+  "stage": "r2_L2_K1",
+  "status": "saved_exported_ready_for_K2",
+  "task_id": 45,
+  "job_id": 44,
+  "assigned_reviewer": "MINH",
+  "actual_method": "AI-assisted camera/LiDAR review and SDK edits; MINH explicitly approved O7 in this chat",
+  "saved_at_utc": "2026-12-10T19:27:04.684840+00:00",
+  "source_snapshot": "ket-qua/snapshots/r2_L2_T.csv",
+  "source_sha256_normalized_LF": "a08c70070a43543d57225d50c7df28e95b9b762cf31a47ccc178696eb38c4632",
+  "before": 65,
+  "after": 65,
+  "occluded_0_to_1_ids": [
+    7379,
+    7395,
+    7413,
+    7417,
+    7419,
+    7421,
+    7437
+  ],
+  "geometry_unchanged": true,
+  "classes_unchanged": true,
+  "all_unrelated_shape_fields_unchanged": true,
+  "no_added_or_deleted_ids": true,
+  "counts_by_frame": {
+    "s01f44": 21,
+    "s02f54": 7,
+    "s03f36": 4,
+    "s03f50": 10,
+    "s04f38": 12,
+    "s05f19": 11
+  },
+  "counts_by_class": {
+    "Car": 45,
+    "Truck": 4,
+    "Cyclist": 15,
+    "Bus": 1
+  },
+  "snapshot": "ket-qua/snapshots/r2_L2_K1.csv",
+  "snapshot_sha256_bytes": "74bf329a4022492956dd36dc390e28e5f7d51e041e5ae64524e379f3df0b822a",
+  "snapshot_sha256_normalized_LF": "52e36967c2bbf4443543a5c7f317672dbfba00d98c91601d26e2a63157fc7b7d",
+  "held_for_K2": [
+    7377,
+    7385,
+    7386,
+    7392,
+    7395,
+    7451,
+    7452,
+    7453
+  ],
+  "quality_passed": false,
+  "independent_human_full_task_signoff_claimed": false,
+  "coach_CR_approval_claimed": false,
+  "temporary_write_token_removed": true
+}
