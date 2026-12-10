@@ -10,7 +10,7 @@
   "source": "ket-qua/snapshots/r2_L2_K1.csv",
   "source_sha256_normalized_LF": "52e36967c2bbf4443543a5c7f317672dbfba00d98c91601d26e2a63157fc7b7d",
   "snapshot": "ket-qua/snapshots/r2_L2_K2.csv",
-  "snapshot_sha256": "793a35b0af8f3cb26cd3e284515d885f2a676b09ecdd8689a64a09b492b55ee0",
+  "snapshot_sha256": "1e084c65000786302b644e79dcb98a91783ceb1ee21e3d497baf6c37b66d5bc2",
   "shapes": 65,
   "frames": [
     "s01f44",
@@ -20,8 +20,8 @@
     "s04f38",
     "s05f19"
   ],
-  "annotation_changes": 0,
-  "save": "SDK PATCH of current shape7453 with identical fields, then GET verifies all65 complete shape dictionaries unchanged; actual server export, not snapshot copy",
+  "annotation_changes": 2,
+  "save": "Follow-up SDK PATCH changed only occluded7377 and label7392; GET verifies65 shape dictionaries exactly match intended state, all geometry unchanged; actual server re-export",
   "O7_verified_retained": [
     7379,
     7395,
@@ -32,18 +32,50 @@
     7437
   ],
   "AI_scope": "New six-frame 42-camera/BEV renderings; 14 detailed camera and BEV/longitudinal/transverse sheets; six-rule scan; visual E5 scan",
-  "VAN_new_independent_confirmations": [],
-  "pending_MINH_ids": [
-    7377,
-    7385,
-    7386,
-    7392,
-    7395,
-    7451,
-    7452,
-    7453
+  "VAN_new_independent_confirmations": [
+    {
+      "id": 7377,
+      "decision": "occluded=1",
+      "source": "Explicit user-relayed VAN ordered image review"
+    },
+    {
+      "id": 7385,
+      "decision": "keep",
+      "source": "Explicit user-relayed VAN ordered image review"
+    },
+    {
+      "id": 7386,
+      "decision": "keep",
+      "source": "Explicit user-relayed VAN ordered image review"
+    },
+    {
+      "id": 7392,
+      "decision": "class=Pedestrian",
+      "source": "Explicit user-relayed VAN ordered image review"
+    },
+    {
+      "id": 7395,
+      "decision": "keep Truck",
+      "source": "Explicit user-relayed VAN ordered image review"
+    },
+    {
+      "id": 7451,
+      "decision": "keep",
+      "source": "Explicit user-relayed VAN ordered image review"
+    },
+    {
+      "id": 7452,
+      "decision": "keep",
+      "source": "Explicit user-relayed VAN ordered image review"
+    },
+    {
+      "id": 7453,
+      "decision": "keep",
+      "source": "Explicit user-relayed VAN ordered image review"
+    }
   ],
-  "audit": "No new verified E1-E8; audit_log_r2.csv retained; no duplicate logging of corrected O7; pending actions separate",
+  "pending_MINH_ids": [],
+  "audit": "Two VAN-confirmed corrections E8/7377 and E4/7392, source T verified in r2_L2_T and K1; no duplicate O7; six keep decisions separate",
   "quality_signoff": false,
   "effective_rules": "guideline_v1 effective v0; pending coach CR not applied",
   "other_tasks_modified": false,
@@ -370,5 +402,14 @@
       },
       "geometry_source": "r2_L2_K1 verified against live server"
     }
-  ]
+  ],
+  "human_confirmation_scope": "VAN approved eight image dispositions; keep decisions do not assert new full-body geometric measurements",
+  "counts_by_class": {
+    "Car": 45,
+    "Cyclist": 14,
+    "Pedestrian": 1,
+    "Truck": 4,
+    "Bus": 1
+  },
+  "initial_review_metrics_note": "Metrics below describe input K1; follow-up changes only occluded7377 and class7392, no geometry change"
 }

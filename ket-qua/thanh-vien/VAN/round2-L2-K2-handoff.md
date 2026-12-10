@@ -25,41 +25,47 @@ s03f36/cam03 giữ ngoài danh sách thêm: bàn giao Minh đã đo cụm63,4–
 lượt này không tuyên bố tự đo lại khoảng cách đó hoặc loại trừ mọi E5.
 Chạy lại6luật:chỉ2cờ ứng viên 7451/E7,7452/E2, không tự coi là lỗi.
 
-Chưa nhận xác nhận ca mới độc lập của Văn trong lượt K2 này. Không chuyển
-quan sát AI thành Văn đã xác nhận toàn task. Các quyết định O7 trước đó là
+Sau lần xuất đầu tại bc446ed, Văn đã xem đủ8ảnh và chốt qua người dùng:
+bật1 / giữ / giữ / đổiPedestrian / giữTruck / giữ / giữ / giữ.
+Đây là xác nhận8quyết định cụ thể; không suy thành Văn ký đạt toàn task. Các quyết định O7 trước đó là
 Minh duyệt ở K1; không ghi lại7E8 đã sửa thành lỗi còn tồn ở K2.
 
 ## Save và xuất
 
-Không tìm được căn cứ đủ chắc để thay đổi nhãn mới. Đã lưu SDK PATCH một
-shape hiện tại7453 với toàn bộ trường giữ nguyên, rồi GET đọc lại xác minh
-toàn bộ65shape dictionary khớp chính xác trước lưu. Đây là Save giữ trạng thái,
-không sửa hình học hoặc import snapshot lịch sử. Xuất trực tiếp annotation
+Lần xuất đầu giữ nguyên65hộp. Sau Văn duyệt8ảnh, đã PATCH đúng2trường:
+7377 occluded0→1 và7392 Cyclist→Pedestrian. GET đọc lại xác minh toàn bộ
+65shape dictionary khớp trạng thái dự kiến; tất cả hình học và trường khác
+không đổi. Không import snapshot lịch sử. Xuất trực tiếp annotation
 server sau lưu thành `ket-qua/snapshots/r2_L2_K2.csv`:65hộp/6frame,
-45Car/15Cyclist/4Truck/1Bus; có thêmrx/ry để truy vết.
+45Car/14Cyclist/1Pedestrian/4Truck/1Bus; có thêmrx/ry để truy vết.
 
 - `round2-L2-K2-manifest.json`:hash,save,phạm vi kiểm và số đo điểm.
 - `round2-L2-K2-flags.csv`:2cờ ứng viên,không phải lỗi xác minh.
-- `round2-L2-K2-pending.csv`:8ca giữ nguyên,chờ Minh duyệt; không dùng làm
-  ground truth E1–E8.
-- `audit_log_r2.csv`:giữ nguyên vì chưa có lỗi mới phân loại xác minh.
-  Không tạo dòng giả hoặc ghi lại lỗi O7 đã được K1 sửa.
+- `round2-L2-K2-pending.csv`:tên file lịch sử giữ lại để truy vết; đã cập nhật8quyết định
+  Văn và đánh dấu closed_by_VAN. Sáu quyết định giữ không phải ground truth lỗi.
+- `audit_log_r2.csv`:thêm2lỗi Văn duyệt:7377/E8/nhe và7392/E4/nang,
+  round2/latL2/VU/VAN/luot3,IDbảnK1,nguồnT. Đã kiểm hai trường này có
+  từ bảnT và còn ởK1,không phải K1 tạo. Không ghi lại7E8O7 đã sửa.
+  Cộtclass của7392 giữ Cyclist theo bảnK1 trước sửa; lớp sau sửa làPedestrian
+  ghi trong ghi_chu. Hai lỗi này không được6luật script gắn cờ.
 - Ảnh/data/backup chỉ nằmlocal,không đưa dữ liệu VF lên repo public.
 
-## Ca Minh cần duyệt
+## Tám ca đã được Văn duyệt sau xem ảnh
 
 | ID | Vấn đề còn mở / trạng thái giữ |
 | --- | --- |
-|7377|Mức che gần ngưỡng chưa chắc; giữoccluded0.|
-|7385|Cyclist bị cây che; chưa đủ xác nhận người+xe hay trụ/cây, không tự xóa.|
-|7386|Cyclist sau cây; vật/lớp cần phân xử, giữ nguyên.|
-|7392|Đang đi xe hay đứng cạnh/dắt xe; giữCyclist,chưa chốtE4.|
-|7395|Van hàng hay chở người; giữTruck/occluded1.|
-|7451|CờE7,mặt xe bị che; không dịch tâm theo centroid điểm nhìn thấy.|
-|7452|CờE2,không có nền ngay dưới vật đủ chắc; không hạz theo nền khác.|
-|7453|TruckL11,9724m/W2,8m,mặt trước có thật,đuôi khuất; không suy chiều dài từL3 hoặc tự dịch tâm.|
+|7377|Văn bậtoccluded1;đã lưu E8,nhe.|
+|7385|Văn giữCyclist và toàn bộ trường.|
+|7386|Văn giữCyclist và toàn bộ trường.|
+|7392|Văn đổiPedestrian;đã lưu E4,nang;giữ hình học.|
+|7395|Văn giữTruck/occluded1.|
+|7451|Văn giữ tâm/hình học/occluded1;không xác minh mới cờE7.|
+|7452|Văn giữ đáy/hình học/occluded1;không xác minh mới cờE2.|
+|7453|Văn giữTruckL11,9724m/W2,8m;không tuyên bố đo được toàn đuôi xe.|
 
-Các ca thiếu căn cứ chỉ đề nghị giữ chờ duyệt, chưa ký hình học đạt.
+Đã đóng8quyết định chờduyệt;không còn ca trong danh sách này chờMinh phân xử.
+Phần đuôiTruck vẫn khuất,giá trị giữ lại không trở thành số đoGold.
+Chưa ký hình học/toàn task đạt.
 VAN đã kết thúc thao tác task45/job44; Minh có thể nhận snapshot K2 và các ca
 mở để tích hợp/phân xử. Không đổi trạng thái L1/L3,không kýRelease hoặc điền
 Gold. Bàn giao qua nhánh,không gửi tin nhắn trực tiếp thay người dùng.
