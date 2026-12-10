@@ -1,3 +1,13 @@
+# Trạng thái hiện tại — thay thế các phân luồng cũ bên dưới
+
+- VU đang K1 L1: task43/job42. Kết thúc Save/xuất/push rồi nhận K2 L3 task44/job43.
+- VAN đang K1 L2: task45/job44 trên máy MINH, 70 hộp/6frame/42 ảnh camera. Sau đó nhận K2 L1 khi VU bàn giao.
+- MINH đã xuất K1 L3 từ API local, 94 hộp; chờ VAN xong K1 L2 để làm K2 L2 task45/job44.
+- Prompt kế tiếp: `NEXT-HANDOFF.md`. Không hai tab Save cùng một job.
+- K1 L3 là bản local có provenance và ID map, không phải bản cập nhật task online.
+
+## Ghi nhận trước đây (giữ làm lịch sử)
+
 # Phân luồng rà song song
 
 - Chat MINH: giữ task L3 local 44/job 43 và file trong thư mục MINH; chuẩn bị bộ kiểm và đề xuất vòng tiếp theo.

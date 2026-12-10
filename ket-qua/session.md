@@ -1,3 +1,5 @@
+> Trạng thái mới nhất 10/12/2026: MINH chọn làm tiếp trên máy MINH. VU kiểm K1 L1 task43/job42; VAN kiểm K1 L2 task45/job44 (bản sao 70 hộp/42 ảnh). MINH đã xuất K1 L3 task44/job43: 94 hộp, ba sửa đổi đã duyệt, hai lỗi E1/E8 đã xác minh. Snapshot `r1_L3_K1.csv`, audit riêng MINH và provenance giữ nguồn AI hỗ trợ. Chờ VU K2 L3, VAN K2 L1 và VAN bàn giao K1 L2 cho MINH K2. Các mô tả chờ K1 L3 online hoặc L2 trên máy VU phía dưới là lịch sử; task online chưa đổi. Chuyển bản sao là ngoại lệ RULES.md, chưa có xác nhận coach. Chưa hoàn tất vòng1 hoặc Release.
+
 # Session Day 24 · NhungAnhChang3Chan
 
 Trạng thái: đã có snapshot tác giả L1/L2/L3 (58/70/94 hộp); đang rà ngoại tuyến và chờ hoàn tất các lượt kiểm chéo trực tiếp. Xem [kết quả rà và bước tiếp theo](REVIEW_NEXT_STEPS.md).

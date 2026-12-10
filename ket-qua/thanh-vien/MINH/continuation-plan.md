@@ -1,3 +1,5 @@
+> Cập nhật thay thế hướng dẫn chờ đồng bộ trước đây: MINH đã chọn tiếp tục local và yêu cầu chốt nhanh K1. Đã đọc lại API và xuất `snapshots/r1_L3_K1.csv` từ task44/job43, 94 hộp; audit K1 nằm tại `thanh-vien/MINH/audit_log_r1.csv`. Task online không đổi. Đây là K1 local có ngoại lệ quy trình được ghi trong `L3-K1-provenance.json`, chưa phải xác nhận coach hay đạt chất lượng. VU tiếp tục K2 trên task44 sau khi xong K1 L1; xem `NEXT-HANDOFF.md`.
+
 # Tiếp tục lab với AI hỗ trợ trên máy MINH
 
 Yêu cầu của MINH: VU dùng cùng máy, nhờ AI tự kiểm và triển khai phần tiếp theo.
