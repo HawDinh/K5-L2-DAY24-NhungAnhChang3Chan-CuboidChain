@@ -1,1 +1,2 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s02f23,,Pedestrian,MINH,VU,3,E5,nang,co,K1,MINH duyệt khôi phục vùng cũ7446 trong chat ngày11/12/2026; AI hỗ trợ vaiVU phát hiện người áo đen cam01/cam07 khoảng18.199m và109 điểm; đã CREATE hộp mới7454 trên task43/job42 và GET xác minh48 hộp;47 hộp K1 giữ nguyên;box_id trống vì bảnK1 không có hộp cho người này;7446 là ID lịch sử và7454 là ID sau sửa;hình học cũ được dùng lại sau đối chiếu không tuyên bố đo toàn thân;không ghiVU xác nhận độc lập,khong

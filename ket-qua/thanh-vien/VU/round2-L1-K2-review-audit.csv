@@ -11,7 +11,7 @@ round,lat,frame,box_id,historical_id,class,tac_gia,nguoi_kiem,luot,observed_by,c
 2,L1,s05f32,7255,,Car,MINH,VU,3,AI,depth,retain_pending_association,no,not_received,points=270; radius=14.008m; historical ID is not a box_id in K1; see handoff
 2,L1,s05f32,,7279,Car,MINH,VU,3,AI,E5/E6_candidate,deleted_region_visibility_pending,no,not_received,points=66; radius=31.263m; historical ID is not a box_id in K1; see handoff
 2,L1,s05f59,7280,,Car,MINH,VU,3,AI,E3/E4,keep_Car_class_pending,no,not_received,points=359; radius=27.46m; historical ID is not a box_id in K1; see handoff
-2,L1,s02f23,,7446,Pedestrian,MINH,VU,3,AI,E5_candidate,strong_missing_person_candidate_awaiting_decision,no,not_received,points=109; radius=18.199m; historical ID is not a box_id in K1; see handoff
+2,L1,s02f23,,7446,Pedestrian,MINH,VU,3,AI,E5,MINH_approved_restored_new7454,yes,MINH_approval_not_VU_independent,MINH approved restoration in chat; AI CREATE7454;109 points;original47 unchanged; old7446 absent fromK1 so current box_id remains blank
 2,L1,s01f15,7445,,Bus,MINH,VU,3,AI,E7,keep_approved_10.2m,no,not_received,points=355; radius=28.916m; historical ID is not a box_id in K1; see handoff
 2,L1,s05f32,7450,,Car,MINH,VU,3,AI,range,keep_48.865m,no,not_received,points=36; radius=48.865m; historical ID is not a box_id in K1; see handoff
 2,L1,s04f52,7448,,Car,MINH,VU,3,AI,geometry,keep_author_bottom_fix,no,not_received,points=223; radius=16.847m; historical ID is not a box_id in K1; see handoff

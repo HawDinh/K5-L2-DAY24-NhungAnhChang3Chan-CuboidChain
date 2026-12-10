@@ -14,11 +14,11 @@
   "source": "ket-qua\\snapshots\\r2_L1_K1.csv",
   "source_normalized_lf_sha256": "ce6457fd81d5acaf13993d299f6a467ee04c42b9e2e6fa4bdbddfe8dd5dc451e",
   "snapshot": "ket-qua\\snapshots\\r2_L1_K2.csv",
-  "snapshot_sha256": "ce6457fd81d5acaf13993d299f6a467ee04c42b9e2e6fa4bdbddfe8dd5dc451e",
-  "cuboids": 47,
+  "snapshot_sha256": "3228ea6b6f206241c4ed3da824d5b4ad69a0f94dcba693e75af5780a76be9bf3",
+  "cuboids": 48,
   "frames": {
     "s01f15": 6,
-    "s02f23": 11,
+    "s02f23": 12,
     "s03f06": 10,
     "s04f52": 9,
     "s05f32": 7,
@@ -28,20 +28,22 @@
     "Car": 41,
     "Bus": 1,
     "Cyclist": 3,
-    "Pedestrian": 2
+    "Pedestrian": 3
   },
-  "changes": 0,
-  "new_confirmed_errors": 0,
-  "save_method": "SDK PATCH identical current Bus7445; GET all 47 shape dictionaries unchanged; temporary token revoked",
+  "changes": 1,
+  "new_confirmed_errors": 1,
+  "save_method": "SDK CREATE one Pedestrian after MINH approval; GET verifies 47 original shape dictionaries unchanged plus new7454; actual saved server exported; temporary token revoked",
   "old_snapshot_imported": false,
   "review": "42 camera views / 6 BEV, 11 detailed sheets including four deleted regions with historical T geometry clearly marked",
   "pending_missing_person_region": {
     "frame": "s02f23",
     "historical_id": 7446,
+    "new_id": 7454,
     "candidate": "E5",
-    "status": "awaiting user decision; not restored",
-    "points_in_historical_box": 109,
-    "radius": 18.199
+    "status": "restored_after_MINH_approval",
+    "approver": "MINH",
+    "point_count": 109,
+    "max_bev_iou_with_K1": 0.0
   },
   "other_pending_regions": [
     7244,
@@ -227,7 +229,8 @@
         "left": -1.197,
         "right": -1.404
       },
-      "geometry_source": "historical_T_only_for_deleted_region_review"
+      "geometry_source": "historical_T_only_for_deleted_region_review",
+      "current_resolution": "MINH approved restore as7454;109 points; historical estimate reused"
     },
     {
       "part": "L1",
@@ -325,5 +328,11 @@
       },
       "geometry_source": "current_K1"
     }
-  ]
+  ],
+  "restoration_approval": "User relayed MINH approval in chat; do not label as VU independent confirmation",
+  "previous_47_box_snapshot_commit": "51044d9",
+  "previous_47_box_snapshot_sha256": "ce6457fd81d5acaf13993d299f6a467ee04c42b9e2e6fa4bdbddfe8dd5dc451e",
+  "geometry_restored_from": "historical7446 checked against calibrated camera/LiDAR; no new numeric geometry measurement claimed",
+  "audit_ID_convention": "E5 box_id empty since absent in K1; historical7446 and new7454 in note",
+  "post_restore_flags": 9
 }

@@ -1,5 +1,19 @@
 # VU bàn giao lượt hỗ trợ K2 L1 vòng 2
 
+## Cập nhật sau Minh duyệt khôi phục người vùng7446
+
+Người dùng chuyển xác nhận **“Minh duyệt khôi phục 7446”**. Đã CREATE một Pedestrian mới **7454** ởs02f23 trên task43/job42, rồi GET đọc lại. Không dùng lại ID7446, không import snapshot cũ. 47hộp hiện hữu không đổi toàn bộ shape dictionary; các quyết định xóa7244/7245/7279 vẫn giữ.
+
+- K2 hiện có **48hộp/6frame**, chỉ thêm7454 so với bản trước. SHA256 LF mới: `3228ea6b6f206241c4ed3da824d5b4ad69a0f94dcba693e75af5780a76be9bf3`.
+- Kiểm camera cam01/cam07 và LiDAR trước/sau:109 điểm trong hộp; tâm18,199m; BEV-IoU lớn nhất với các hộpK1 cùng frame=0. Hình học người ước lượng trước đây được dùng lại sau đối chiếu; không tự thay số đo ngoài xác nhận. Giới hạn phần chân/toàn thân vẫn cần thận trọng.
+- `audit_log_r2.csv` thêm đúng mộtE5/nang đã sửa, round2/luot3, người được giaoVU, **MINH duyệt** vàAI thao tác;nguồnK1 vì người có hộp ởT nhưng bị xóa khiK1. box_id để trống vì không có trongK1; ghi ID lịch sử7446 và ID mới7454 trong ghi chú.
+- Ứng viên7446 đã được xử lý theo Minh duyệt, không còn chờ quyết định khôi phục. Không gán Minh duyệt thành Vũ xác nhận độc lập; không gán các quyết định xóa khác thànhE6.
+- Nhật ký/provenance cập nhật liên kết7446→7454. Cờ sau sửa ở `round2-L1-K2-flags.csv`:9 cờ,7454 không có cờ. BảnK2 47hộp trước khôi phục giữ trong commit `51044d9`, backup/data chỉ ởlocal.
+
+Các ca chưa rõ khác dưới đây vẫn giữ nguyên để Minh đối chiếu. Bản đầu ra mới không tự là xác nhận chất lượng toàn task. Chưa gộp main hoặc cập nhật báo cáo nhóm trong lần này; MINH nhận commit nhánh rồi gom audit/chạy lại báo cáo phụ thuộc.
+
+## Lịch sử rà trước Minh duyệt (trạng thái7446 đã được thay thế ở trên)
+
 Đầu vào nhận từ VAN commit `0351518`, nhánh `lab24/van-r2-l1-k1`: `r2_L1_K1.csv`, **47 hộp/6 frame**, task43/job42 máy MINH. Đã fetch main đến `2be6c88`, ghép commit bàn giao trong worktree riêng, nhánh `vu-round2-l1-k2-20261211`.
 
 ## Trạng thái lưu và xuất
