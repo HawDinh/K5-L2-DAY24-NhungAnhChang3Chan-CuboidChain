@@ -1,4 +1,26 @@
-# Bàn giao K2 L3 rà nhanh cho MINH
+# Bàn giao K2 L3 sau Vũ duyệt — 11/12/2026
+
+**Trạng thái hiện tại thay thế phần lịch sử bên dưới.** Vũ đã duyệt trong chat: “7291 chờ; 7313 xóa; 7357 giữ; 7374 chờ; 7353 giữ hướng.”
+
+| ID local K1 | Quyết định Vũ | Kết quả đã lưu |
+| --- | --- | --- |
+| 7291 | Chờ | Giữ hình học và occluded=1; chưa chốt đáy/kích thước. |
+| 7313 | Xóa | AI xóa đúng hộp s02f07 trên task44/job43 rồi Save. |
+| 7357 | Giữ | Giữ tâm và occluded=1; không ghi E7 là lỗi xác nhận. |
+| 7374 | Chờ | Giữ Truck dài 13,9 m và LOW_VISIBILITY chờ phân xử. |
+| 7353 | Giữ hướng | Giữ yaw=4,75 rad. |
+
+Đã xuất lại `r1_L3_K2.csv` từ dữ liệu CVAT local sau Save: **93 hộp / 6 frame**. So với K1: chỉ xóa ID 7313, không thêm hộp, toàn bộ trường CSV của 93 hộp còn lại không đổi (sai số <1e-9), rx=ry=0. SHA256 bản hiện tại: `67eb90990cf881a72e5edd2353524886e1f5abf7cd5f33574667467ecfbc58c4`.
+
+`audit_log_r1.csv` thêm đúng một dòng E6/chinh cho s02f07 #7313, tác giả VAN, người kiểm VU, lượt 3. Ghi nguồn T vì có trong T và không đổi ở K1; r0 L3 thiếu nên chưa truy nguồn PL. Không ghi E7 cũ của script thành lỗi thật. Ba dòng K1 L1 giữ nguyên. Nhật ký quyết định năm ca cập nhật trong `K2-L3-review-audit.csv`; provenance và cờ sau sửa đã cập nhật.
+
+Chỉ còn **7291 và 7374** chờ phân xử. Xác nhận năm ca không đồng nghĩa toàn bộ 93 hộp đạt hoặc đã quét đủ E5. Không ghi Gold/Release, không làm K2 L1 thay Văn. Task online của VAN không đổi; ngoại lệ bản sao local chưa có xác nhận coach.
+
+Bản K2 94 hộp trước duyệt giữ trong lịch sử commit `f637d04`; bản sao local trước/sau và JSON đọc lại không push. Nhánh này đã fetch/ghép main đến `c518cc1` trước cập nhật. Không sửa file MINH hoặc L1/L2 trong lần này.
+
+**MINH tiếp nhận:** fetch nhánh `vu-k2-l3-20261210`, tích hợp snapshot/audit mới rồi gom audit nhóm và chạy lại báo cáo phụ thuộc. Báo cáo/audit nhóm trên main trước cập nhật này chưa phản ánh lần xóa 7313; không coi các số cũ là đã được cập nhật.
+
+## Lịch sử trước khi Vũ duyệt (được thay thế bởi cập nhật phía trên)
 
 Đã đọc `MINH/NEXT-HANDOFF.md` và provenance K1 từ commit `09c9cc0`. K1 L1 đã push vào main tại merge commit `5d2b3e4` trước khi mở K2 L3. Công việc K2 ở nhánh riêng `vu-k2-l3-20261210` trong worktree riêng; không đổi nhánh ở checkout chat khác.
 
