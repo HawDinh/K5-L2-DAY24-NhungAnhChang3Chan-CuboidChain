@@ -1,26 +1,45 @@
 # Session Day 24 · NhungAnhChang3Chan
 
-Trạng thái: đã chốt frame và lịch hai vòng ngày 10/12/2026; chưa tạo task hoặc gán nhãn.
+Trạng thái: đã chốt frame và lịch hai vòng ngày 10/12/2026; đã tạo task L1 và nạp pre-label, chưa kiểm/sửa nhãn bằng người.
 
 - Level: L2
 - Thành viên theo thứ tự session.py: MINH, VU, VAN
 - Phân vai: xem TEAM.md và PHAN_CONG.md trong thư mục này.
 - Dữ liệu: gói Data-VF coach chỉ định; giữ ngoài repo, cấu hình đường dẫn máy MINH trong `local/data-vf.ps1`.
 - Kiểm cấu trúc dữ liệu: 5 sequence, 60 BIN mỗi sequence (300 BIN tổng cộng); mỗi sequence có 7 thư mục camera và 420 tệp camera. Không có BIN rỗng hoặc sai bội số 16 byte. `check_setup.py --data-vf` đã đạt; chưa đánh giá chất lượng nội dung ảnh/đám mây điểm.
-- Cập nhật môi trường máy MINH: CVAT backend/UI 2.83.0, SDK 2.83.0; URL http://localhost:8080 (8090 cũng hoạt động). UI/API và SDK xác thực đã đạt: đọc danh sách task, metadata, nhãn của task 3D. Token chỉ đọc kiểm thử đã thu hồi. Dữ liệu/task cũ đã sao lưu trước nâng; chưa tạo task lab24.
+- Cập nhật môi trường máy MINH: CVAT backend/UI 2.83.0, SDK 2.83.0; URL http://localhost:8080 (8090 cũng hoạt động). UI/API và SDK xác thực đã đạt. Đã tạo task lab24 L1 như bảng dưới; quyền ghi tạm thời dùng khi tạo task đã thu hồi.
 - Quyền chọn frame: coach cho nhóm tự chọn frame và SEED (theo thông tin nhóm cung cấp trong chat).
 - SEED nhóm chọn: **20261210**, theo ngày chốt danh sách 10/12/2026, không thử nhiều SEED để chọn cảnh dễ.
 - Danh sách chính: [frames.txt](frames.txt), 18 dòng, thứ tự L1 → L2 → L3. Bản local/frames.txt là bản sao để tương thích lệnh lab.
 - SHA256 danh sách frame do session.py in (UTF-8, mỗi mã một dòng, kết thúc LF): `b596b35ea99393386131a0b6e832120dda38e032929f001e92c935be63029940`.
 - Lịch: [vòng 1](schedule.csv), [vòng 2](schedule_r2.csv); giữ tác giả/frame, đổi K1/K2 ở vòng 2.
-- Cấu hình pre-label chung và căn cứ lựa chọn: CHƯA CHỐT
+- Cấu hình pre-label L1, đề xuất dùng chung cho nhóm: [prelabel_config.json](prelabel_config.json), sao chép nguyên bản `best_config.json` Day14 của MINH; đây là cấu hình duy nhất nhóm đã cung cấp lúc tạo L1. Trong báo cáo Day14, cấu hình này có chi phí sửa 33,0 trên tập A so với 36,2 của cấu hình gốc; chưa có phép so cấu hình giữa các thành viên trên cùng một frame. VU/VAN cần dùng cùng file cho L2/L3 hoặc thống nhất và ghi lại thay đổi trước khi nạp pre-label; không tự ghi đè r0 đã lưu.
 - Guideline v0 đã được nhóm thống nhất: CHƯA
 
 | Phần việc | Máy tác giả | Task ID | Frame theo schedule.csv |
 | --- | --- | --- | --- |
-| L1 | MINH | CHƯA TẠO | s01f15 s02f23 s03f06 s04f52 s05f32 s05f59 |
+| L1 | MINH | 43, job 42 | s01f15 s02f23 s03f06 s04f52 s05f32 s05f59 |
 | L2 | VU | CHƯA TẠO | s01f44 s02f54 s03f36 s03f50 s04f38 s05f19 |
 | L3 | VAN | CHƯA TẠO | s01f27 s02f07 s02f42 s03f24 s04f10 s05f01 |
+
+## Task L1 sẵn sàng kiểm/sửa nhãn
+
+- Task: `DAY24-NhungAnhChang3Chan-L1-MINH`, http://localhost:8080/tasks/43
+- Job gán cho tài khoản CVAT `ongbin123` (cùng tài khoản đã làm Day14): http://localhost:8080/tasks/43/jobs/42
+- PointPillars chạy mới trên đúng 6 frame, 4 lượt quay, `score_thr=0.4`, `min_points=5`, phạm vi 50 m; không dùng Gold hoặc nhãn tham chiếu làm đầu vào.
+- Đã nạp **95 cuboid Shape**, nguồn `auto`, 5 lớp Car/Truck/Bus/Cyclist/Pedestrian; bản dự đoán hiện có 81 Car, 13 Cyclist, 1 Pedestrian, chưa có Truck/Bus. Đây là nhãn gợi ý cần người kiểm, không phải kết quả hoàn thành.
+- Số hộp theo thứ tự frame: 13, 20, 18, 12, 23, 9. Hai hộp có cảnh báo kích thước từ detector cần kiểm lại; vẫn giữ nguyên dự đoán để làm r0.
+- Đã đọc lại API để kiểm đủ 6 PCD và 42 ảnh camera, đúng thứ tự frame, 95 hình học cuboid khớp đầu ra model, không có Track/Tag.
+- Snapshot trước khi người sửa: [snapshots/r0_L1.csv](snapshots/r0_L1.csv), dùng ID thực CVAT. Giữ nguyên tệp này; sau khi MINH sửa xong xuất tệp mới `r1_L1_T.csv` trước khi bàn giao K1.
+- SHA256 JSON dự đoán gốc (giữ local): `a2b41d019436fdf83f941ad6109711de8f35d9508d951a367fc0b0bcd1e31ed6`.
+- BIN/PCD/ZIP/ảnh và JSON dự đoán gốc nằm trong dữ liệu ngoài repo hoặc `local/`, không push lên GitHub.
+
+## Phối hợp trong ngày 10/12/2026
+
+Theo MINH cung cấp: đã gửi lời mời collaborator tới VAN và VU; chưa xác minh hai
+bạn chấp nhận. VU làm vào chiều nay. MINH có thể làm lượt T của L1 trước và giữ
+snapshot riêng; bàn giao K1 vòng 1 của L1 cho VU khi bạn có mặt, sau đó VAN kiểm K2.
+Giữ nguyên lịch hai vòng và ghi thời gian thực tế, không coi lượt kiểm chờ là đã xong.
 
 ## Cách chọn và kiểm lại
 

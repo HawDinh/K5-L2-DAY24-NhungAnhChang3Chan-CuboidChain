@@ -1,7 +1,8 @@
 # Kế hoạch nhóm lab24 · NhungAnhChang3Chan · L2
 
-Trạng thái ngày 10/12/2026: đã chia vai, chốt 18 frame, SEED và lịch hai vòng; chưa gán nhãn,
-chưa có số đo hay quyết định nghiệm thu. Đây là phân công theo yêu cầu đề, có thể
+Trạng thái ngày 10/12/2026: đã chia vai, chốt 18 frame, SEED và lịch hai vòng; L1
+đã có task 43/job 42, nạp 95 pre-label và lưu r0. Chưa kiểm/sửa nhãn bằng người,
+chưa có số đo chất lượng hay quyết định nghiệm thu. Đây là phân công theo yêu cầu đề, có thể
 đổi người phụ trách trước khi bắt đầu nếu nhóm có thế mạnh khác.
 
 ## 1. Kiểm tra tên repo
@@ -29,8 +30,9 @@ git clone https://github.com/HawDinh/K5-L2-DAY24-NhungAnhChang3Chan-CuboidChain.
 cd K5-L2-DAY24-NhungAnhChang3Chan-CuboidChain
 ```
 
-Chủ repo cần mời Vũ và Văn làm collaborator bằng tài khoản GitHub thật. Chưa có
-tên tài khoản của hai bạn trong thông tin đầu vào nên chưa thể kiểm tra bước này.
+Theo MINH cung cấp, đã gửi lời mời collaborator cho Vũ và Văn; chưa xác minh hai
+bạn chấp nhận. Vũ làm chiều ngày 10/12/2026. Minh bắt đầu lượt T của L1 trước;
+lượt K1 L1 vẫn chờ Vũ theo lịch, sau đó Văn kiểm K2. Ghi thời gian thực tế.
 Nhóm 3 người cần đúng 18 frame; đề cho phép N=3 khi lớp lẻ, cần coach xác nhận nếu
 quy mô nhóm chưa được duyệt.
 
@@ -138,7 +140,8 @@ Khởi động lại CVAT trên máy MINH nếu cần:
 Kết quả chuẩn bị trên máy hiện tại: đã tạo `.venv` với Python 3.11.7, cài numpy,
 matplotlib và cvat-sdk 2.83.0. `check_setup.py` chạy không có tham số đã mở được
 các lệnh starter; `pip check` không phát hiện xung đột phụ thuộc. Đã kiểm cấu trúc
-dữ liệu VF như bên dưới và kết nối API/SDK có xác thực như trên. Chưa tạo task lab24.
+dữ liệu VF như bên dưới và kết nối API/SDK có xác thực như trên. Task L1 đã sẵn sàng:
+http://localhost:8080/tasks/43/jobs/42. L2/L3 chưa tạo trên máy tác giả.
 
 **Cập nhật dữ liệu coach chỉ định:** gói trên máy MINH nằm ở
 `C:\Users\ADMIN\Downloads\Data-VF`, nhưng thư mục gốc dùng cho `--data-vf` là
@@ -180,7 +183,8 @@ Nếu cần tái tạo lịch, chạy hai lệnh với cùng thứ tự thành v
 SEED và SHA256 đã ghi trong `session.md`; bổ sung task ID, máy chủ task và cấu
 hình pre-label khi thực hành. Mỗi người lấy đúng sáu frame theo lịch. Repo Day 14
 trên máy MINH đã có `scripts/vf_cvat.py`, `scripts/pp_prelabel.py` và cấu hình
-`d14_2A202603129/best_config.json`; cần kiểm lại và thống nhất cấu hình chung theo đề.
+`d14_2A202603129/best_config.json`. L1 đã dùng bản sao [prelabel_config.json](prelabel_config.json)
+và lưu r0; xem căn cứ lựa chọn và lưu ý dùng chung cấu hình trong [session](session.md).
 
 ## 6. Làm Git để tránh sửa đè
 
