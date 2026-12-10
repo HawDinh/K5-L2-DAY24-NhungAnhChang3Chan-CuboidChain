@@ -1,0 +1,11 @@
+round,lat,stage,frame,local_id,author,action,before,after,note
+2,L1,T,s01f15,7191,MINH,delete,present,absent,"MINH approved D after AI camera/LiDAR review; author action, not K1 audit"
+2,L1,T,s01f15,7194,MINH,delete,present,absent,"MINH approved D after AI camera/LiDAR review; author action, not K1 audit"
+2,L1,T,s03f06,7227,MINH,delete,present,absent,"MINH approved D after AI camera/LiDAR review; author action, not K1 audit"
+2,L1,T,s03f06,7229,MINH,delete,present,absent,"MINH approved D after AI camera/LiDAR review; author action, not K1 audit"
+2,L1,T,s03f06,7233,MINH,delete,present,absent,"MINH approved D after AI camera/LiDAR review; author action, not K1 audit"
+2,L1,T,s05f32,7257,MINH,delete,present,absent,"MINH approved D after AI camera/LiDAR review; author action, not K1 audit"
+2,L1,T,s02f23,7201,MINH,occluded,0,1,MINH approved O; geometry unchanged
+2,L1,T,s05f59,7271,MINH,occluded,0,1,MINH approved O; geometry unchanged
+2,L1,T,s05f59,7272,MINH,occluded,0,1,MINH approved O; geometry unchanged
+2,L1,T,s04f52,7448,MINH,z/h,"{""z"": -0.5909, ""h"": 1.4304}","{""z"": -0.82785, ""h"": 1.9043}",MINH approved G; top unchanged; bottom=-1.78

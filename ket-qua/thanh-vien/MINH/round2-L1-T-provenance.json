@@ -1,0 +1,68 @@
+{
+  "stage": "r2_L1_T",
+  "status": "saved_exported_ready_for_K1",
+  "task_id": 43,
+  "job_id": 42,
+  "assigned_author": "MINH",
+  "actual_method": "AI-assisted review and SDK edits; MINH explicitly approved all D/G/O groups in this chat",
+  "saved_at_utc": "2026-12-10T18:38:24.685393+00:00",
+  "source_snapshot": "ket-qua/snapshots/r1_L1_POST_REVIEW.csv",
+  "source_sha256": "d0bc319b356afd8c5b49187dbad1faabc83d0f9727d5839bbeca654d930ad0c4",
+  "before": 57,
+  "after": 51,
+  "deleted_ids": [
+    7191,
+    7194,
+    7227,
+    7229,
+    7233,
+    7257
+  ],
+  "geometry_changes": {
+    "7448": {
+      "old": {
+        "z": -0.5909,
+        "h": 1.4304
+      },
+      "new": {
+        "z": -0.82785,
+        "h": 1.9043
+      },
+      "top_preserved": true
+    }
+  },
+  "occluded_0_to_1_ids": [
+    7201,
+    7271,
+    7272
+  ],
+  "unrelated_fields_unchanged": true,
+  "no_new_ids": true,
+  "counts_by_frame": {
+    "s01f15": 6,
+    "s02f23": 12,
+    "s03f06": 10,
+    "s04f52": 11,
+    "s05f32": 8,
+    "s05f59": 4
+  },
+  "counts_by_class": {
+    "Bus": 1,
+    "Car": 43,
+    "Pedestrian": 4,
+    "Cyclist": 3
+  },
+  "snapshot": "ket-qua/snapshots/r2_L1_T.csv",
+  "snapshot_sha256": "e359730c2853a7462ecfa9944ad7fd12962f3b8d9836b3230f8d58ca0823bf92",
+  "held_for_K1": [
+    7243,
+    7244,
+    7245,
+    7255,
+    7279,
+    7280,
+    7446
+  ],
+  "quality_passed": false,
+  "coach_CR_approval_claimed": false
+}

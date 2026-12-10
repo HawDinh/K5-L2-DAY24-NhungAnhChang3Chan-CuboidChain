@@ -1,3 +1,5 @@
+> Cập nhật sau MINH duyệt D/G/O: đã lưu và xuất r2_L1_T.csv từ CVAT,51hộp. Tác giả đã bàn giao VAN nhận K1; các câu “chưa áp dụng/chờ quyết định” bên dưới giữ làm lịch sử. Nguồn chính xác tại round2-L1-T-provenance.json; prompt tiếp nhận tại round2-L1-T-handoff.md. Còn9cờscript, chưa ký đạt chất lượng toàn task.
+
 # L1 - lượt tác giả vòng 2 - MINH rà, chờ quyết định
 
 Task43/job42: http://localhost:8080/tasks/43/jobs/42.
