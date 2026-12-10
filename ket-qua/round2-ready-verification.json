@@ -1,0 +1,31 @@
+{
+  "verified_at_utc": "2026-12-10T17:48:21.173058+00:00",
+  "scope": "read_only_server_snapshot_consistency_not_quality",
+  "parts": [
+    {
+      "part": "L1",
+      "task_id": 43,
+      "shapes": 57,
+      "snapshot_sha256": "d0bc319b356afd8c5b49187dbad1faabc83d0f9727d5839bbeca654d930ad0c4",
+      "matches_saved_server_state": true,
+      "geometry_differences": []
+    },
+    {
+      "part": "L2",
+      "task_id": 45,
+      "shapes": 65,
+      "snapshot_sha256": "b665255f9d6964ecf0d0c1890a119d6818ac44aef0d8783409f69903d24127c3",
+      "matches_saved_server_state": true,
+      "geometry_differences": []
+    },
+    {
+      "part": "L3",
+      "task_id": 44,
+      "shapes": 93,
+      "snapshot_sha256": "c82fe6cc4092ab45db348550435b96e5e0e56bb33e267947327d4d585a85609a",
+      "matches_saved_server_state": true,
+      "geometry_differences": []
+    }
+  ],
+  "temporary_read_token_removed": true
+}

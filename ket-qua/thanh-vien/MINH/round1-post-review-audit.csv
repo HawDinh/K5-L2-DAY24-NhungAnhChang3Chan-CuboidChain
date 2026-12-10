@@ -1,2 +1,12 @@
 stage,part,frame,local_id,reviewer,candidate_error,action,before_x,before_y,after_x,after_y,note
 POST_K2,L3,s05f01,7374,MINH,E7,center correction,-0.24,14.7,-0.2482419744873713,11.250009844962372,AI assisted; preserve 7m length and old visible front plane; not inserted into VU K2 audit or scored against K1
+POST_K2,L1,s01f15,7187,MINH,E8,occluded 0->1,,,,,B1-7187; MINH approved; AI fit/SDK readback; source_id=7187; not inserted into assigned K2 audit
+POST_K2,L1,s03f06,7234,MINH,E8,occluded 0->1,,,,,B1-7234; MINH approved; AI fit/SDK readback; source_id=7234; not inserted into assigned K2 audit
+POST_K2,L1,s04f52,7243,MINH,E8,occluded 0->1,,,,,B1-7243; MINH approved; AI fit/SDK readback; source_id=7243; not inserted into assigned K2 audit
+POST_K2,L1,s05f32,7250,MINH,E8,occluded 0->1,,,,,B1-7250; MINH approved; AI fit/SDK readback; source_id=7250; not inserted into assigned K2 audit
+POST_K2,L1,s04f52,7448,MINH,restoration/addition,restore with new ID,,,-5.9622,-15.7565,A1; MINH approved; AI fit/SDK readback; source_id=7241; not inserted into assigned K2 audit
+POST_K2,L1,s02f23,7449,MINH,restoration/addition,add missing object,,,-8.7,-19.15,C3; MINH approved; AI fit/SDK readback; source_id=None; not inserted into assigned K2 audit
+POST_K2,L1,s05f32,7450,MINH,restoration/addition,add missing object,,,-6.58,-48.42,C5; MINH approved; AI fit/SDK readback; source_id=None; not inserted into assigned K2 audit
+POST_K2,L2,s01f44,7451,MINH,restoration/addition,restore with new ID,,,0.03131309750591556,-21.11423075237568,A2; MINH approved; AI fit/SDK readback; source_id=4729; not inserted into assigned K2 audit
+POST_K2,L2,s05f19,7452,MINH,restoration/addition,restore with new ID,,,-16.309395486029214,15.31955357889793,A3; MINH approved; AI fit/SDK readback; source_id=4836; not inserted into assigned K2 audit
+POST_K2,L2,s05f19,7453,MINH,restoration/addition,restore with new ID,,,-4.349447911449718,46.97626716812692,A4; MINH approved; AI fit/SDK readback; source_id=4837; not inserted into assigned K2 audit

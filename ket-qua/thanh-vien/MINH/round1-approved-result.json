@@ -1,0 +1,227 @@
+{
+  "status": "applied_readback_verified",
+  "stage": "MINH_post_round1_adjudication",
+  "approved_by": "MINH",
+  "approval_source": "Explicit approval of round1 review table in this chat",
+  "saved_at_utc": "2026-12-10T17:45:01.748907+00:00",
+  "actor": "MINH with AI assistance; no VAN/VU signoff implied",
+  "results": [
+    {
+      "part": "L1",
+      "task_id": 43,
+      "before": 54,
+      "after": 57,
+      "created_ids": [
+        7448,
+        7449,
+        7450
+      ],
+      "updated_occluded_ids": [
+        7187,
+        7234,
+        7243,
+        7250
+      ],
+      "snapshot": "ket-qua/snapshots/r1_L1_POST_REVIEW.csv",
+      "sha256": "d0bc319b356afd8c5b49187dbad1faabc83d0f9727d5839bbeca654d930ad0c4",
+      "unrelated_fields_unchanged": true
+    },
+    {
+      "part": "L2",
+      "task_id": 45,
+      "before": 62,
+      "after": 65,
+      "created_ids": [
+        7451,
+        7452,
+        7453
+      ],
+      "updated_occluded_ids": [],
+      "snapshot": "ket-qua/snapshots/r1_L2_POST_REVIEW.csv",
+      "sha256": "b665255f9d6964ecf0d0c1890a119d6818ac44aef0d8783409f69903d24127c3",
+      "unrelated_fields_unchanged": true
+    }
+  ],
+  "changes": [
+    {
+      "proposal_id": "B1-7187",
+      "part": "L1",
+      "frame": "s01f15",
+      "source_id": 7187,
+      "local_id": 7187,
+      "class": "Car",
+      "action": "occluded 0->1",
+      "task_id": 43
+    },
+    {
+      "proposal_id": "B1-7234",
+      "part": "L1",
+      "frame": "s03f06",
+      "source_id": 7234,
+      "local_id": 7234,
+      "class": "Car",
+      "action": "occluded 0->1",
+      "task_id": 43
+    },
+    {
+      "proposal_id": "B1-7243",
+      "part": "L1",
+      "frame": "s04f52",
+      "source_id": 7243,
+      "local_id": 7243,
+      "class": "Pedestrian",
+      "action": "occluded 0->1",
+      "task_id": 43
+    },
+    {
+      "proposal_id": "B1-7250",
+      "part": "L1",
+      "frame": "s05f32",
+      "source_id": 7250,
+      "local_id": 7250,
+      "class": "Car",
+      "action": "occluded 0->1",
+      "task_id": 43
+    },
+    {
+      "proposal_id": "A1",
+      "part": "L1",
+      "frame": "s04f52",
+      "source_id": 7241,
+      "class": "Car",
+      "method": "restore approved initial geometry; not a quality signoff",
+      "points_in_box": 223,
+      "center_radius_m": 16.846813380874142,
+      "local_id": 7448,
+      "task_id": 43,
+      "action": "restore with new ID",
+      "geometry": {
+        "x": -5.9622,
+        "y": -15.7565,
+        "z": -0.5909,
+        "l": 4.4296,
+        "w": 1.7623,
+        "h": 1.4304,
+        "yaw": 1.6625,
+        "occluded": 1
+      }
+    },
+    {
+      "proposal_id": "C3",
+      "part": "L1",
+      "frame": "s02f23",
+      "source_id": null,
+      "class": "Pedestrian",
+      "method": "36 body points matched in cam01/cam07 at20.7-21.3m; excludes shelter foreground at18.9m; heading estimated",
+      "points_in_box": 36,
+      "center_radius_m": 21.033604065875156,
+      "local_id": 7449,
+      "task_id": 43,
+      "action": "add missing object",
+      "geometry": {
+        "x": -8.7,
+        "y": -19.15,
+        "z": -0.72,
+        "l": 0.6,
+        "w": 0.65,
+        "h": 1.7,
+        "yaw": 1.0,
+        "occluded": 1
+      }
+    },
+    {
+      "proposal_id": "C5",
+      "part": "L1",
+      "frame": "s05f32",
+      "source_id": null,
+      "class": "Car",
+      "method": "rear surface around y=-46.22, body length estimated4.4m extending away; local road about-1.74m; center range checked <=50m",
+      "points_in_box": 36,
+      "center_radius_m": 48.86504681262467,
+      "local_id": 7450,
+      "task_id": 43,
+      "action": "add missing object",
+      "geometry": {
+        "x": -6.58,
+        "y": -48.42,
+        "z": -1.0,
+        "l": 4.4,
+        "w": 1.85,
+        "h": 1.5,
+        "yaw": 4.71238898038469,
+        "occluded": 0
+      }
+    },
+    {
+      "proposal_id": "A2",
+      "part": "L2",
+      "frame": "s01f44",
+      "source_id": 4729,
+      "class": "Car",
+      "method": "restore approved initial geometry; not a quality signoff",
+      "points_in_box": 51,
+      "center_radius_m": 21.114253971538805,
+      "local_id": 7451,
+      "task_id": 45,
+      "action": "restore with new ID",
+      "geometry": {
+        "x": 0.03131309750591556,
+        "y": -21.11423075237568,
+        "z": -1.0002014306582443,
+        "l": 3.9017,
+        "w": 1.666251229159796,
+        "h": 1.551077104866581,
+        "yaw": 4.677768440916975,
+        "occluded": 1
+      }
+    },
+    {
+      "proposal_id": "A3",
+      "part": "L2",
+      "frame": "s05f19",
+      "source_id": 4836,
+      "class": "Car",
+      "method": "restore approved initial geometry; not a quality signoff",
+      "points_in_box": 236,
+      "center_radius_m": 22.375993899186568,
+      "local_id": 7452,
+      "task_id": 45,
+      "action": "restore with new ID",
+      "geometry": {
+        "x": -16.309395486029214,
+        "y": 15.31955357889793,
+        "z": -0.6646,
+        "l": 4.6493519923080315,
+        "w": 1.9729441420018012,
+        "h": 1.461,
+        "yaw": 4.756295395336063,
+        "occluded": 1
+      }
+    },
+    {
+      "proposal_id": "A4",
+      "part": "L2",
+      "frame": "s05f19",
+      "source_id": 4837,
+      "class": "Truck",
+      "method": "approved front-body width draft; W2.8m and local-v shift0.34m; hidden length still unverified",
+      "points_in_box": 226,
+      "center_radius_m": 47.177191249433804,
+      "local_id": 7453,
+      "task_id": 45,
+      "action": "restore with new ID",
+      "geometry": {
+        "x": -4.349447911449718,
+        "y": 46.97626716812692,
+        "z": -0.04935880733797515,
+        "l": 11.972394219222522,
+        "w": 2.8,
+        "h": 3.54462560358905,
+        "yaw": 4.748297383036537,
+        "occluded": 0
+      }
+    }
+  ],
+  "historical_K2_snapshots_unchanged": true,
+  "quality_passed": false
+}

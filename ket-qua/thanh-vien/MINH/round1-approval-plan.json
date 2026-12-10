@@ -1,6 +1,6 @@
 {
-  "status": "awaiting_MINH_approval",
-  "annotation_mutations_in_this_review": 1,
+  "status": "approved_proposals_applied",
+  "annotation_mutations_in_this_review": 11,
   "scope": "post-round1 adjudication proposals; historical K2 snapshots must remain immutable",
   "source_snapshots": {
     "L1": {
@@ -24,7 +24,7 @@
       "proposal_id": "A1",
       "part": "L1",
       "source_id": 7241,
-      "approved": false,
+      "approved": true,
       "action": "restore_with_new_server_ID",
       "initial_geometry": {
         "x": -5.9622,
@@ -38,13 +38,17 @@
         "class": "Car",
         "occluded": 1
       },
-      "quality_passed": false
+      "quality_passed": false,
+      "applied": true,
+      "approval_by": "MINH",
+      "approval_source": "Explicit approval of round1 review table in this chat",
+      "result_local_id": 7448
     },
     {
       "proposal_id": "A2",
       "part": "L2",
       "source_id": 4729,
-      "approved": false,
+      "approved": true,
       "action": "restore_with_new_server_ID",
       "initial_geometry": {
         "x": 0.03131309750591556,
@@ -58,13 +62,17 @@
         "class": "Car",
         "occluded": 1
       },
-      "quality_passed": false
+      "quality_passed": false,
+      "applied": true,
+      "approval_by": "MINH",
+      "approval_source": "Explicit approval of round1 review table in this chat",
+      "result_local_id": 7451
     },
     {
       "proposal_id": "A3",
       "part": "L2",
       "source_id": 4836,
-      "approved": false,
+      "approved": true,
       "action": "restore_with_new_server_ID",
       "initial_geometry": {
         "x": -16.309395486029214,
@@ -78,13 +86,17 @@
         "class": "Car",
         "occluded": 1
       },
-      "quality_passed": false
+      "quality_passed": false,
+      "applied": true,
+      "approval_by": "MINH",
+      "approval_source": "Explicit approval of round1 review table in this chat",
+      "result_local_id": 7452
     },
     {
       "proposal_id": "A4",
       "part": "L2",
       "source_id": 4837,
-      "approved": false,
+      "approved": true,
       "action": "restore_with_new_server_ID",
       "initial_geometry": {
         "x": -4.689228734727249,
@@ -105,7 +117,11 @@
         "x": -4.3494,
         "y": 46.9763,
         "hidden_length_verified": false
-      }
+      },
+      "applied": true,
+      "approval_by": "MINH",
+      "approval_source": "Explicit approval of round1 review table in this chat",
+      "result_local_id": 7453
     }
   ],
   "occluded_updates": [
@@ -116,7 +132,11 @@
       "local_id": 7187,
       "old": false,
       "new": true,
-      "approved": false
+      "approved": true,
+      "applied": true,
+      "approval_by": "MINH",
+      "approval_source": "Explicit approval of round1 review table in this chat",
+      "result_local_id": 7187
     },
     {
       "proposal_id": "B1-7234",
@@ -125,7 +145,11 @@
       "local_id": 7234,
       "old": false,
       "new": true,
-      "approved": false
+      "approved": true,
+      "applied": true,
+      "approval_by": "MINH",
+      "approval_source": "Explicit approval of round1 review table in this chat",
+      "result_local_id": 7234
     },
     {
       "proposal_id": "B1-7243",
@@ -134,7 +158,11 @@
       "local_id": 7243,
       "old": false,
       "new": true,
-      "approved": false
+      "approved": true,
+      "applied": true,
+      "approval_by": "MINH",
+      "approval_source": "Explicit approval of round1 review table in this chat",
+      "result_local_id": 7243
     },
     {
       "proposal_id": "B1-7250",
@@ -143,7 +171,11 @@
       "local_id": 7250,
       "old": false,
       "new": true,
-      "approved": false
+      "approved": true,
+      "applied": true,
+      "approval_by": "MINH",
+      "approval_source": "Explicit approval of round1 review table in this chat",
+      "result_local_id": 7250
     }
   ],
   "missing_objects": [
@@ -151,7 +183,7 @@
       "proposal_id": "C3",
       "frame": "s02f23",
       "class": "Pedestrian",
-      "approved": false,
+      "approved": true,
       "evidence_roi": "E5-PED2",
       "observed_surface_median_xyz_NOT_box_center": [
         -7.569,
@@ -165,13 +197,17 @@
       "selected_points": 57,
       "needs_cuboid_fitting_before_save": true,
       "association_warning": "ROI points may lie on foreground shelter or background; confirm target depth before fitting",
-      "prior_VAN_no_label_decision_requires_revisit": true
+      "prior_VAN_no_label_decision_requires_revisit": true,
+      "applied": true,
+      "approval_by": "MINH",
+      "approval_source": "Explicit approval of round1 review table in this chat",
+      "result_local_id": 7449
     },
     {
       "proposal_id": "C5",
       "frame": "s05f32",
       "class": "Car",
-      "approved": false,
+      "approved": true,
       "evidence_roi": "E5-WHITECAR",
       "observed_surface_median_xyz_NOT_box_center": [
         -6.561,
@@ -185,7 +221,11 @@
       "selected_points": 36,
       "needs_cuboid_fitting_before_save": true,
       "association_warning": "rear surface range; fitted center must remain <=50m",
-      "prior_VAN_no_label_decision_requires_revisit": true
+      "prior_VAN_no_label_decision_requires_revisit": true,
+      "applied": true,
+      "approval_by": "MINH",
+      "approval_source": "Explicit approval of round1 review table in this chat",
+      "result_local_id": 7450
     }
   ],
   "applied_by_MINH_post_K2": {
@@ -271,5 +311,13 @@
       "part": "L3",
       "source_id": 2013981742
     }
-  ]
+  ],
+  "approval_source": "Explicit MINH approval in chat",
+  "applied_result": "ket-qua/thanh-vien/MINH/round1-approved-result.json",
+  "additional_changes_applied_after_latest_approval": 10,
+  "current_working_snapshots": {
+    "L1": "ket-qua/snapshots/r1_L1_POST_REVIEW.csv",
+    "L2": "ket-qua/snapshots/r1_L2_POST_REVIEW.csv",
+    "L3": "ket-qua/snapshots/r1_L3_POST_REVIEW.csv"
+  }
 }

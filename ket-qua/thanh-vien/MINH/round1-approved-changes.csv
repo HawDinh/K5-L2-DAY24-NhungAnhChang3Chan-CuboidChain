@@ -1,0 +1,11 @@
+proposal_id,part,frame,source_id,local_id,class,action,task_id
+B1-7187,L1,s01f15,7187,7187,Car,occluded 0->1,43
+B1-7234,L1,s03f06,7234,7234,Car,occluded 0->1,43
+B1-7243,L1,s04f52,7243,7243,Pedestrian,occluded 0->1,43
+B1-7250,L1,s05f32,7250,7250,Car,occluded 0->1,43
+A1,L1,s04f52,7241,7448,Car,restore with new ID,43
+C3,L1,s02f23,,7449,Pedestrian,add missing object,43
+C5,L1,s05f32,,7450,Car,add missing object,43
+A2,L2,s01f44,4729,7451,Car,restore with new ID,45
+A3,L2,s05f19,4836,7452,Car,restore with new ID,45
+A4,L2,s05f19,4837,7453,Truck,restore with new ID,45

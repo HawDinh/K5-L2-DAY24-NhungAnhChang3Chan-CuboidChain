@@ -1,0 +1,42 @@
+{
+  "prepared_date_local": "2026-12-11",
+  "prepared_from_commit": "c1e1415",
+  "working_group_approval": "MINH approved round1 review proposals in chat; applied and verified",
+  "parts": {
+    "L1": {
+      "task_id": 43,
+      "job_id": 42,
+      "url": "http://localhost:8080/tasks/43/jobs/42",
+      "snapshot": "ket-qua/snapshots/r1_L1_POST_REVIEW.csv",
+      "cuboids": 57,
+      "sha256": "d0bc319b356afd8c5b49187dbad1faabc83d0f9727d5839bbeca654d930ad0c4",
+      "round2_status": "ready_for_author_review_not_started"
+    },
+    "L2": {
+      "task_id": 45,
+      "job_id": 44,
+      "url": "http://localhost:8080/tasks/45/jobs/44",
+      "snapshot": "ket-qua/snapshots/r1_L2_POST_REVIEW.csv",
+      "cuboids": 65,
+      "sha256": "b665255f9d6964ecf0d0c1890a119d6818ac44aef0d8783409f69903d24127c3",
+      "round2_status": "ready_for_author_review_not_started"
+    },
+    "L3": {
+      "task_id": 44,
+      "job_id": 43,
+      "url": "http://localhost:8080/tasks/44/jobs/43",
+      "snapshot": "ket-qua/snapshots/r1_L3_POST_REVIEW.csv",
+      "cuboids": 93,
+      "sha256": "c82fe6cc4092ab45db348550435b96e5e0e56bb33e267947327d4d585a85609a",
+      "round2_status": "ready_for_author_review_not_started"
+    }
+  },
+  "total_cuboids": 215,
+  "guideline": "ket-qua/guideline_v1.md",
+  "effective_rules": "unchanged v0; all three CRs remain pending",
+  "coach_approved_CR_count": 0,
+  "round2_not_yet_performed": true,
+  "historical_round1_K2_preserved": true,
+  "schedule": "ket-qua/schedule_r2.csv",
+  "handoff": "ket-qua/round2-handoff.md"
+}

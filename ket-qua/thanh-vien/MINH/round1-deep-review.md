@@ -1,3 +1,5 @@
+> MINH đã duyệt và đã áp dụng các đề nghị A1-A4, B1 và C3/C5 trong chat. Kết quả đọc lại: L1=57,L2=65,L3=93, tổng215 hộp. Bảng dưới giữ làm lịch sử căn cứ, không còn là yêu cầu duyệt các nhóm này. Xem round1-approved-result.json và round1-approved-changes.csv để lấy ID mới; nguồn vòng2 là các bản POST_REVIEW trong round2-baselines.json.
+
 # Rà bổ sung vòng 1 để MINH duyệt - 11/12/2026
 
 ## Trạng thái và phạm vi
