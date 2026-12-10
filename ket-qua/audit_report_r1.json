@@ -2,6 +2,11 @@
   "loi_tac_gia": [
     {
       "tac_gia": "MINH",
+      "ma_loi": "E5",
+      "so_loi": 3
+    },
+    {
+      "tac_gia": "MINH",
       "ma_loi": "E6",
       "so_loi": 1
     },
@@ -12,9 +17,35 @@
     },
     {
       "tac_gia": "VAN",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "VAN",
+      "ma_loi": "E6",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "VAN",
       "ma_loi": "E8",
       "so_loi": 1
     }
   ],
-  "loi_con_ton_sau_k1": []
+  "loi_con_ton_sau_k1": [
+    {
+      "k1": "MINH",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "k1": "MINH",
+      "ma_loi": "E6",
+      "so_loi": 1
+    },
+    {
+      "k1": "VU",
+      "ma_loi": "E5",
+      "so_loi": 3
+    }
+  ]
 }

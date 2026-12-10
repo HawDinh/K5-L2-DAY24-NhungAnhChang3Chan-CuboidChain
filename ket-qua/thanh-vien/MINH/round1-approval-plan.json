@@ -1,0 +1,275 @@
+{
+  "status": "awaiting_MINH_approval",
+  "annotation_mutations_in_this_review": 1,
+  "scope": "post-round1 adjudication proposals; historical K2 snapshots must remain immutable",
+  "source_snapshots": {
+    "L1": {
+      "file": "ket-qua/snapshots/r1_L1_K2.csv",
+      "sha256": "28265dd9f7c77c77f1ff16176270aa766e0d9b81086a24e1565a5241ae07f14c",
+      "count": 54
+    },
+    "L2": {
+      "file": "ket-qua/snapshots/r1_L2_K2.csv",
+      "sha256": "427e0d72f9bce971117a3f5fb4442ba1c1db904f69f6220c6e81a66cd0815726",
+      "count": 62
+    },
+    "L3": {
+      "file": "ket-qua/snapshots/r1_L3_K2.csv",
+      "sha256": "99ce68caf6630391d4b5aa8474aef431e719e164fa241af9c1ae71040023dcf5",
+      "count": 93
+    }
+  },
+  "restore": [
+    {
+      "proposal_id": "A1",
+      "part": "L1",
+      "source_id": 7241,
+      "approved": false,
+      "action": "restore_with_new_server_ID",
+      "initial_geometry": {
+        "x": -5.9622,
+        "y": -15.7565,
+        "z": -0.5909,
+        "l": 4.4296,
+        "w": 1.7623,
+        "h": 1.4304,
+        "yaw": 1.6625,
+        "frame": "s04f52",
+        "class": "Car",
+        "occluded": 1
+      },
+      "quality_passed": false
+    },
+    {
+      "proposal_id": "A2",
+      "part": "L2",
+      "source_id": 4729,
+      "approved": false,
+      "action": "restore_with_new_server_ID",
+      "initial_geometry": {
+        "x": 0.03131309750591556,
+        "y": -21.11423075237568,
+        "z": -1.0002014306582443,
+        "l": 3.9017,
+        "w": 1.666251229159796,
+        "h": 1.551077104866581,
+        "yaw": 4.677768440916975,
+        "frame": "s01f44",
+        "class": "Car",
+        "occluded": 1
+      },
+      "quality_passed": false
+    },
+    {
+      "proposal_id": "A3",
+      "part": "L2",
+      "source_id": 4836,
+      "approved": false,
+      "action": "restore_with_new_server_ID",
+      "initial_geometry": {
+        "x": -16.309395486029214,
+        "y": 15.31955357889793,
+        "z": -0.6646,
+        "l": 4.6493519923080315,
+        "w": 1.9729441420018012,
+        "h": 1.461,
+        "yaw": 4.756295395336063,
+        "frame": "s05f19",
+        "class": "Car",
+        "occluded": 1
+      },
+      "quality_passed": false
+    },
+    {
+      "proposal_id": "A4",
+      "part": "L2",
+      "source_id": 4837,
+      "approved": false,
+      "action": "restore_with_new_server_ID",
+      "initial_geometry": {
+        "x": -4.689228734727249,
+        "y": 46.96406093476672,
+        "z": -0.04935880733797515,
+        "l": 11.972394219222522,
+        "w": 3.9973257103795055,
+        "h": 3.54462560358905,
+        "yaw": 4.748297383036537,
+        "frame": "s05f19",
+        "class": "Truck",
+        "occluded": 0
+      },
+      "quality_passed": false,
+      "optional_width_draft": {
+        "w": 2.8,
+        "local_v_shift": 0.34,
+        "x": -4.3494,
+        "y": 46.9763,
+        "hidden_length_verified": false
+      }
+    }
+  ],
+  "occluded_updates": [
+    {
+      "proposal_id": "B1-7187",
+      "task_id": 43,
+      "frame": "s01f15",
+      "local_id": 7187,
+      "old": false,
+      "new": true,
+      "approved": false
+    },
+    {
+      "proposal_id": "B1-7234",
+      "task_id": 43,
+      "frame": "s03f06",
+      "local_id": 7234,
+      "old": false,
+      "new": true,
+      "approved": false
+    },
+    {
+      "proposal_id": "B1-7243",
+      "task_id": 43,
+      "frame": "s04f52",
+      "local_id": 7243,
+      "old": false,
+      "new": true,
+      "approved": false
+    },
+    {
+      "proposal_id": "B1-7250",
+      "task_id": 43,
+      "frame": "s05f32",
+      "local_id": 7250,
+      "old": false,
+      "new": true,
+      "approved": false
+    }
+  ],
+  "missing_objects": [
+    {
+      "proposal_id": "C3",
+      "frame": "s02f23",
+      "class": "Pedestrian",
+      "approved": false,
+      "evidence_roi": "E5-PED2",
+      "observed_surface_median_xyz_NOT_box_center": [
+        -7.569,
+        -17.279,
+        -0.805
+      ],
+      "selected_point_radius_interval": [
+        18.7,
+        19.3
+      ],
+      "selected_points": 57,
+      "needs_cuboid_fitting_before_save": true,
+      "association_warning": "ROI points may lie on foreground shelter or background; confirm target depth before fitting",
+      "prior_VAN_no_label_decision_requires_revisit": true
+    },
+    {
+      "proposal_id": "C5",
+      "frame": "s05f32",
+      "class": "Car",
+      "approved": false,
+      "evidence_roi": "E5-WHITECAR",
+      "observed_surface_median_xyz_NOT_box_center": [
+        -6.561,
+        -46.299,
+        -1.163
+      ],
+      "selected_point_radius_interval": [
+        46.0,
+        49.0
+      ],
+      "selected_points": 36,
+      "needs_cuboid_fitting_before_save": true,
+      "association_warning": "rear surface range; fitted center must remain <=50m",
+      "prior_VAN_no_label_decision_requires_revisit": true
+    }
+  ],
+  "applied_by_MINH_post_K2": {
+    "stage": "MINH_post_K2_review",
+    "task_id": 44,
+    "job_id": 43,
+    "reviewer": "MINH",
+    "method": "AI-assisted corrective edit authorized in MINH chat; not a VU review or a new independent pass",
+    "saved_at_utc": "2026-12-10T17:36:37.225718+00:00",
+    "local_id": 7374,
+    "source_id": 2013981826,
+    "changed_fields": [
+      "x",
+      "y"
+    ],
+    "before_center": {
+      "x": -0.24,
+      "y": 14.7
+    },
+    "after_center": {
+      "x": -0.2482419744873713,
+      "y": 11.250009844962372
+    },
+    "length_kept_m": 7.0,
+    "points_before": 0,
+    "points_after": 2910,
+    "verified_cuboids": 93,
+    "all_other_fields_unchanged": true,
+    "historical_K2_unchanged": true,
+    "historical_K2_sha256": "99ce68caf6630391d4b5aa8474aef431e719e164fa241af9c1ae71040023dcf5",
+    "post_review_snapshot": "ket-qua/snapshots/r1_L3_POST_REVIEW.csv",
+    "post_review_sha256": "c82fe6cc4092ab45db348550435b96e5e0e56bb33e267947327d4d585a85609a",
+    "quality_passed": false,
+    "hidden_rear_length_measured": false
+  },
+  "current_L3_working_snapshot": "ket-qua/snapshots/r1_L3_POST_REVIEW.csv",
+  "already_resolved_in_other_chats": [
+    {
+      "case": "C1",
+      "action": "Bus added as7445; VAN approved L10.2m",
+      "commit": "40a19e0"
+    },
+    {
+      "case": "C2",
+      "action": "black-clothed Pedestrian added as7446; do not duplicate from foreground ROI cluster",
+      "commit": "7815070"
+    },
+    {
+      "case": "C4",
+      "action": "Cyclist added as7447",
+      "commit": "7815070"
+    },
+    {
+      "source_id": 2013981764,
+      "local_id": 7313,
+      "action": "VU approved deletion",
+      "commit": "40ef8d3"
+    }
+  ],
+  "not_authorized_for_automatic_application": [
+    "Missing-object median point coordinates are not cuboid centers",
+    "Truck4837 draft does not establish hidden length",
+    "No fabricated human confirmations or E1-E8 audit rows"
+  ],
+  "requires_adjudication": [
+    {
+      "part": "L1",
+      "source_id": 7189
+    },
+    {
+      "part": "L1",
+      "source_id": 7280
+    },
+    {
+      "part": "L2",
+      "source_id": 4798
+    },
+    {
+      "part": "L2",
+      "source_id": 4824
+    },
+    {
+      "part": "L3",
+      "source_id": 2013981742
+    }
+  ]
+}

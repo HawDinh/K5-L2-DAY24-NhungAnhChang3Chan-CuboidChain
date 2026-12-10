@@ -1,0 +1,35 @@
+{
+  "verified_at_utc": "2026-12-10T17:33:26.059477+00:00",
+  "scope": "read_only_server_snapshot_consistency_not_quality",
+  "parts": [
+    {
+      "part": "L1",
+      "task_id": 43,
+      "shapes": 54,
+      "snapshot_sha256": "28265dd9f7c77c77f1ff16176270aa766e0d9b81086a24e1565a5241ae07f14c",
+      "matches_saved_server_state": true,
+      "geometry_differences": []
+    },
+    {
+      "part": "L2",
+      "task_id": 45,
+      "shapes": 62,
+      "snapshot_sha256": "427e0d72f9bce971117a3f5fb4442ba1c1db904f69f6220c6e81a66cd0815726",
+      "matches_saved_server_state": true,
+      "geometry_differences": []
+    },
+    {
+      "part": "L3",
+      "task_id": 44,
+      "shapes": 93,
+      "snapshot_sha256": "c82fe6cc4092ab45db348550435b96e5e0e56bb33e267947327d4d585a85609a",
+      "matches_saved_server_state": true,
+      "geometry_differences": [],
+      "snapshot": "ket-qua/snapshots/r1_L3_POST_REVIEW.csv",
+      "verified_at_utc": "2026-12-10T17:36:37.225718+00:00",
+      "verification_method": "post-update readback; exactly x/y changed against VU K2 baseline; 93 shapes verified"
+    }
+  ],
+  "temporary_read_token_removed": true,
+  "note": "L1/L2 verified read-only; L3 entry superseded by MINH post-K2 update/readback; historical VU K2 intentionally differs in truck x/y."
+}

@@ -1,0 +1,31 @@
+{
+  "proposal_id": "A5",
+  "task_id": 44,
+  "local_id": 7374,
+  "source_id": 2013981826,
+  "approved": true,
+  "method": "Keep VU-approved L7m, preserve the old 13.9m front plane by shifting center +3.45m along box heading",
+  "old_center": {
+    "x": -0.24,
+    "y": 14.7
+  },
+  "proposed_center": {
+    "x": -0.2482419744873713,
+    "y": 11.250009844962372
+  },
+  "unchanged_fields": [
+    "z",
+    "l",
+    "w",
+    "h",
+    "yaw",
+    "occluded"
+  ],
+  "current_points": 0,
+  "proposed_points": 2910,
+  "hidden_rear_geometry_verified": false,
+  "quality_passed": false,
+  "applied": true,
+  "approval_source": "MINH requested direct correction in this chat",
+  "status": "applied_by_MINH_post_K2"
+}

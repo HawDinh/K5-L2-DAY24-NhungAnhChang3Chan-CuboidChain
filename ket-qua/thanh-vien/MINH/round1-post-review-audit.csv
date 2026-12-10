@@ -1,0 +1,2 @@
+stage,part,frame,local_id,reviewer,candidate_error,action,before_x,before_y,after_x,after_y,note
+POST_K2,L3,s05f01,7374,MINH,E7,center correction,-0.24,14.7,-0.2482419744873713,11.250009844962372,AI assisted; preserve 7m length and old visible front plane; not inserted into VU K2 audit or scored against K1

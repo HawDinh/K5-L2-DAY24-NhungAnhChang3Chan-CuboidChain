@@ -1,0 +1,33 @@
+{
+  "stage": "MINH_post_K2_review",
+  "task_id": 44,
+  "job_id": 43,
+  "reviewer": "MINH",
+  "method": "AI-assisted corrective edit authorized in MINH chat; not a VU review or a new independent pass",
+  "saved_at_utc": "2026-12-10T17:36:37.225718+00:00",
+  "local_id": 7374,
+  "source_id": 2013981826,
+  "changed_fields": [
+    "x",
+    "y"
+  ],
+  "before_center": {
+    "x": -0.24,
+    "y": 14.7
+  },
+  "after_center": {
+    "x": -0.2482419744873713,
+    "y": 11.250009844962372
+  },
+  "length_kept_m": 7.0,
+  "points_before": 0,
+  "points_after": 2910,
+  "verified_cuboids": 93,
+  "all_other_fields_unchanged": true,
+  "historical_K2_unchanged": true,
+  "historical_K2_sha256": "99ce68caf6630391d4b5aa8474aef431e719e164fa241af9c1ae71040023dcf5",
+  "post_review_snapshot": "ket-qua/snapshots/r1_L3_POST_REVIEW.csv",
+  "post_review_sha256": "c82fe6cc4092ab45db348550435b96e5e0e56bb33e267947327d4d585a85609a",
+  "quality_passed": false,
+  "hidden_rear_length_measured": false
+}
