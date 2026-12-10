@@ -6,9 +6,9 @@
 
 | Mã vai dùng trong lịch và audit | Thành viên | Mã sinh viên | Phần việc tác giả |
 | --- | --- | --- | --- |
-| MINH | Đinh Hữu Minh | 2A202603129 | L1: 6 frame đầu trong danh sách coach |
-| VU | Tạ Xuân Anh Vũ | 2A202603173 | L2: 6 frame tiếp theo |
-| VAN | Trần Anh Văn | 2A202603058 | L3: 6 frame cuối |
+| MINH | Đinh Hữu Minh | 2A202603129 | L1: 6 frame trong ket-qua/frames_L1.txt |
+| VU | Tạ Xuân Anh Vũ | 2A202603173 | L2: 6 frame trong ket-qua/frames_L2.txt |
+| VAN | Trần Anh Văn | 2A202603058 | L3: 6 frame trong ket-qua/frames_L3.txt |
 
 Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác giả, K1 và K2 là hai người kiểm khác nhau.
 
@@ -28,7 +28,8 @@ Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác gi�
 
 Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở vòng 2. Đưa phần tự đánh giá và số liệu vào báo cáo riêng của nhóm.
 
-Lịch trên là phân vai dự kiến, chưa phải lịch frame được coach cấp. Chỉ sinh
-`schedule.csv` và `schedule_r2.csv` sau khi nhận đủ 18 mã frame thật, giữ nguyên
-thứ tự thành viên `MINH VU VAN`. Lab cho phép nhóm 3 khi lớp lẻ; xác nhận với coach
-nếu lớp chưa duyệt quy mô nhóm này. Cách chia file và bàn giao: [PHAN_CONG](PHAN_CONG.md).
+Coach cho phép nhóm tự chọn frame (theo thông tin nhóm cung cấp). Đã chốt 18 frame
+với SEED `20261210` và tạo `ket-qua/schedule.csv`, `ket-qua/schedule_r2.csv`, giữ
+nguyên thứ tự thành viên `MINH VU VAN`. Mỗi người nhận 6 frame từ cả 5 sequence.
+Danh sách và SHA256: [session](session.md).
+Cách chia file và bàn giao: [PHAN_CONG](PHAN_CONG.md).

@@ -1,6 +1,6 @@
 # Kế hoạch nhóm lab24 · NhungAnhChang3Chan · L2
 
-Trạng thái ngày 10/12/2026: đã chia vai và chuẩn bị khung hồ sơ; chưa gán nhãn,
+Trạng thái ngày 10/12/2026: đã chia vai, chốt 18 frame, SEED và lịch hai vòng; chưa gán nhãn,
 chưa có số đo hay quyết định nghiệm thu. Đây là phân công theo yêu cầu đề, có thể
 đổi người phụ trách trước khi bắt đầu nếu nhóm có thế mạnh khác.
 
@@ -154,17 +154,22 @@ gói coach cấp và cùng danh sách frame; không sao chép dữ liệu vào f
 .\.venv\Scripts\python.exe -X utf8 check_setup.py --cvat-url http://localhost:8080 --cvat-user TEN_DANG_NHAP --data-vf "$env:DATA_VF"
 ```
 
-Mật khẩu nhập tương tác trong terminal riêng. Sau khi nhận danh sách thật, MINH
-lưu đúng 18 mã vào `local/frames.txt`, không dùng danh sách Day 14 thay cho coach.
-Chạy hai lệnh với cùng thứ tự thành viên:
+Mật khẩu nhập tương tác trong terminal riêng. Coach cho nhóm tự chọn frame và
+SEED theo thông tin nhóm cung cấp. Đã chốt **SEED 20261210**, danh sách chính
+[frames.txt](frames.txt), file riêng [L1](frames_L1.txt), [L2](frames_L2.txt),
+[L3](frames_L3.txt) và hai lịch [vòng 1](schedule.csv), [vòng 2](schedule_r2.csv).
+Mỗi người có 6 frame từ cả 5 sequence; các frame cùng sequence cách nhau ít nhất
+10 chỉ số. Xem cách chọn, giới hạn kiểm tra và SHA256 trong [session](session.md).
+Không lấy danh sách Day 14 thay cho bộ đã chốt; `local/frames.txt` chỉ là bản sao.
+Nếu cần tái tạo lịch, chạy hai lệnh với cùng thứ tự thành viên:
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 scripts/session.py local/frames.txt MINH VU VAN --out ket-qua/schedule.csv
-.\.venv\Scripts\python.exe -X utf8 scripts/session.py local/frames.txt MINH VU VAN --round 2 --out ket-qua/schedule_r2.csv
+.\.venv\Scripts\python.exe -X utf8 scripts/session.py ket-qua/frames.txt MINH VU VAN --out ket-qua/schedule.csv
+.\.venv\Scripts\python.exe -X utf8 scripts/session.py ket-qua/frames.txt MINH VU VAN --round 2 --out ket-qua/schedule_r2.csv
 ```
 
-Ghi SEED và SHA256 in trên terminal vào `session.md`, rồi ghi task ID, máy chủ
-task và cấu hình pre-label. Mỗi người lấy đúng sáu frame theo lịch. Repo Day 14
+SEED và SHA256 đã ghi trong `session.md`; bổ sung task ID, máy chủ task và cấu
+hình pre-label khi thực hành. Mỗi người lấy đúng sáu frame theo lịch. Repo Day 14
 trên máy MINH đã có `scripts/vf_cvat.py`, `scripts/pp_prelabel.py` và cấu hình
 `d14_2A202603129/best_config.json`; cần kiểm lại và thống nhất cấu hình chung theo đề.
 

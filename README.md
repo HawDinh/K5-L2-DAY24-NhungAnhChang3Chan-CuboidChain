@@ -2,7 +2,7 @@
 
 **Nhóm NhungAnhChang3Chan · L2:** xem [thành viên và vai kiểm chéo](TEAM.md),
 [phân công, setup và cách bàn giao](ket-qua/PHAN_CONG.md),
-[session chờ frame và SEED từ coach](ket-qua/session.md).
+[session đã chốt 18 frame và SEED](ket-qua/session.md).
 
 <p align="center">
   <a href="docs/lab/nhap-mon-day-24.html"><img src="docs/assets/nhap-mon/hoi-an.jpg" alt="Phố Hội An, hai người đi cạnh xe đạp. Bấm để mở bài tập đọc ảnh." width="720"></a>
