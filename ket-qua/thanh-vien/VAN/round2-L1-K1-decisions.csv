@@ -1,0 +1,8 @@
+round,lat,frame,box_id,nguoi_kiem,luot,action,human_confirmation,error_classification,AI_execution
+2,L1,s04f52,7243,VAN,2,keep,VAN disposition relayed by user in ordered image review,not established; exclude from verified-error metrics,saved/readback exact four deletions; retained shapes unchanged
+2,L1,s04f52,7244,VAN,2,delete,VAN disposition relayed by user in ordered image review,not established; exclude from verified-error metrics,saved/readback exact four deletions; retained shapes unchanged
+2,L1,s04f52,7245,VAN,2,delete,VAN disposition relayed by user in ordered image review,not established; exclude from verified-error metrics,saved/readback exact four deletions; retained shapes unchanged
+2,L1,s05f32,7255,VAN,2,keep,VAN disposition relayed by user in ordered image review,not established; exclude from verified-error metrics,saved/readback exact four deletions; retained shapes unchanged
+2,L1,s05f32,7279,VAN,2,delete,VAN disposition relayed by user in ordered image review,not established; exclude from verified-error metrics,saved/readback exact four deletions; retained shapes unchanged
+2,L1,s05f59,7280,VAN,2,keep,VAN disposition relayed by user in ordered image review,not established; exclude from verified-error metrics,saved/readback exact four deletions; retained shapes unchanged
+2,L1,s02f23,7446,VAN,2,delete,VAN disposition relayed by user in ordered image review,not established; exclude from verified-error metrics,saved/readback exact four deletions; retained shapes unchanged
