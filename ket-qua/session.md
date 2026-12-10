@@ -27,19 +27,15 @@ Trạng thái: đã chốt frame và lịch hai vòng ngày 10/12/2026; đã t�
 Đã fetch và ghép nhánh VU đến `2d4b2c7` (gồm `52f8308`), VAN đến `91a6b79`.
 Đây là tiếp nhận hồ sơ, chưa phải xác nhận nhãn đạt hoặc hoàn thành kiểm chéo.
 
-- VU: r0 L2 123 hộp, r1 L2 T 70 hộp; 2 hộp ngoài phạm vi 50 m cần rà (#4830, #4831). Các cờ starter #4778, #4824, #4836 (E2), #4837 (E3) là đầu vào cho VAN kiểm K1, chưa tự coi là lỗi đã xác minh.
+- VU: r0 L2 123 hộp, r1 L2 T 70 hộp; 2 hộp ngoài phạm vi 50 m cần rà (#4830, #4831). Các cờ starter #4778, #4824, #4836 (E2), #4837 (E3) là đầu vào cho VAN kiểm K1, chưa tự coi là lỗi đã xác minh. Trên nhánh `lab24/vu` (`fd434ee`), VU đã sửa làm rõ `R-NAC-01` trong `guideline_v0.md` và lập checklist K1 L1.
+- MINH: đã xong lượt tác giả L1 trên job 42 và đẩy [r1_L1_T.csv](snapshots/r1_L1_T.csv) (`1eed1a1`, 58 cuboid trên đủ 6 frame: `51 Car, 5 Cyclist, 2 Pedestrian`; chi phí sửa so với `r0_L1.csv` là `14,2`, tiết kiệm `75,5%`). Chờ VU kiểm K1 L1 trên máy MINH, sau đó VAN kiểm K2 L1.
 - VAN: r1 L3 T 94 hộp, còn thiếu r0 lịch sử. Không dựng r0 từ bản tác giả. Lưu ý s05f01 #2013981826 LOW_VISIBILITY, s01f27 #2013981746 có rx/ry khác 0, #2013981742 có cờ E2. Phải xem camera/LiDAR trước khi sửa và ghi audit.
-- Guideline v0 đã nhận đủ 6 Rule ID, nhưng **chưa chốt toàn nhóm**: R-NAC-01 đang lẫn tỷ lệ phần nhìn thấy và tỷ lệ bị che; cần VU làm rõ theo Day13 trước khi áp dụng thống nhất. Không tự suy diễn ngưỡng mới.
+- Script `ket-qua/checks.py` (trên nhánh `lab24/minh`): đã tích hợp **6 luật** (`R_DAY`, `R_SIZE`, `R_PTS`, `R_DUPLICATE`, `R_REVERSE`, `R_OFFSET`) và chạy kiểm thử không lỗi trên các bản tác giả; `script_report.md` ghi nhận `recall`/`precision_toi_thieu` là `null` cho tới khi đủ snapshot K1 và `audit_log_r1.csv`.
 - L3 dùng CVAT online khác quy trình local trong RULES.md. Ghi rõ ngoại lệ thực tế, cần coach xác nhận cách kiểm/bàn giao; localhost trên máy MINH không mở task local của VU.
-- `rule_reverse` và `rule_duplicate` hiện là đề xuất. Test tự tạo không thay thế precision/recall thực. Chưa tích hợp checks.py hoặc tính số đo toàn vòng khi thiếu snapshot/audit.
 
-Thứ tự tiếp theo của MINH:
-1. Hoàn tất sửa nhãn L1 trên job 42, Save, rồi xuất r1_L1_T.csv; không dùng r0 thay cho lượt T. Bàn giao VU kiểm K1 L1.
-2. Kiểm K1 L3 trên đúng job online của VAN khi có quyền truy cập; ghi audit MINH ngay lúc kiểm, Save và xuất r1_L3_K1.csv. Sau đó bàn giao VU kiểm K2 L3.
-3. Sau khi VAN kiểm K1 L2, MINH kiểm K2 L2 trên máy VU và xuất đúng mốc. Không bỏ lượt K2 này.
-4. Khi đủ snapshot và audit vòng 1, gom audit, tích hợp starter + hai luật đề xuất + ít nhất một luật mới của MINH, đo script_eval và audit_report rồi đưa số liệu cho VU.
-
-Chưa gửi tin nhắn thay MINH, chưa ghi lượt kiểm chưa diễn ra thành bằng chứng.
+Trạng thái các lượt kiểm chéo còn thiếu (cần làm thật trên CVAT, không tạo giả):
+1. Vòng 1: `K1 L1` (VU trên máy MINH), `K2 L1` (VAN trên máy MINH), `K1 L2` (VAN trên máy VU), `K2 L2` (MINH trên máy VU), `K1 L3` (MINH trên `app.cvat.ai`), `K2 L3` (VU trên `app.cvat.ai`).
+2. Sau vòng 1: gom `audit_log_r1.csv`, chạy `script_eval.py` và `audit_report.py`, chốt `member_report_v0.md`, `cr_form.csv`, `guideline_v1.md`, rồi chạy Vòng 2 và QC5.
 
 ## Task L1 sẵn sàng kiểm/sửa nhãn
 
