@@ -1,8 +1,8 @@
 {
   "task_id": 44,
   "job_id": 43,
-  "status": "pending_Minh_approval",
-  "applied": false,
+  "status": "approved_by_Minh_applied_to_local_copy",
+  "applied": true,
   "source_snapshot_sha256": "265d7da0af00bb5007d6a7b75086bedd57669f147908f83dac075f9720b2502a",
   "changes": [
     {
@@ -29,5 +29,10 @@
       "old": 1.47,
       "new": 4.611592653589793
     }
-  ]
+  ],
+  "approval_source": "Explicit approval in this chat",
+  "official_K1": false,
+  "original_online_task_changed": false,
+  "verified_cuboids": 94,
+  "export": "ket-qua/thanh-vien/MINH/L3-local-approved.csv"
 }

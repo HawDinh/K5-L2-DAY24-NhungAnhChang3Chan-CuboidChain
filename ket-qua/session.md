@@ -2,6 +2,11 @@
 
 Trạng thái: đã có snapshot tác giả L1/L2/L3 (58/70/94 hộp); đang rà ngoại tuyến và chờ hoàn tất các lượt kiểm chéo trực tiếp. Xem [kết quả rà và bước tiếp theo](REVIEW_NEXT_STEPS.md).
 
+Cập nhật L3: MINH đã duyệt và AI đã áp dụng đúng 3 thay đổi trên bản sao local
+task 44/job 43, giữ 94 hộp. Bản xuất và nhật ký hỗ trợ đã lưu riêng; task online
+của VAN chưa đồng bộ, chưa chốt snapshot K1 chính thức. Xem
+[bàn giao L3 đã duyệt](thanh-vien/MINH/L3-approved-handoff.md).
+
 - Level: L2
 - Thành viên theo thứ tự session.py: MINH, VU, VAN
 - Phân vai: xem TEAM.md và PHAN_CONG.md trong thư mục này.

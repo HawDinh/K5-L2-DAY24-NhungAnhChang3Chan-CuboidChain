@@ -1,6 +1,6 @@
 # L3 · Kết quả rà AI để MINH duyệt
 
-Trạng thái: **chờ duyệt, chưa áp dụng sửa nhãn**. Task bản sao:
+Trạng thái: **MINH đã duyệt trong chat, đã áp dụng đúng ba thay đổi trên bản sao local**. Task bản sao:
 http://localhost:8080/tasks/44/jobs/43. Không coi đây là snapshot K1 chính thức
 của task online, chưa ký đạt hoặc Release.
 
@@ -9,7 +9,7 @@ của task online, chưa ký đạt hoặc Release.
 - Nguồn: r1_L3_T.csv của VAN, 94 hộp trên 6 frame; dữ liệu gốc Data-VF và calib.json từng sequence.
 - Đã rà tổng quan cả 6 frame qua 42 ảnh camera có chiếu hộp bằng calibration và BEV; cả 94 hộp có phép chiếu vào ít nhất một camera. Điều này không có nghĩa 94 hộp đều đúng.
 - Soi riêng 7 đối tượng bên dưới trên hai camera phù hợp nhất và đối chiếu hình BEV/Side đã tạo. Các vật xa/che khuất chưa được chứng nhận đúng toàn bộ hình học.
-- Đã đọc lại task local 44: đủ 94 hộp, hình học và occluded vẫn khớp bản gốc. Không sửa hoặc Save nhãn trong lượt rà này.
+- Trước khi sửa đã đọc lại task local 44, đủ 94 hộp khớp bản gốc. Sau khi MINH duyệt, đã lưu bằng API và đọc lại: đúng 3 trường thay đổi, giữ 94 hộp, mọi hình học/thuộc tính còn lại không đổi. Snapshot tác giả và task online không bị sửa.
 - Ảnh bằng chứng nằm trong `local/L3-visual-review/`, không push ảnh lên fork Public. Tên ảnh chi tiết là `<source_server_id>_focus.jpg`; các ảnh tổng quan có tên frame.
 - Phép chiếu QA dùng yaw và hộp thẳng đứng; roll/pitch nhỏ không được thể hiện chính xác trong hình chiếu. Lỗi rx=0,03 được xác minh trực tiếp từ CSV/API, không suy ra từ ảnh vẽ.
 
@@ -21,8 +21,8 @@ của task online, chưa ký đạt hoặc Release.
 | s01f27 | 7291 / 2013981742 | Đổi occluded từ 0 sang 1 | Cam05/cam06: hàng cây/dải phân cách che phần dưới thân xe, vượt ngưỡng che khuất của R-NAC-01. Chắc chắn khá cao. Không tự đổi z theo cờ E2; hộp chiếu còn có dấu hiệu chưa bao khớp toàn thân, cần giữ ca hình học mở. |
 | s02f42 | 7334 / 2013981786 | Xoay yaw 180°: 1,47 → 4,611592653589793 rad (84,2° → 264,2°), giữ tâm/kích thước | Xe trắng trong cam09/cam05 nhìn rõ mặt trước hướng về LiDAR; nó nằm phía y dương nhưng yaw hiện hướng +y, tức xa LiDAR. Đề xuất đổi về -y. Chắc chắn khá cao, cần MINH xem ảnh focus trước khi duyệt. |
 
-Các giá trị đề nghị lưu riêng ở `L3-review-proposals.json`. Sau khi MINH duyệt,
-chỉ áp dụng ba thay đổi đã liệt kê trên bản sao; đọc lại API và so sánh trước/sau.
+Các giá trị đã duyệt lưu riêng ở `L3-review-proposals.json`. Đã áp dụng ba thay
+đổi đã liệt kê trên bản sao; đọc lại API và so sánh trước/sau thành công.
 Không tự ghi đè file T của VAN. Nếu cần chuyển về task gốc, dùng ID nguồn và
 thống nhất cách bàn giao/chấp nhận lượt kiểm với nhóm/coach.
 
@@ -40,5 +40,5 @@ thống nhất cách bàn giao/chấp nhận lượt kiểm với nhóm/coach.
 
 - Đây là rà tổng quan toàn bộ 94 hộp và rà sâu các ca nghi vấn, không phải kiểm Gold hoặc đo recall E5. Chưa thể kết luận mọi vật đủ điều kiện đều đã có hộp.
 - Không chép toàn bộ cờ script thành lỗi trong audit. Chỉ ghi các lỗi đã xác minh, ghi người rà là AI hỗ trợ/MINH duyệt, và giữ ca chưa rõ ở danh sách phân xử.
-- Chưa xuất r1_L3_K1.csv vì bản online chưa được kiểm/lưu và thay đổi còn chờ duyệt. Không tạo snapshot K1 giả hoặc thay lượt K2 độc lập của VU.
+- Bản local đã xuất ở `L3-local-approved.csv` (ID local kèm source_server_id), nhật ký hỗ trợ ở `L3-local-approved-audit.csv`. Lỗi rx lưu riêng trong JSON vì không tự đặt mã E9/E10 chưa thống nhất. Chưa xuất r1_L3_K1.csv vì task online chưa được cập nhật và nhóm chưa xác nhận cách tiếp nhận lượt rà bản sao. Không thay lượt K2 độc lập của VU.
 - Số hộp dự kiến vẫn 94 nếu chỉ áp dụng ba thay đổi ở mục A; chưa đề nghị thêm/xóa hộp nào.
