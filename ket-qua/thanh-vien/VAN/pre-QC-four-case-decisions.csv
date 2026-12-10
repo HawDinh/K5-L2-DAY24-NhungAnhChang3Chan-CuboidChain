@@ -1,0 +1,5 @@
+date,lat,frame,historical_or_current_id,decision,live_state,reviewer,AI_support,error_classification
+2026-12-11,L1,s04f52,7244,keep deleted,absent; no restore,VAN via user chat,historical images + live readback,no new E6/E5 classification
+2026-12-11,L1,s04f52,7245,keep deleted,absent; no restore,VAN via user chat,historical images + live readback,no new E6/E5 classification
+2026-12-11,L1,s05f32,7279,keep deleted,absent; no restore,VAN via user chat,historical images + live readback,no new E6/E5 classification
+2026-12-11,L2,s01f44,7392,keep geometry,Pedestrian; original geometry unchanged,VAN via user chat,current image projection + live readback,E3 candidate disposition closed; not a new full-body measurement

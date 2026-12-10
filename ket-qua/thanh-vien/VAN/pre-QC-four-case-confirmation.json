@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-11",
+  "base_main": "001ecba",
+  "human_confirmation": "VAN explicitly approved four displayed image cases via user chat: keep deleted7244,7245,7279; keep geometry Pedestrian7392",
+  "AI_scope": "Show historical L1 images and current L2 projected geometry; read live server, compare with latest K2, re-export and verify; no independent human full-task signoff asserted",
+  "label_changes": 0,
+  "save_required": false,
+  "read_method": "Read-only CVAT Django ORM via docker exec; no token, permission changes or annotation writes",
+  "parts": [
+    {
+      "part": "L1",
+      "task_id": 43,
+      "job_id": 42,
+      "count": 48,
+      "frames": [
+        "s01f15",
+        "s02f23",
+        "s03f06",
+        "s04f52",
+        "s05f32",
+        "s05f59"
+      ],
+      "source": "ket-qua/snapshots/r2_L1_K2.csv",
+      "source_sha256_LF": "3228ea6b6f206241c4ed3da824d5b4ad69a0f94dcba693e75af5780a76be9bf3",
+      "live_matches_current_K2": true,
+      "export": "ket-qua/snapshots/r2_L1_PRE_QC_CONFIRM.csv",
+      "export_sha256": "3228ea6b6f206241c4ed3da824d5b4ad69a0f94dcba693e75af5780a76be9bf3"
+    },
+    {
+      "part": "L2",
+      "task_id": 45,
+      "job_id": 44,
+      "count": 65,
+      "frames": [
+        "s01f44",
+        "s02f54",
+        "s03f36",
+        "s03f50",
+        "s04f38",
+        "s05f19"
+      ],
+      "source": "ket-qua/snapshots/r2_L2_K2.csv",
+      "source_sha256_LF": "1e084c65000786302b644e79dcb98a91783ceb1ee21e3d497baf6c37b66d5bc2",
+      "live_matches_current_K2": true,
+      "export": "ket-qua/snapshots/r2_L2_PRE_QC_CONFIRM.csv",
+      "export_sha256": "1e084c65000786302b644e79dcb98a91783ceb1ee21e3d497baf6c37b66d5bc2"
+    }
+  ],
+  "error_metrics": "No new error rows: these are confirmations of retained/deleted state, not newly measured E1-E8",
+  "quality_signoff": false
+}
