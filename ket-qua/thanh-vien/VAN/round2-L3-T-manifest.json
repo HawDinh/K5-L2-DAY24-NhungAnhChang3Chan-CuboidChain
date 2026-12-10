@@ -1,0 +1,145 @@
+{
+  "round": 2,
+  "lat": "L3",
+  "role": "T",
+  "author": "VAN",
+  "base_commit": "a8ddacc",
+  "task_id": 44,
+  "job_id": 43,
+  "baseline": "r1_L3_POST_REVIEW.csv",
+  "baseline_normalized_lf_sha256": "f27edaecf4e8d2df25d07dbb3f32aceaac8771d6876808617a85bdb605c47236",
+  "export": "ket-qua/snapshots/r2_L3_T.csv",
+  "export_sha256": "f27edaecf4e8d2df25d07dbb3f32aceaac8771d6876808617a85bdb605c47236",
+  "shapes": 93,
+  "frames": [
+    "s01f27",
+    "s02f07",
+    "s02f42",
+    "s03f24",
+    "s04f10",
+    "s05f01"
+  ],
+  "annotation_changes": 0,
+  "save": "SDK PATCH of current Truck7374 with identical fields; GET verifies all 93 shape dictionaries unchanged; no historical snapshot imported",
+  "AI_review": "New baseline renderings of all 42 cameras / 6 BEV; 4 detailed camera/longitudinal/transverse/BEV sheets; 6 rule scan",
+  "VAN_new_case_confirmation": "None in this round; preserve explicit baseline handoff decisions; do not equate AI observations with VAN independent confirmation",
+  "effective_rules": "guideline_v1 effective v0; CR-MINH-01..03 not applied",
+  "pending": [
+    {
+      "id": 7291,
+      "candidate": "E2",
+      "reason": "Occluded; ring ground is not confirmed road under object; retain baseline occluded=1"
+    },
+    {
+      "id": 7353,
+      "candidate": "E1",
+      "reason": "Camera rear and heading support yaw4.75; keep, do not rotate from neighbor heuristic"
+    },
+    {
+      "id": 7357,
+      "candidate": "E7",
+      "reason": "Partial points and occlusion; retain center and occluded1; offset not established"
+    },
+    {
+      "id": 7374,
+      "candidate": "LOW_VISIBILITY",
+      "reason": "Keep approved L7m and corrected center; 2910 points inside; rear/full length not measurable"
+    }
+  ],
+  "quality_signoff": false,
+  "other_round2_roles_completed": false,
+  "metrics": [
+    {
+      "part": "L3",
+      "frame": "s01f27",
+      "source_id": 7291,
+      "local_id": 7291,
+      "class": "Car",
+      "radius": 16.62,
+      "points_in_box": 247,
+      "l": 4.14,
+      "w": 1.72,
+      "h": 1.34,
+      "bottom": -1.88,
+      "yaw": 1.59,
+      "occluded": "1",
+      "ring_ground_q05": -0.8157203197479248,
+      "ground_sectors_q10": {
+        "front": null,
+        "rear": null,
+        "left": null,
+        "right": null
+      },
+      "geometry_source": "r1_L3_POST_REVIEW verified against live server"
+    },
+    {
+      "part": "L3",
+      "frame": "s04f10",
+      "source_id": 7353,
+      "local_id": 7353,
+      "class": "Car",
+      "radius": 14.642,
+      "points_in_box": 669,
+      "l": 3.86,
+      "w": 1.76,
+      "h": 1.59,
+      "bottom": -1.765,
+      "yaw": 4.75,
+      "occluded": "0",
+      "ring_ground_q05": -1.740173101425171,
+      "ground_sectors_q10": {
+        "front": null,
+        "rear": -1.693,
+        "left": -1.69,
+        "right": -1.682
+      },
+      "geometry_source": "r1_L3_POST_REVIEW verified against live server"
+    },
+    {
+      "part": "L3",
+      "frame": "s04f10",
+      "source_id": 7357,
+      "local_id": 7357,
+      "class": "Car",
+      "radius": 19.985,
+      "points_in_box": 227,
+      "l": 4.05,
+      "w": 1.79,
+      "h": 1.65,
+      "bottom": -2.155,
+      "yaw": 1.56,
+      "occluded": "1",
+      "ring_ground_q05": -2.133042335510254,
+      "ground_sectors_q10": {
+        "front": null,
+        "rear": null,
+        "left": null,
+        "right": -2.08
+      },
+      "geometry_source": "r1_L3_POST_REVIEW verified against live server"
+    },
+    {
+      "part": "L3",
+      "frame": "s05f01",
+      "source_id": 7374,
+      "local_id": 7374,
+      "class": "Truck",
+      "radius": 11.253,
+      "points_in_box": 2910,
+      "l": 7.0,
+      "w": 2.86,
+      "h": 3.45,
+      "bottom": -1.705,
+      "yaw": 4.71,
+      "occluded": "1",
+      "ring_ground_q05": -1.7094453573226929,
+      "ground_sectors_q10": {
+        "front": -1.709,
+        "rear": null,
+        "left": -1.697,
+        "right": -1.694
+      },
+      "geometry_source": "r1_L3_POST_REVIEW verified against live server"
+    }
+  ]
+}

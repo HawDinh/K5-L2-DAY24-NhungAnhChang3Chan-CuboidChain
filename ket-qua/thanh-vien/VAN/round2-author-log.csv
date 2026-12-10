@@ -1,0 +1,11 @@
+round,lat,frame,box_id,action,before,after,AI_support,VAN_confirmation,note
+2,L3,s01f27,,review_no_change,20,20,AI reviewed 7 cameras and BEV,No new independent per-box confirmation,Author review assistance; baseline retained; no cross-review audit fabricated
+2,L3,s02f07,,review_no_change,29,29,AI reviewed 7 cameras and BEV,No new independent per-box confirmation,Author review assistance; baseline retained; no cross-review audit fabricated
+2,L3,s02f42,,review_no_change,9,9,AI reviewed 7 cameras and BEV,No new independent per-box confirmation,Author review assistance; baseline retained; no cross-review audit fabricated
+2,L3,s03f24,,review_no_change,8,8,AI reviewed 7 cameras and BEV,No new independent per-box confirmation,Author review assistance; baseline retained; no cross-review audit fabricated
+2,L3,s04f10,,review_no_change,16,16,AI reviewed 7 cameras and BEV,No new independent per-box confirmation,Author review assistance; baseline retained; no cross-review audit fabricated
+2,L3,s05f01,,review_no_change,11,11,AI reviewed 7 cameras and BEV,No new independent per-box confirmation,Author review assistance; baseline retained; no cross-review audit fabricated
+2,L3,s01f27,7291,retain_baseline,unchanged,unchanged,Camera and three LiDAR views; points=247,Preserve decisions supplied in round2-handoff; no new confirmation,See manifest pending reasons; not a quality signoff
+2,L3,s04f10,7353,retain_baseline,unchanged,unchanged,Camera and three LiDAR views; points=669,Preserve decisions supplied in round2-handoff; no new confirmation,See manifest pending reasons; not a quality signoff
+2,L3,s04f10,7357,retain_baseline,unchanged,unchanged,Camera and three LiDAR views; points=227,Preserve decisions supplied in round2-handoff; no new confirmation,See manifest pending reasons; not a quality signoff
+2,L3,s05f01,7374,retain_baseline,unchanged,unchanged,Camera and three LiDAR views; points=2910,Preserve decisions supplied in round2-handoff; no new confirmation,See manifest pending reasons; not a quality signoff
