@@ -1,14 +1,15 @@
 # Chuẩn bị K1 L1 của Vũ
 
-Trạng thái: đã chạy kiểm tra ngoại tuyến trên `ket-qua/snapshots/r1_L1_T.csv` (58 cuboid), **chưa kiểm/sửa trực tiếp trên CVAT máy Minh**.
-Chỉ ghi audit và xuất `r1_L1_K1.csv` sau khi kiểm thực tế trên task 43 / job 42 của máy Minh.
+Trạng thái 10/12/2026: đã đối chiếu trực tiếp ba hộp gần gốc LiDAR trên task 43 / job 42 máy Minh, xóa #7230/#7246/#7277 theo xác nhận của Vũ, Save và xuất `r1_L1_K1.csv` (55 hộp). Audit chỉ ghi ba lỗi E6 đã xác nhận. Lượt rà nhanh còn các cờ và ứng viên thiếu vật chưa xác minh; xem [biên bản chi tiết](K1-L1-review-20261210.md). Chưa thực hiện K2.
 
 ## Đầu vào đã nhận
 
 - `r1_L1_T.csv` (commit `1eed1a1` trên `main`): **58 cuboid** (`51 Car`, `5 Cyclist`, `2 Pedestrian`), đủ 6 frame (`s01f15: 8`, `s02f23: 11`, `s03f06: 15`, `s04f52: 11`, `s05f32: 8`, `s05f59: 5`), tất cả trong phạm vi `≤ 50 m`.
 - Task trên máy Minh: `http://localhost:8080/tasks/43/jobs/42`.
 
-## Các ca gợi ý mở trước khi kiểm toàn bộ L1 (15 cờ ngoại tuyến)
+## Các ca gợi ý mở trước khi kiểm toàn bộ L1 (bảng cũ 15 cờ; bộ tích hợp hiện có 16)
+
+Bổ sung: `s03f06 #7234` có E7/R_OFFSET. Danh sách đủ 16 cờ trên bản T ở `K1-L1-script-flags-T.csv`. Các cờ không tự động là lỗi thật; ba hộp đã xóa giữ nguyên thông tin lịch sử dưới đây.
 
 | Frame | Box ID | Class | Cờ | Số đo ngoại tuyến |
 | --- | --- | --- | --- | --- |

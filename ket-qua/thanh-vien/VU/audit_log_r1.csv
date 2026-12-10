@@ -1,1 +1,4 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s03f06,7230,Car,MINH,VU,2,E6,chinh,co,PL,VU xác nhận là xe thu dữ liệu và đề nghị xóa sau đối chiếu camera và Top/Side/Front; AI thao tác xóa trên job 42 rồi Save; hình học r0 và T giống nhau
+1,L1,s04f52,7246,Car,MINH,VU,2,E6,chinh,co,PL,VU xác nhận xóa cùng nhóm hộp xe thu dữ liệu sau đối chiếu camera và Top/Side/Front; AI thao tác xóa trên job 42 rồi Save; hình học r0 và T giống nhau
+1,L1,s05f59,7277,Car,MINH,VU,2,E6,chinh,co,T,VU xác nhận xóa cùng nhóm hộp xe thu dữ liệu sau đối chiếu camera và Top/Side/Front; AI thao tác xóa trên job 42 rồi Save; tâm và kích thước đã thay đổi từ r0 đến T
