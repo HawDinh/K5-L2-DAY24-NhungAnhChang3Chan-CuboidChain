@@ -41,3 +41,22 @@ Thiếu mẫu, quét chưa đủ hoặc còn mơ hồ thì Hold. Khi đủ dữ 
 chính bằng số hộp có lỗi chính chia số hộp đã kiểm; không dùng số frame làm mẫu số.
 
 Người tổng hợp không tự đóng vai những người kiểm khác hoặc ghi thay kết quả Gold.
+
+## Đồng bộ Rule ID từ bản v0 của Vũ
+
+Đã nhận guideline v0 qua main `c8e1d73` (nhánh Vũ `2d4b2c7`, gồm `52f8308`).
+Bản này còn chờ nhóm chốt; đặc biệt R-NAC-01 cần phân biệt phần nhìn thấy với
+phần bị che. Không tự áp dụng một ngưỡng mới để lấp điểm chưa rõ.
+
+| Nội dung kiểm | Rule ID v0 tham chiếu |
+| --- | --- |
+| Che khuất, LOW_VISIBILITY, E8 | [R-NAC-01], chờ làm rõ ngưỡng |
+| Ít điểm, bằng chứng camera giữ/xóa hộp | [R-NAC-02] |
+| Hướng đầu và E1 | [R-NAC-03] |
+| Đáy, tâm, kích thước: E2/E3/E7 | [R-NAC-04] |
+| Lớp, người dắt xe và xe có người lái | [R-NAC-05] |
+| Hộp trùng/ma, E6 | [R-NAC-06] |
+
+Khi nhóm duyệt v1, đối chiếu lại toàn bộ bảng này với bản v1 và các CR được duyệt.
+Phiếu QC chỉ ghi Rule ID thực sự có hiệu lực ở phiên bản đã khóa. Việc Vũ đã có
+70 hộp tác giả L2 không đồng nghĩa chúng đã qua K1/K2 hoặc đủ làm mẫu QC cuối.
