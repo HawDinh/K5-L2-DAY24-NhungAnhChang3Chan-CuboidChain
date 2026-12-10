@@ -1,7 +1,7 @@
 # Báo cáo Sprint Script (Giai đoạn trước kiểm K1/K2) · NhungAnhChang3Chan
 
 - **Công cụ chính:** [ket-qua/checks.py](checks.py) (tổng cộng **6 luật**: 3 starter + 3 luật đóng góp từ 3 thành viên).
-- **Tình trạng đối chiếu audit người:** Chưa có `ket-qua/audit_log_r1.csv` và các snapshot `_K1` (`r1_L1_K1.csv`, `r1_L2_K1.csv`, `r1_L3_K1.csv`). Do mẫu số đối chiếu bằng `0`, **`recall` và `precision_toi_thieu` hiện đều là `null`**. Sau khi nhóm hoàn tất lượt K1/K2 Vòng 1 và gom nhật ký, chạy lại `scripts/script_eval.py` để điền bảng recall/precision theo từng mã lỗi và từng luật.
+- **Tình trạng đối chiếu audit người:** Chưa có `ket-qua/audit_log_r1.csv` và các snapshot `_K1` (`r1_L1_K1.csv`, `r1_L2_K1.csv`, `r1_L3_K1.csv`). Chưa thể chạy phép đo toàn vòng, nên **`recall` và `precision_toi_thieu` chưa xác định (`null` trong bảng nháp)**; không suy diễn mẫu số bằng 0 hoặc lỗi bằng 0 khi đầu vào đang thiếu. Sau khi nhóm hoàn tất lượt K1/K2 Vòng 1 và gom nhật ký, chạy lại `scripts/script_eval.py` để điền bảng recall/precision theo từng mã lỗi và từng luật.
 
 ## 1. Danh sách 6 luật trong `checks.py`
 

@@ -11,7 +11,9 @@ guideline v1, lịch vòng 2 và commit chứa bộ nhãn đó. Hiện chưa có
 
 L3 có 94 cuboid Shape trên CVAT online sau tự kiểm tác giả, theo số đếm giao diện
 20, 30, 9, 8, 16, 11. Số hộp này không phải số mẫu QC5 đã đạt.
-L1 mới có snapshot pre-label r0 gồm 95 hộp. Chưa có bản cuối L1/L2 để nghiệm thu.
+L1 đã có bản tác giả T gồm 58 hộp từ r0 95 hộp; L2 có bản tác giả T 70 hộp.
+L3 bản sao local đã được MINH duyệt 3 sửa đổi, vẫn 94 hộp. Đây chưa phải bộ
+K2 vòng 2 đã khóa, nên chưa dùng các bản này để nghiệm thu chính thức.
 
 Hai CSV QC5 hiện chỉ có tiêu đề: **0 mẫu cuboid chính thức, 0 frame quét chính thức**.
 Không hiểu các số 0 này là không có lỗi. Tỷ lệ lỗi, tỷ lệ bỏ sót, precision và recall

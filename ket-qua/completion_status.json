@@ -1,0 +1,62 @@
+{
+  "status": "hold_pending_content_and_process_review",
+  "scope": "structure_only_not_quality_or_human_signoff",
+  "checkpoints": {
+    "round-1": {
+      "structure_passed": false,
+      "issues": [
+        "audit_log_r1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\audit_log_r1.csv'",
+        "snapshots/r1_L1_K1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r1_L1_K1.csv'",
+        "snapshots/r1_L1_K2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r1_L1_K2.csv'",
+        "snapshots/r1_L2_K1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r1_L2_K1.csv'",
+        "snapshots/r1_L2_K2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r1_L2_K2.csv'",
+        "snapshots/r0_L3.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r0_L3.csv'",
+        "snapshots/r1_L3_K1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r1_L3_K1.csv'",
+        "snapshots/r1_L3_K2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r1_L3_K2.csv'"
+      ]
+    },
+    "qc": {
+      "structure_passed": false,
+      "issues": [
+        "thiếu hoặc trống guideline_v1.md",
+        "audit_log_r2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\audit_log_r2.csv'",
+        "snapshots/r2_L1_T.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L1_T.csv'",
+        "snapshots/r2_L1_K1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L1_K1.csv'",
+        "snapshots/r2_L1_K2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L1_K2.csv'",
+        "snapshots/r2_L2_T.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L2_T.csv'",
+        "snapshots/r2_L2_K1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L2_K1.csv'",
+        "snapshots/r2_L2_K2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L2_K2.csv'",
+        "snapshots/r2_L3_T.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L3_T.csv'",
+        "snapshots/r2_L3_K1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L3_K1.csv'",
+        "snapshots/r2_L3_K2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L3_K2.csv'"
+      ]
+    },
+    "submit": {
+      "structure_passed": false,
+      "issues": [
+        "thiếu hoặc trống guideline_v1.md",
+        "thiếu hoặc trống member_report_v0.md",
+        "thiếu hoặc trống member_report_v1.md",
+        "audit_log_r1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\audit_log_r1.csv'",
+        "audit_log_r2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\audit_log_r2.csv'",
+        "cr_form.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\cr_form.csv'",
+        "snapshots/r1_L1_K1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r1_L1_K1.csv'",
+        "snapshots/r1_L1_K2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r1_L1_K2.csv'",
+        "snapshots/r2_L1_T.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L1_T.csv'",
+        "snapshots/r2_L1_K1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L1_K1.csv'",
+        "snapshots/r2_L1_K2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L1_K2.csv'",
+        "snapshots/r1_L2_K1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r1_L2_K1.csv'",
+        "snapshots/r1_L2_K2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r1_L2_K2.csv'",
+        "snapshots/r2_L2_T.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L2_T.csv'",
+        "snapshots/r2_L2_K1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L2_K1.csv'",
+        "snapshots/r2_L2_K2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L2_K2.csv'",
+        "snapshots/r0_L3.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r0_L3.csv'",
+        "snapshots/r1_L3_K1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r1_L3_K1.csv'",
+        "snapshots/r1_L3_K2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r1_L3_K2.csv'",
+        "snapshots/r2_L3_T.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L3_T.csv'",
+        "snapshots/r2_L3_K1.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L3_K1.csv'",
+        "snapshots/r2_L3_K2.csv: [Errno 2] No such file or directory: 'C:\\\\VinUni\\\\lab24\\\\K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student\\\\ket-qua\\\\snapshots\\\\r2_L3_K2.csv'"
+      ]
+    }
+  }
+}
