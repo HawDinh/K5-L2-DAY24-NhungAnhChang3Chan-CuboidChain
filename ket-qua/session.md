@@ -6,7 +6,8 @@ Trạng thái: đã chốt frame và lịch hai vòng ngày 10/12/2026; chưa t�
 - Thành viên theo thứ tự session.py: MINH, VU, VAN
 - Phân vai: xem TEAM.md và PHAN_CONG.md trong thư mục này.
 - Dữ liệu: gói Data-VF coach chỉ định; giữ ngoài repo, cấu hình đường dẫn máy MINH trong `local/data-vf.ps1`.
-- Kiểm cấu trúc dữ liệu: 5 sequence, 60 BIN mỗi sequence (300 BIN tổng cộng); mỗi sequence có 7 thư mục camera và 420 tệp camera. Không có BIN rỗng hoặc sai bội số 16 byte. `check_setup.py --data-vf` đã đạt; chưa kiểm đăng nhập CVAT hoặc chất lượng nội dung ảnh/đám mây điểm.
+- Kiểm cấu trúc dữ liệu: 5 sequence, 60 BIN mỗi sequence (300 BIN tổng cộng); mỗi sequence có 7 thư mục camera và 420 tệp camera. Không có BIN rỗng hoặc sai bội số 16 byte. `check_setup.py --data-vf` đã đạt; chưa đánh giá chất lượng nội dung ảnh/đám mây điểm.
+- Cập nhật môi trường máy MINH: CVAT backend/UI 2.83.0, SDK 2.83.0; URL http://localhost:8080 (8090 cũng hoạt động). UI/API và SDK xác thực đã đạt: đọc danh sách task, metadata, nhãn của task 3D. Token chỉ đọc kiểm thử đã thu hồi. Dữ liệu/task cũ đã sao lưu trước nâng; chưa tạo task lab24.
 - Quyền chọn frame: coach cho nhóm tự chọn frame và SEED (theo thông tin nhóm cung cấp trong chat).
 - SEED nhóm chọn: **20261210**, theo ngày chốt danh sách 10/12/2026, không thử nhiều SEED để chọn cảnh dễ.
 - Danh sách chính: [frames.txt](frames.txt), 18 dòng, thứ tự L1 → L2 → L3. Bản local/frames.txt là bản sao để tương thích lệnh lab.

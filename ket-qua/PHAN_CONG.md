@@ -121,15 +121,24 @@ py -3.11 -m venv .venv
 ```
 
 SDK 2.83.0 là mốc chuẩn bị theo ví dụ của đề. Server dùng nhánh khác thì thay
-bằng SDK cùng major.minor. Trên máy MINH lúc kiểm: Docker hoạt động, container
-CVAT dùng image 2.81.0, `http://localhost:8080/api/server/about` chưa mở được.
-Cần nâng CVAT lên nhánh hỗ trợ và xác minh API, đăng nhập, dữ liệu trước khi làm.
-Không coi việc starter mở được là đã kết nối CVAT thành công.
+bằng SDK cùng major.minor. Máy MINH đã nâng backend/UI lên **CVAT 2.83.0** ngày
+10/12/2026. Dùng **http://localhost:8080**; cổng 8090 cũng trỏ tới cùng CVAT.
+Đã kiểm UI HTTP 200, API báo 2.83.0 và SDK 2.83.0 xác thực, đọc danh sách task,
+metadata và nhãn của một task 3D. Kiểm bằng token chỉ đọc tạm thời và đã thu hồi
+sau khi xong; dùng tài khoản CVAT hiện có để đăng nhập giao diện.
+
+Khởi động lại CVAT trên máy MINH nếu cần:
+
+```powershell
+& 'C:\VinUni\infrastructure\cvat-2.83.0\start-cvat.ps1'
+```
+
+Đường dẫn trên là cấu hình máy MINH. VU và VAN cần kiểm CVAT local trên máy mình.
 
 Kết quả chuẩn bị trên máy hiện tại: đã tạo `.venv` với Python 3.11.7, cài numpy,
 matplotlib và cvat-sdk 2.83.0. `check_setup.py` chạy không có tham số đã mở được
-các lệnh starter; `pip check` không phát hiện xung đột phụ thuộc. Đã kiểm tra
-cấu trúc dữ liệu VF như bên dưới; chưa xác minh đăng nhập CVAT.
+các lệnh starter; `pip check` không phát hiện xung đột phụ thuộc. Đã kiểm cấu trúc
+dữ liệu VF như bên dưới và kết nối API/SDK có xác thực như trên. Chưa tạo task lab24.
 
 **Cập nhật dữ liệu coach chỉ định:** gói trên máy MINH nằm ở
 `C:\Users\ADMIN\Downloads\Data-VF`, nhưng thư mục gốc dùng cho `--data-vf` là
