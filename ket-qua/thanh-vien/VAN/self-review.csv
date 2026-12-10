@@ -1,0 +1,6 @@
+ngay,loai_kiem,lat,frame,box_id,ma_loi,ket_luan,bang_chung,thao_tac,trang_thai
+2026-12-10,tu_kiem_tac_gia,L3,s01f27,1+2,E6,hai_hop_cung_xe,An hien rieng tung hop tren CVAT: hai duong bao cung xe trang phia truoc,Bo hop moi 2 va giu hop goc 1,da_luu_CVAT
+2026-12-10,tu_kiem_tac_gia,L3,s01f27,1,E3,can_chinh_kich_thuoc,Top Side Front va camera: hop goc rong hon cum diem,LWH 5.07/2.26/1.51 thanh 4.60/1.80/1.50 m,da_luu_CVAT
+2026-12-10,tu_kiem_tac_gia,L3,s05f01,97,E3,can_phan_xu,Camera sau xac nhan Truck; LiDAR thay chu yeu dau xe va khong du bang chung chieu dai phan sau,Giu occluded va chuyen K1 kiem chieu dai 13.9 m,cho_phan_xu
+2026-12-10,tu_kiem_tac_gia,L3,s05f01,serverID=2013981826,E3,da_sua_phan_mai,BIN co diem mai toi z xap xi 1.62 m; doi chieu Front va Side phong lon,Tang H 3.15 thanh 3.45 m va can day; Save va reload xac minh,da_luu_CVAT
+2026-12-10,tu_kiem_tac_gia,L3,s05f01,serverID=2013981826,LOW_VISIBILITY,da_ra_chua_du_bang_chung_chieu_dai,Kiem camera lan can 00-19; xe xanh than ngang o f18 la xe khac; phan duoi xe dang ra khong lo,Giu L 13.9 m tam; khong xac nhan dat; ghi ro ca can phan xu,cho_phan_xu

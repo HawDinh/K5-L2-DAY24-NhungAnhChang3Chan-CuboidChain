@@ -1,0 +1,12 @@
+Anh Minh, anh Vũ ơi, em bàn giao bản tác giả L3 để hai anh review nhé.
+
+- Đúng 6 frame theo SEED 20261210, hiện có 94 cuboid Shape. Em đã xuất r1_L3_T.csv bằng ID server CVAT và chuẩn bị hồ sơ/slide 5 trang. Đây là bản tác giả, chưa tính là qua K1/K2.
+- Job: https://app.cvat.ai/tasks/2827260/jobs/4813559
+- Theo lịch vòng 1: anh Minh kiểm K1 L3, sau đó anh Vũ kiểm K2. Vòng 2 đổi lại Vũ K1, Minh K2. Sau mỗi lượt hai anh Save, xuất đúng snapshot mới và ghi audit giúp em, không ghi đè bản T.
+- Các ca cần chú ý: Truck s05f01 serverID 2013981826 còn chiều dài 13.9 m suy ra vì phần sau bị che; chiều cao đã sửa 3.45 m. Truck s01f27 serverID 2013981746 cần kiểm roll/pitch để dựng thẳng theo quy ước bài. Starter còn 1 cờ E2 tại s01f27, serverID 2013981742, nhờ hai anh đối chiếu mặt đường.
+
+Anh Vũ giúp chốt guideline v0/v1, Rule ID và các CR được duyệt, cùng báo cáo cải thiện phần anh phụ trách. Anh Minh giúp tích hợp luật phát hiện hộp trùng em để trong thư mục VAN, gom audit/snapshot và chạy báo cáo script đúng bộ trước lượt kiểm.
+
+Khi L1/L2 sẵn sàng, hai anh gửi link task và lịch để em làm phần kiểm chéo của em: K1 L2 và K2 L1 vòng 1, đổi lượt ở vòng 2. Khi có bộ r2_L1/L2/L3_K2 đã khóa, guideline v1, báo cáo script và số Gold coach công bố, gửi em để em chốt QC5, báo cáo Gold và slide. Hiện em để Hold vì chưa đủ các đầu vào này, không ghi số giả.
+
+Em gửi kèm gói VAN-L3-handoff.zip. Các ảnh/BIN/PCD không nằm trong gói.
