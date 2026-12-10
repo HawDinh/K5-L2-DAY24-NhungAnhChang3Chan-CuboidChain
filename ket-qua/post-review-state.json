@@ -1,0 +1,135 @@
+{
+  "revision": "MINH-approved-G1-G2-O1-after-K2",
+  "status": "exported_annotation_revision_for_QC_preparation",
+  "approval": "Explicit MINH approval in current chat",
+  "VAN_pre_QC_commit": "a6910c3",
+  "VAN_confirmation_relation": "PRE_QC_CONFIRM files preserve historical pre-amendment state; keep-deleted decisions7244/7245/7279 remain;7392 geometry/occluded later amended by MINH, not newly signed by VAN",
+  "total_cuboids": 205,
+  "parts": [
+    {
+      "part": "L1",
+      "task_id": 43,
+      "job_id": 42,
+      "before": 48,
+      "after": 48,
+      "changed_ids": [
+        7243
+      ],
+      "approved_field_changes": {
+        "7243": {
+          "l": 0.6,
+          "w": 0.7
+        }
+      },
+      "all_unrelated_shape_fields_unchanged": true,
+      "live_readback_exact_expected": true,
+      "counts_by_frame": {
+        "s01f15": 6,
+        "s02f23": 12,
+        "s03f06": 10,
+        "s04f52": 9,
+        "s05f32": 7,
+        "s05f59": 4
+      },
+      "counts_by_class": {
+        "Bus": 1,
+        "Car": 41,
+        "Pedestrian": 3,
+        "Cyclist": 3
+      },
+      "source_K2_snapshot": "ket-qua/snapshots/r2_L1_K2.csv",
+      "source_K2_sha256_normalized_LF": "3228ea6b6f206241c4ed3da824d5b4ad69a0f94dcba693e75af5780a76be9bf3",
+      "snapshot": "ket-qua/snapshots/r2_L1_POST_REVIEW.csv",
+      "snapshot_sha256_bytes": "3abd4e29d17be7877e33fd0f3b1e1e644db45e7c36494d61d319b80a1ffca3ea",
+      "snapshot_sha256_normalized_LF": "209e18e02b6f50516b2d7d7fdbbc0b1b86d7cee0830d886c14cec8f6c52f0a11",
+      "export_method": "Real GET annotation server after approved edits"
+    },
+    {
+      "part": "L2",
+      "task_id": 45,
+      "job_id": 44,
+      "before": 65,
+      "after": 65,
+      "changed_ids": [
+        7392
+      ],
+      "approved_field_changes": {
+        "7392": {
+          "l": 0.8,
+          "occluded": 1
+        }
+      },
+      "all_unrelated_shape_fields_unchanged": true,
+      "live_readback_exact_expected": true,
+      "counts_by_frame": {
+        "s01f44": 21,
+        "s02f54": 7,
+        "s03f36": 4,
+        "s03f50": 10,
+        "s04f38": 12,
+        "s05f19": 11
+      },
+      "counts_by_class": {
+        "Cyclist": 14,
+        "Car": 45,
+        "Truck": 4,
+        "Pedestrian": 1,
+        "Bus": 1
+      },
+      "source_K2_snapshot": "ket-qua/snapshots/r2_L2_K2.csv",
+      "source_K2_sha256_normalized_LF": "1e084c65000786302b644e79dcb98a91783ceb1ee21e3d497baf6c37b66d5bc2",
+      "snapshot": "ket-qua/snapshots/r2_L2_POST_REVIEW.csv",
+      "snapshot_sha256_bytes": "d65b46956b04fd3a94c8c0d6cbb7f125219835884295d47d8570c95726eb0002",
+      "snapshot_sha256_normalized_LF": "ffb727c21c55aaddfdd4ad8c413ef5ffcb34ba0faaddebe005c22c4eb8ec64b5",
+      "export_method": "Real GET annotation server after approved edits"
+    },
+    {
+      "part": "L3",
+      "task_id": 44,
+      "job_id": 43,
+      "before": 92,
+      "after": 92,
+      "changed_ids": [],
+      "approved_field_changes": {},
+      "all_unrelated_shape_fields_unchanged": true,
+      "live_readback_exact_expected": true,
+      "counts_by_frame": {
+        "s01f27": 20,
+        "s02f07": 28,
+        "s02f42": 9,
+        "s03f24": 8,
+        "s04f10": 16,
+        "s05f01": 11
+      },
+      "counts_by_class": {
+        "Car": 65,
+        "Pedestrian": 17,
+        "Truck": 2,
+        "Cyclist": 4,
+        "Bus": 4
+      },
+      "source_K2_snapshot": "ket-qua/snapshots/r2_L3_K2.csv",
+      "source_K2_sha256_normalized_LF": "9b96f2f8d5b9a82d67e8b6a3138df2fe58184a06dcbfad788942d475872bdbf3",
+      "snapshot": "ket-qua/snapshots/r2_L3_POST_REVIEW.csv",
+      "snapshot_sha256_bytes": "5e267328ed2839bb119eed5693fd1b357248b57498bdec9b17b886bbbd0f3d9a",
+      "snapshot_sha256_normalized_LF": "9b96f2f8d5b9a82d67e8b6a3138df2fe58184a06dcbfad788942d475872bdbf3",
+      "export_method": "Real GET annotation server; unchanged L3; no PATCH or new review pass claimed"
+    }
+  ],
+  "flags_count": 13,
+  "flags_by_part": {
+    "L1": 8,
+    "L2": 2,
+    "L3": 3
+  },
+  "flags_file": "ket-qua/post-review-flags.csv",
+  "provenance": "ket-qua/thanh-vien/MINH/post-K2-approved-provenance.json",
+  "actions": "ket-qua/thanh-vien/MINH/post-K2-approved-actions.csv",
+  "historical_K2_audit_rows": 17,
+  "post_K2_fields_changed": 4,
+  "post_K2_objects_changed": 2,
+  "scheduled_round2_audits_unchanged": true,
+  "official_QC5_performed": false,
+  "quality_passed": false,
+  "Gold_available": false
+}

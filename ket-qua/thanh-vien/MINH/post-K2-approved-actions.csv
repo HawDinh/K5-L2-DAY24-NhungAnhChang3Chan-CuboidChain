@@ -1,0 +1,5 @@
+stage,part,frame,id,group,field,before,after,candidate_code,approver,actual_operator,scheduled_K2_audit_included,note
+POST_K2_MINH,L2,s01f44,7392,G1,l,1.5567818292620632,0.8,E3,MINH,AI assisting MINH via SDK,no,Explicit MINH G1/G2/O1 approval; real server Save/GET/export; original K2 and VAN pre-QC confirmation preserved
+POST_K2_MINH,L1,s04f52,7243,G2,l,0.3695229813664796,0.6,E3,MINH,AI assisting MINH via SDK,no,Explicit MINH G1/G2/O1 approval; real server Save/GET/export; original K2 and VAN pre-QC confirmation preserved
+POST_K2_MINH,L1,s04f52,7243,G2,w,1.117487699282675,0.7,E3,MINH,AI assisting MINH via SDK,no,Explicit MINH G1/G2/O1 approval; real server Save/GET/export; original K2 and VAN pre-QC confirmation preserved
+POST_K2_MINH,L2,s01f44,7392,O1,occluded,0,1,E8,MINH,AI assisting MINH via SDK,no,Explicit MINH G1/G2/O1 approval; real server Save/GET/export; original K2 and VAN pre-QC confirmation preserved

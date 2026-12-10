@@ -1,9 +1,10 @@
 # Quyết định QC5: HOLD
 
 Cập nhật 11/12/2026, Minh tổng hợp có AI hỗ trợ. Đủ T/K1/K2 vòng 2: K2 L1 có
-48 hộp, L2 có 65, L3 có 92 — tổng 205 hộp trên 18 frame. API xác nhận cả ba
-task khớp bản xuất. Nguồn/hashes tại round2-integration.json và
-round2-final-verification.json. Đây chưa phải ký chất lượng hoặc khóa bộ dùng QC.
+48 hộp, L2 có 65, L3 có 92 — tổng 205 hộp trên 18 frame. Sau Minh duyệt G1/G2/O1,
+API xác nhận cả ba task khớp POST_REVIEW. Phiên bản chuẩn bị QC được ghi tại
+qc5-input-manifest.json; sửa đổi và hashes tại post-review-state.json.
+Chốt phiên bản đầu vào không phải ký chất lượng hoặc hoàn tất QC.
 
 ## Căn cứ giữ lô
 
@@ -12,9 +13,9 @@ round2-final-verification.json. Đây chưa phải ký chất lượng hoặc kh
 - Chưa có coach duyệt ít nhất một CR. Guideline v1 tiếp tục v0 tại mục đang chờ.
 - Chưa có Gold thật/kết quả chấm Gold. r0 L3 lịch sử còn thiếu; ngoại lệ kiểm
   trên bản sao local máy Minh chưa có coach chấp thuận.
-- Còn giới hạn bằng chứng ở các ca khuất và ba vùng xóa L1. #7392 đã đổi
-  Pedestrian theo Văn nhưng giữ chiều dài 1,5568 m, có cờ E3 cần kiểm hình học.
-  Mười lăm cờ K2 chưa phải 15 lỗi đã xác minh.
+- Văn đã chốt giữ xóa ba vùng L1. Minh đã sửa #7392 L = 0,8 m/occluded = 1
+  và #7243 L = 0,6 m/W = 0,7 m. Hai cờ E3 hết; còn 13 cờ ứng viên và giới
+  hạn bằng chứng ở các ca khuất. Không tự đếm cờ thành lỗi đã xác minh.
 - Hồ sơ giữ phạm vi AI hỗ trợ và từng quyết định người xác nhận; chưa chứng
   minh đủ hai lượt kiểm độc lập bởi người cho mọi hộp.
 

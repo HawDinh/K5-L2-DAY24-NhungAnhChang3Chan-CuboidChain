@@ -1,3 +1,5 @@
+> Cập nhật 11/12/2026: đã đủ chuỗi T/K1/K2 và xuất bộ POST_REVIEW 205 hộp sau Minh duyệt. Phiên bản chuẩn bị QC tại qc5-input-manifest.json; vẫn chưa có Gold coach công bố. Các mô tả thiếu snapshot ở hồ sơ cũ dưới đây giữ làm lịch sử, không thay trạng thái mới này.
+
 # Báo cáo Gold: chưa có kết quả coach công bố
 
 Ngày ghi nhận: 10/12/2026. Người phụ trách: VAN.

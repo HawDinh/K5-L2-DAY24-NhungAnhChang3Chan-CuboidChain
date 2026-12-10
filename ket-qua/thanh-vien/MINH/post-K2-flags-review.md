@@ -1,3 +1,5 @@
+> **Đã áp dụng G1/G2/O1 sau Minh duyệt:** #7392 L0,8m/occluded1; #7243 L0,6m/W0,7m. Đã xuất POST_REVIEW thật, tổng205hộp, còn13cờ ứng viên. Snapshot K2 và audit gốc giữ nguyên; nguồn tại post-K2-approved-provenance.json và actions.csv. Các đoạn chờ duyệt dưới đây giữ lịch sử đề xuất.
+
 # Rà bổ sung 15 cờ sau K2 — Minh chờ duyệt
 
 Ngày 11/12/2026. Đã nhận main `001ecba` và quyết định L1 `37c8aca` của Vũ.

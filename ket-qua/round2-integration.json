@@ -1,6 +1,6 @@
 {
   "date_local": "2026-12-11",
-  "status": "all_round2_snapshots_integrated_QC_HOLD_not_locked",
+  "status": "round2_history_complete_POST_REVIEW_active_QC_HOLD",
   "integrated_handoffs": {
     "L1_K1": "0351518",
     "L1_K2": "de5dd00",
@@ -128,5 +128,12 @@
     "L2 eight VAN decisions closed; Truck rear and some geometry still unmeasured",
     "L3 D1/O6 resolved; prior LOW_VISIBILITY/evidence limitations retained",
     "Coach CR approval, coach hard frames, QC5, Gold and historical r0 L3 remain missing"
-  ]
+  ],
+  "current_working_set_reference": "ket-qua/post-review-state.json",
+  "parts_describe_historical_K2_not_live_after_amendments": true,
+  "later_integrated_handoffs": {
+    "VAN_pre_QC": "a6910c3",
+    "MINH_post_K2": "G1/G2/O1 explicitly approved and saved"
+  },
+  "current_flag_count": 13
 }

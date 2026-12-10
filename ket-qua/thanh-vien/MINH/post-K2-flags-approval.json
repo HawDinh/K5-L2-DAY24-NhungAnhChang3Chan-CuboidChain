@@ -1,6 +1,6 @@
 {
   "stage": "POST_K2_MINH_flag_review",
-  "status": "reviewed_waiting_MINH_G1_G2_O1_decisions",
+  "status": "applied_exported_POST_REVIEW",
   "prepared_at_utc": "2026-12-10T20:11:31.750397+00:00",
   "integrated_main": "001ecba",
   "MINH_L1_decisions_commit": "37c8aca",
@@ -8,7 +8,7 @@
   "flag_rows_reviewed": 15,
   "unique_objects_reviewed": 14,
   "current_total_cuboids": 205,
-  "annotation_mutations_this_review": 0,
+  "annotation_mutations_this_review": 4,
   "sources": {
     "L1": {
       "task_id": 43,
@@ -59,10 +59,11 @@
         "frame"
       ],
       "action": "update_geometry",
-      "approved": false,
-      "applied": false,
+      "approved": true,
+      "applied": true,
       "candidate_error": "E3",
-      "reason": "Chiều dài cũ còn theo footprint Cyclist; camera cam01/cam07 xác nhận người ở vùng hộp mới. Giữ đủ132 điểm cũ với L0.8m; không đổi tâm/W/H/yaw/lớp."
+      "reason": "Chiều dài cũ còn theo footprint Cyclist; camera cam01/cam07 xác nhận người ở vùng hộp mới. Giữ đủ132 điểm cũ với L0.8m; không đổi tâm/W/H/yaw/lớp.",
+      "approval_source": "Explicit MINH approval of G1,G2,O1 in current chat"
     },
     {
       "group": "G2",
@@ -95,10 +96,11 @@
         "frame"
       ],
       "action": "update_geometry",
-      "approved": false,
-      "applied": false,
+      "approved": true,
+      "applied": true,
       "candidate_error": "E3",
-      "reason": "Cụm thân nhìn thấy hẹp hơn W1.1175m. Đổi L0.6,W0.7 giữ đủ103 điểm cũ và bao thêm4 điểm lân cận; camera đối chiếu hỗ trợ footprint. Giữ z/H vì chân khuất và nền sát ngưỡng."
+      "reason": "Cụm thân nhìn thấy hẹp hơn W1.1175m. Đổi L0.6,W0.7 giữ đủ103 điểm cũ và bao thêm4 điểm lân cận; camera đối chiếu hỗ trợ footprint. Giữ z/H vì chân khuất và nền sát ngưỡng.",
+      "approval_source": "Explicit MINH approval of G1,G2,O1 in current chat"
     },
     {
       "group": "O1",
@@ -112,10 +114,11 @@
       "new": {
         "occluded": 1
       },
-      "approved": false,
-      "applied": false,
+      "approved": true,
+      "applied": true,
       "candidate_error": "E8",
-      "reason": "Khi rà kích thước, camera cam01/cam07 cho thấy phần chân/thân dưới bị cây thấp và xe đạp phía trước che đáng kể. Đề nghị bật occluded; MINH xác nhận ngưỡng che. Đây là đề nghị bổ sung, không phải cờ trong15dòng script."
+      "reason": "Khi rà kích thước, camera cam01/cam07 cho thấy phần chân/thân dưới bị cây thấp và xe đạp phía trước che đáng kể. Đề nghị bật occluded; MINH xác nhận ngưỡng che. Đây là đề nghị bổ sung, không phải cờ trong15dòng script.",
+      "approval_source": "Explicit MINH approval of G1,G2,O1 in current chat"
     }
   ],
   "counts_if_all_approved": {
@@ -125,5 +128,12 @@
   },
   "apply_policy": "After approval, re-read server; apply only approved fields; preserve original K2 snapshots/audits. Export new POST_REVIEW snapshots for changed parts and separate MINH post-K2 action/error log; do not attribute changes to VU/VAN K2.",
   "quality_passed": false,
-  "coach_CR_approval_claimed": false
+  "coach_CR_approval_claimed": false,
+  "changed_objects": 2,
+  "exports": {
+    "L1": "ket-qua/snapshots/r2_L1_POST_REVIEW.csv",
+    "L2": "ket-qua/snapshots/r2_L2_POST_REVIEW.csv",
+    "L3": "ket-qua/snapshots/r2_L3_POST_REVIEW.csv"
+  },
+  "provenance": "ket-qua/thanh-vien/MINH/post-K2-approved-provenance.json"
 }

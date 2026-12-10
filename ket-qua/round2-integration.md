@@ -1,3 +1,5 @@
+> **Phiên bản hiện tại:** đã áp dụng G1/G2/O1 và tích hợp Văn a6910c3. Dùng ba snapshot POST_REVIEW 48/65/92 hộp, còn13cờ ứng viên; xem [bản sau sửa](post-review-summary.md). K2 và PRE_QC_CONFIRM bên dưới giữ lịch sử trước sửa, không phải nhãn live mới.
+
 > Đã nhận main001ecba và15quyết địnhL1 tại37c8aca; snapshotK2 vẫn48/65/92. Rà bổ sung15cờ có đề nghị G1/G2/O1 chờMinh duyệt, xem [bảng rà](thanh-vien/MINH/post-K2-flags-review.md). Chưa thay bộK2 hoặc audit bên dưới.
 
 # Tích hợp kết quả vòng 2 — 11/12/2026

@@ -1,3 +1,5 @@
+> Sau Minh duyệt G1/G2/O1, nguồn đang dùng là bộ POST_REVIEW 205 hộp. Đã tích hợp Văn a6910c3; xem post-review-summary.md và qc5-input.md. Không nhập lại K2/PRE_QC_CONFIRM cũ.
+
 > **Đã đủ9snapshotvòng2,K2=48/65/92,total205.** Không chạy lại prompt nhậnT/K1/K2 cũ bên dưới. Xem [tích hợp hiện tại](round2-integration.md) và member_report_v1.md; chưa khóaQC/Gold/Release.
 
 # Vòng 2 - NhungAnhChang3Chan
