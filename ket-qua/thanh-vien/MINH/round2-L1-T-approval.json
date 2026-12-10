@@ -1,0 +1,82 @@
+{
+  "stage": "round2_L1_T",
+  "status": "reviewed_pending_MINH_decisions",
+  "task_id": 43,
+  "job_id": 42,
+  "assigned_author": "MINH",
+  "observed_by": "AI assisting MINH",
+  "source_snapshot": "ket-qua/snapshots/r1_L1_POST_REVIEW.csv",
+  "source_sha256": "d0bc319b356afd8c5b49187dbad1faabc83d0f9727d5839bbeca654d930ad0c4",
+  "current_cuboids": 57,
+  "annotation_mutations_this_turn": 0,
+  "official_T_snapshot_exported": false,
+  "ready_for_K1": false,
+  "quality_passed": false,
+  "groups": [
+    {
+      "group": "D",
+      "action": "delete",
+      "local_ids": [
+        7191,
+        7194,
+        7227,
+        7229,
+        7233,
+        7257
+      ],
+      "approved": false,
+      "reason": "Camera/LiDAR association supports vegetation/wall rather than labeled rider/Car; request MINH decision"
+    },
+    {
+      "group": "G",
+      "action": "update_geometry",
+      "local_id": 7448,
+      "approved": false,
+      "old": {
+        "z": -0.5909,
+        "h": 1.4304
+      },
+      "new": {
+        "z": -0.82785,
+        "h": 1.9043
+      },
+      "unchanged": [
+        "x",
+        "y",
+        "l",
+        "w",
+        "yaw",
+        "occluded"
+      ],
+      "top_fixed": 0.12429999999999997,
+      "proposed_bottom": -1.78,
+      "points_before": 223,
+      "points_after": 223
+    },
+    {
+      "group": "O",
+      "action": "occluded",
+      "local_ids": [
+        7201,
+        7271,
+        7272
+      ],
+      "old": false,
+      "new": true,
+      "approved": false
+    }
+  ],
+  "held_for_further_review_ids": [
+    7243,
+    7244,
+    7245,
+    7255,
+    7279,
+    7280,
+    7446
+  ],
+  "reviewed_flag_count": 10,
+  "expected_count_if_all_groups_approved": 51,
+  "private_gallery": "local/r2-L1-T-review/duyet.html",
+  "handoff_instruction": "VAN must wait for final r2_L1_T.csv before starting K1; do not save task43 while MINH pending."
+}
