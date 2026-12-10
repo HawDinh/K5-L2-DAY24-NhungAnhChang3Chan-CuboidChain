@@ -334,5 +334,30 @@
   "previous_47_box_snapshot_sha256": "ce6457fd81d5acaf13993d299f6a467ee04c42b9e2e6fa4bdbddfe8dd5dc451e",
   "geometry_restored_from": "historical7446 checked against calibrated camera/LiDAR; no new numeric geometry measurement claimed",
   "audit_ID_convention": "E5 box_id empty since absent in K1; historical7446 and new7454 in note",
-  "post_restore_flags": 9
+  "post_restore_flags": 9,
+  "post_K2_MINH_approval_received": true,
+  "post_K2_approval_count": 15,
+  "post_K2_approval_date_local": "2026-12-11",
+  "post_K2_approval_record": "ket-qua\\thanh-vien\\VU\\round2-L1-K2-MINH-decisions.csv",
+  "post_K2_annotation_changes": 0,
+  "post_K2_approval_scope": "MINH approved all 15 proposed dispositions; keep/wait states and evidence limitations preserved; no new error classifications; not full quality signoff",
+  "post_K2_pending_evidence_local_ids": [
+    7243,
+    7255,
+    7280,
+    7187,
+    7197,
+    7201,
+    7234,
+    7250,
+    7445,
+    7450,
+    7448,
+    7449
+  ],
+  "post_K2_pending_historical_regions": [
+    7244,
+    7245,
+    7279
+  ]
 }

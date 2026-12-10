@@ -1,5 +1,18 @@
 # VU bàn giao lượt hỗ trợ K2 L1 vòng 2
 
+## Cập nhật cuối — Minh duyệt tất cả15 đề xuất sau K2
+
+Người dùng xác nhận **“Minh duyệt tất cả theo đề xuất”** sau bảng15 ca và ảnh camera/LiDAR. Đã ghi đầy đủ từng quyết định trong `round2-L1-K2-MINH-decisions.csv`, người duyệtMINH; không gán thànhVU xác nhận độc lập.
+
+- Giữ7243 vàoccluded1, chờ căn kích thước;7255 giữ chờ ghép chiều sâu;7280 giữCar và nghi vấn van người/hàng còn mở.
+- Giữ xóa vùng lịch sử7244/7245/7279, chưa khôi phục hoặc phân loạiE5/E6 cho ba vùng này.
+- Giữ7187/7197/7201/7250, các nghi vấn nền còn chờ;7234 giữ tâm/occluded1, không dịch theo điểm một phía.
+- Bus7445 giữL10,2m;Car7450 giữ tâm48,865m trong50m;7448 giữ đáy-1,780m/occluded1;7449 giữ người/occluded1. Giới hạn đo phần khuất/thưa điểm vẫn ghi nguyên, không ký toàn hình học đạt.
+- Không thay đổi nhãn trong lần duyệt này: K2 vẫn48hộp, người khôi phục7454 giữ nguyên. SHA256 LF vẫn `3228ea6b6f206241c4ed3da824d5b4ad69a0f94dcba693e75af5780a76be9bf3`.
+- Audit lỗi vòng2 giữ đúng mộtE5 đã sửa sau Minh duyệt khôi phục7446→7454. Không thêm lỗi giả cho quyết định giữ/chờ hoặc xóa chưa phân loại. Nhật ký rà và provenance cập nhật liên kết bản duyệt15ca.
+
+Các quyết định xử lý15ca đã được Minh duyệt; mục đề xuất chờ và giới hạn bằng chứng vẫn giữ để rà tiếp khi có dữ liệu. Không đổi thành Release/Gold hoặc ghi hết lỗi chỉ vì đã duyệt giữ nhãn. Bản snapshot không cần xuất lại vì không thay đổi annotation trong lần duyệt này.
+
 ## Cập nhật sau Minh duyệt khôi phục người vùng7446
 
 Người dùng chuyển xác nhận **“Minh duyệt khôi phục 7446”**. Đã CREATE một Pedestrian mới **7454** ởs02f23 trên task43/job42, rồi GET đọc lại. Không dùng lại ID7446, không import snapshot cũ. 47hộp hiện hữu không đổi toàn bộ shape dictionary; các quyết định xóa7244/7245/7279 vẫn giữ.

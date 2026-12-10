@@ -1,18 +1,18 @@
-round,lat,frame,box_id,historical_id,class,tac_gia,nguoi_kiem,luot,observed_by,candidate,status,changed,new_VU_confirmation,note
-2,L1,s01f15,,,,MINH,VU,3,AI,,overview_E5_scan,no,not_received,7 cameras and BEV reviewed; 6 current boxes; not exhaustive quality signoff
-2,L1,s02f23,,,,MINH,VU,3,AI,,overview_E5_scan,no,not_received,7 cameras and BEV reviewed; 11 current boxes; not exhaustive quality signoff
-2,L1,s03f06,,,,MINH,VU,3,AI,,overview_E5_scan,no,not_received,7 cameras and BEV reviewed; 10 current boxes; not exhaustive quality signoff
-2,L1,s04f52,,,,MINH,VU,3,AI,,overview_E5_scan,no,not_received,7 cameras and BEV reviewed; 9 current boxes; not exhaustive quality signoff
-2,L1,s05f32,,,,MINH,VU,3,AI,,overview_E5_scan,no,not_received,7 cameras and BEV reviewed; 7 current boxes; not exhaustive quality signoff
-2,L1,s05f59,,,,MINH,VU,3,AI,,overview_E5_scan,no,not_received,7 cameras and BEV reviewed; 4 current boxes; not exhaustive quality signoff
-2,L1,s04f52,7243,,Pedestrian,MINH,VU,3,AI,E2/E3,retain_pending_dimensions,no,not_received,points=103; radius=15.109m; historical ID is not a box_id in K1; see handoff
-2,L1,s04f52,,7244,Pedestrian,MINH,VU,3,AI,E5/E6_candidate,deleted_region_identity_pending,no,not_received,points=13; radius=35.469m; historical ID is not a box_id in K1; see handoff
-2,L1,s04f52,,7245,Car,MINH,VU,3,AI,E5/E6_candidate,deleted_region_depth_pending,no,not_received,points=272; radius=12.147m; historical ID is not a box_id in K1; see handoff
-2,L1,s05f32,7255,,Car,MINH,VU,3,AI,depth,retain_pending_association,no,not_received,points=270; radius=14.008m; historical ID is not a box_id in K1; see handoff
-2,L1,s05f32,,7279,Car,MINH,VU,3,AI,E5/E6_candidate,deleted_region_visibility_pending,no,not_received,points=66; radius=31.263m; historical ID is not a box_id in K1; see handoff
-2,L1,s05f59,7280,,Car,MINH,VU,3,AI,E3/E4,keep_Car_class_pending,no,not_received,points=359; radius=27.46m; historical ID is not a box_id in K1; see handoff
-2,L1,s02f23,,7446,Pedestrian,MINH,VU,3,AI,E5,MINH_approved_restored_new7454,yes,MINH_approval_not_VU_independent,MINH approved restoration in chat; AI CREATE7454;109 points;original47 unchanged; old7446 absent fromK1 so current box_id remains blank
-2,L1,s01f15,7445,,Bus,MINH,VU,3,AI,E7,keep_approved_10.2m,no,not_received,points=355; radius=28.916m; historical ID is not a box_id in K1; see handoff
-2,L1,s05f32,7450,,Car,MINH,VU,3,AI,range,keep_48.865m,no,not_received,points=36; radius=48.865m; historical ID is not a box_id in K1; see handoff
-2,L1,s04f52,7448,,Car,MINH,VU,3,AI,geometry,keep_author_bottom_fix,no,not_received,points=223; radius=16.847m; historical ID is not a box_id in K1; see handoff
-2,L1,s02f23,7449,,Pedestrian,MINH,VU,3,AI,visibility,keep_person,no,not_received,points=36; radius=21.034m; historical ID is not a box_id in K1; see handoff
+round,lat,frame,box_id,historical_id,class,tac_gia,nguoi_kiem,luot,observed_by,candidate,status,changed,new_VU_confirmation,note,post_review_approver,approval_record
+2,L1,s01f15,,,,MINH,VU,3,AI,,overview_E5_scan,no,not_received,7 cameras and BEV reviewed; 6 current boxes; not exhaustive quality signoff,,
+2,L1,s02f23,,,,MINH,VU,3,AI,,overview_E5_scan,no,not_received,7 cameras and BEV reviewed; 11 current boxes; not exhaustive quality signoff,,
+2,L1,s03f06,,,,MINH,VU,3,AI,,overview_E5_scan,no,not_received,7 cameras and BEV reviewed; 10 current boxes; not exhaustive quality signoff,,
+2,L1,s04f52,,,,MINH,VU,3,AI,,overview_E5_scan,no,not_received,7 cameras and BEV reviewed; 9 current boxes; not exhaustive quality signoff,,
+2,L1,s05f32,,,,MINH,VU,3,AI,,overview_E5_scan,no,not_received,7 cameras and BEV reviewed; 7 current boxes; not exhaustive quality signoff,,
+2,L1,s05f59,,,,MINH,VU,3,AI,,overview_E5_scan,no,not_received,7 cameras and BEV reviewed; 4 current boxes; not exhaustive quality signoff,,
+2,L1,s04f52,7243,,Pedestrian,MINH,VU,3,AI,E2/E3,keep_pending_dimensions,no,not_received,points=103; radius=15.109m; historical ID is not a box_id in K1; see handoff; MINH approved proposal after review; no label edit; see decisions CSV,MINH,round2-L1-K2-MINH-decisions.csv
+2,L1,s04f52,,7244,Pedestrian,MINH,VU,3,AI,E5/E6_candidate,keep_deleted_unverified_error,no,not_received,points=13; radius=35.469m; historical ID is not a box_id in K1; see handoff; MINH approved proposal after review; no label edit; see decisions CSV,MINH,round2-L1-K2-MINH-decisions.csv
+2,L1,s04f52,,7245,Car,MINH,VU,3,AI,E5/E6_candidate,keep_deleted_pending_depth,no,not_received,points=272; radius=12.147m; historical ID is not a box_id in K1; see handoff; MINH approved proposal after review; no label edit; see decisions CSV,MINH,round2-L1-K2-MINH-decisions.csv
+2,L1,s05f32,7255,,Car,MINH,VU,3,AI,depth,keep_pending_depth,no,not_received,points=270; radius=14.008m; historical ID is not a box_id in K1; see handoff; MINH approved proposal after review; no label edit; see decisions CSV,MINH,round2-L1-K2-MINH-decisions.csv
+2,L1,s05f32,,7279,Car,MINH,VU,3,AI,E5/E6_candidate,keep_deleted_pending_identity,no,not_received,points=66; radius=31.263m; historical ID is not a box_id in K1; see handoff; MINH approved proposal after review; no label edit; see decisions CSV,MINH,round2-L1-K2-MINH-decisions.csv
+2,L1,s05f59,7280,,Car,MINH,VU,3,AI,E3/E4,keep_Car_pending_class,no,not_received,points=359; radius=27.46m; historical ID is not a box_id in K1; see handoff; MINH approved proposal after review; no label edit; see decisions CSV,MINH,round2-L1-K2-MINH-decisions.csv
+2,L1,s02f23,,7446,Pedestrian,MINH,VU,3,AI,E5,MINH_approved_restored_new7454,yes,MINH_approval_not_VU_independent,MINH approved restoration in chat; AI CREATE7454;109 points;original47 unchanged; old7446 absent fromK1 so current box_id remains blank,,
+2,L1,s01f15,7445,,Bus,MINH,VU,3,AI,E7,keep_approved_length,no,not_received,points=355; radius=28.916m; historical ID is not a box_id in K1; see handoff; MINH approved proposal after review; no label edit; see decisions CSV,MINH,round2-L1-K2-MINH-decisions.csv
+2,L1,s05f32,7450,,Car,MINH,VU,3,AI,range,keep_range,no,not_received,points=36; radius=48.865m; historical ID is not a box_id in K1; see handoff; MINH approved proposal after review; no label edit; see decisions CSV,MINH,round2-L1-K2-MINH-decisions.csv
+2,L1,s04f52,7448,,Car,MINH,VU,3,AI,geometry,keep_approved_bottom,no,not_received,points=223; radius=16.847m; historical ID is not a box_id in K1; see handoff; MINH approved proposal after review; no label edit; see decisions CSV,MINH,round2-L1-K2-MINH-decisions.csv
+2,L1,s02f23,7449,,Pedestrian,MINH,VU,3,AI,visibility,keep_person,no,not_received,points=36; radius=21.034m; historical ID is not a box_id in K1; see handoff; MINH approved proposal after review; no label edit; see decisions CSV,MINH,round2-L1-K2-MINH-decisions.csv
