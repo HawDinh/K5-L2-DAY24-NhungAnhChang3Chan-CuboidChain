@@ -1,0 +1,6 @@
+round,lat,frame,box_id,class,assigned_reviewer,observed_by,luot,candidate,status,changed,vu_confirmation,note
+1,L3,s01f27,7291,Car,VU,AI,3,E2,unresolved,no,not_received,Camera cam05/cam06 xe bị cây che; BEV/Side có nền dốc và điểm không đủ xác định kích thước thay thế; giữ occluded=1 của K1
+1,L3,s02f07,7313,Car,VU,AI,3,E7,unresolved,no,not_received,Camera cam09/cam08 sau hàng rào chưa nhận diện chắc thân xe; BEV có 32 điểm dồn góc; không xóa hoặc dời tâm
+1,L3,s04f10,7357,Car,VU,AI,3,E7,unresolved,no,not_received,Camera cam09/cam05 có xe bị che; điểm dồn phía nhìn thấy chưa chứng minh tâm sai; giữ occluded=1
+1,L3,s05f01,7374,Truck,VU,AI,3,E7,LOW_VISIBILITY,no,not_received,Camera cam09/cam05 thấy đầu xe nhưng không thấy đuôi; Side điểm tập trung một đầu; giữ chiều dài 13.9 m chờ phân xử
+1,L3,s04f10,7353,Car,VU,AI,3,E1,keep_heading_false_positive_candidate,no,not_received,Camera cam03/cam01 thấy đuôi xe phía trước LiDAR; giữ yaw=4.75; không xoay theo R_REVERSE
