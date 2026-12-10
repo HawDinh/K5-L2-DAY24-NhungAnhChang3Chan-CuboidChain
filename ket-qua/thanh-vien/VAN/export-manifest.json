@@ -3,7 +3,7 @@
   "job_id": 4813559,
   "stage": "r1_L3_T",
   "source_zip_sha256": "69a01fcbb9adf0ef15073df8c20651b0b8856a095fb6649d657a753090471cbe",
-  "snapshot_sha256": "265d7da0af00bb5007d6a7b75086bedd57669f147908f83dac075f9720b2502a",
+  "snapshot_sha256": "a7c2b68bcc43e7cb8c4725ede7c894b22fb198b965a8f91345e7499d7d519cc6",
   "rows": 94,
   "counts": {
     "s01f27": 20,
