@@ -1,0 +1,150 @@
+{
+  "round": 2,
+  "lat": "L3",
+  "role": "K1",
+  "luot": 2,
+  "assigned_reviewer": "VU",
+  "actual_operator": "AI assistance authorized in chat",
+  "base_commit": "be5d665",
+  "date_local": "2026-12-11",
+  "task_id": 44,
+  "job_id": 43,
+  "source": "ket-qua\\snapshots\\r2_L3_T.csv",
+  "source_normalized_lf_sha256": "f27edaecf4e8d2df25d07dbb3f32aceaac8771d6876808617a85bdb605c47236",
+  "snapshot": "ket-qua\\snapshots\\r2_L3_K1.csv",
+  "snapshot_sha256": "f27edaecf4e8d2df25d07dbb3f32aceaac8771d6876808617a85bdb605c47236",
+  "cuboids": 93,
+  "frame_counts": {
+    "s01f27": 20,
+    "s02f07": 29,
+    "s02f42": 9,
+    "s03f24": 8,
+    "s04f10": 16,
+    "s05f01": 11
+  },
+  "classes": {
+    "Car": 65,
+    "Truck": 2,
+    "Pedestrian": 18,
+    "Cyclist": 4,
+    "Bus": 4
+  },
+  "annotation_changes": 0,
+  "new_confirmed_error_rows": 0,
+  "new_VU_case_confirmation_received": false,
+  "full_independent_VU_signoff": false,
+  "quality_passed": false,
+  "save_method": "SDK PATCH of identical current Truck7374; GET verifies all 93 shape dictionaries unchanged; temporary token revoked",
+  "browser_available": false,
+  "review_method": "42 camera views / 6 BEV newly rendered from verified T; 4 priority multi-camera and longitudinal/transverse/BEV sheets",
+  "baseline_comparison": "all IDs and CSV fields including rx/ry unchanged within 1e-9; no tracks/tags; no historical snapshot imported",
+  "audit_review_log": "ket-qua/thanh-vien/VU/round2-L3-K1-review-audit.csv",
+  "confirmed_error_audit": "ket-qua/thanh-vien/VU/audit_log_r2.csv",
+  "audit_policy": "No new verified errors; confirmed-error audit remains header-only; candidate and operation rows kept separately",
+  "pending_for_MINH": [
+    7291,
+    7357,
+    7374
+  ],
+  "pending_meaning": "evidence limitations only; prior keep decisions preserved",
+  "keep_heading_local_ids": [
+    7353
+  ],
+  "script_flag_count": 3,
+  "effective_rules": "v0 section of guideline_v1; pending CR thresholds not applied",
+  "process_exception": "MINH-selected local copy; coach acceptance not established; original VAN online task unchanged",
+  "metrics": [
+    {
+      "part": "L3",
+      "frame": "s01f27",
+      "source_id": 7291,
+      "local_id": 7291,
+      "class": "Car",
+      "radius": 16.62,
+      "points_in_box": 247,
+      "l": 4.14,
+      "w": 1.72,
+      "h": 1.34,
+      "bottom": -1.88,
+      "yaw": 1.59,
+      "occluded": "1",
+      "ring_ground_q05": -0.8157203197479248,
+      "ground_sectors_q10": {
+        "front": null,
+        "rear": null,
+        "left": null,
+        "right": null
+      },
+      "geometry_source": "r2_L3_T verified against live CVAT before and after save"
+    },
+    {
+      "part": "L3",
+      "frame": "s04f10",
+      "source_id": 7353,
+      "local_id": 7353,
+      "class": "Car",
+      "radius": 14.642,
+      "points_in_box": 669,
+      "l": 3.86,
+      "w": 1.76,
+      "h": 1.59,
+      "bottom": -1.765,
+      "yaw": 4.75,
+      "occluded": "0",
+      "ring_ground_q05": -1.740173101425171,
+      "ground_sectors_q10": {
+        "front": null,
+        "rear": -1.693,
+        "left": -1.69,
+        "right": -1.682
+      },
+      "geometry_source": "r2_L3_T verified against live CVAT before and after save"
+    },
+    {
+      "part": "L3",
+      "frame": "s04f10",
+      "source_id": 7357,
+      "local_id": 7357,
+      "class": "Car",
+      "radius": 19.985,
+      "points_in_box": 227,
+      "l": 4.05,
+      "w": 1.79,
+      "h": 1.65,
+      "bottom": -2.155,
+      "yaw": 1.56,
+      "occluded": "1",
+      "ring_ground_q05": -2.133042335510254,
+      "ground_sectors_q10": {
+        "front": null,
+        "rear": null,
+        "left": null,
+        "right": -2.08
+      },
+      "geometry_source": "r2_L3_T verified against live CVAT before and after save"
+    },
+    {
+      "part": "L3",
+      "frame": "s05f01",
+      "source_id": 7374,
+      "local_id": 7374,
+      "class": "Truck",
+      "radius": 11.253,
+      "points_in_box": 2910,
+      "l": 7.0,
+      "w": 2.86,
+      "h": 3.45,
+      "bottom": -1.705,
+      "yaw": 4.71,
+      "occluded": "1",
+      "ring_ground_q05": -1.7094453573226929,
+      "ground_sectors_q10": {
+        "front": -1.709,
+        "rear": null,
+        "left": -1.697,
+        "right": -1.694
+      },
+      "geometry_source": "r2_L3_T verified against live CVAT before and after save"
+    }
+  ]
+}

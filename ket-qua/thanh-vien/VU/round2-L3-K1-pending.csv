@@ -1,0 +1,4 @@
+round,lat,frame,box_id,topic,current_decision,request_to_MINH,confirmed_error
+2,L3,s01f27,7291,Đáy và kích thước,Giữ quyết định Vũ không sửa; occluded1,Đối chiếu đúng thân xe bị cây che và mặt đường cục bộ; chưa có số đo thay thế; không sửa chỉ theo R_DAY,no
+2,L3,s04f10,7357,Tâm hộp trong vùng che khuất,Giữ quyết định Vũ giữ; tâm và occluded1 không đổi,Phân biệt điểm một mặt do che khuất với tâm lệch; không dời theo cờ R_OFFSET đơn thuần,no
+2,L3,s05f01,7374,Chiều dài phần đuôi chưa quan sát,Giữ Truck7m và tâm đã sửa; 2910 điểm,Minh duyệt giữ ca LOW_VISIBILITY hoặc bổ sung bằng chứng phần đuôi; không tự rút hộp về cabin hay trả tâm cũ,no

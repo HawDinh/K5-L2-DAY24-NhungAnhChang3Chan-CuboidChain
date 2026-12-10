@@ -1,0 +1,12 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,observed_by,candidate,status,changed,new_VU_confirmation,note
+2,L3,s01f27,,,VAN,VU,2,AI,,overview_review,no,not_received,Rà toàn cảnh 7 camera và BEV từ bản T khớp server; 20 hộp; không chứng nhận từng hộp đạt
+2,L3,s02f07,,,VAN,VU,2,AI,,overview_review,no,not_received,Rà toàn cảnh 7 camera và BEV từ bản T khớp server; 29 hộp; 7313 vẫn không có; chưa quét E5 đầy đủ
+2,L3,s02f42,,,VAN,VU,2,AI,,overview_review,no,not_received,Rà toàn cảnh 7 camera và BEV từ bản T khớp server; 9 hộp; giữ yaw đã bàn giao của 7334
+2,L3,s03f24,,,VAN,VU,2,AI,,overview_review,no,not_received,Rà toàn cảnh 7 camera và BEV từ bản T khớp server; 8 hộp; vùng cây và xe khuất cần thận trọng khi quét E5/E6
+2,L3,s04f10,,,VAN,VU,2,AI,,overview_review,no,not_received,Rà toàn cảnh 7 camera và BEV từ bản T khớp server; 16 hộp; soi riêng 7353 và 7357
+2,L3,s05f01,,,VAN,VU,2,AI,,overview_review,no,not_received,Rà toàn cảnh 7 camera và BEV từ bản T khớp server; 11 hộp; Truck7374 giữ L7m và tâm đã sửa
+2,L3,s01f27,7291,Car,VAN,VU,2,AI,E2,retain_prior_keep_geometry_unverified,no,not_received,Giữ quyết định trước của Vũ không sửa và occluded1; 247 điểm; camera cam05/cam06 bị cây che và hộp chưa bao rõ toàn thân; nền vòng điểm không chứng minh mặt đường dưới xe; gửi Minh đối chiếu hình học chứ không ghi lỗi E2
+2,L3,s04f10,7353,Car,VAN,VU,2,AI,E1,keep_heading_supported_by_camera,no,not_received,Giữ yaw4.75 theo quyết định bàn giao; cam03/cam01/cam07 thấy đuôi xe; 669 điểm; không xoay từ cờ R_REVERSE
+2,L3,s04f10,7357,Car,VAN,VU,2,AI,E7,retain_prior_keep_center_unverified,no,not_received,Giữ tâm và occluded1 theo quyết định trước; cam09/cam05 có xe thật bị rào và xe khác che; 227 điểm dồn mặt nhìn thấy chưa chứng minh lệch tâm; gửi Minh đối chiếu
+2,L3,s05f01,7374,Truck,VAN,VU,2,AI,LOW_VISIBILITY,keep_7m_corrected_center_rear_unverified,no,not_received,Giữ L7m x=-0.2482419744873713 y=11.250009844962372; 2910 điểm; cam09/cam05/cam08 và LiDAR thấy mặt trước nhưng chưa đo được đuôi; không ký toàn bộ hình học đạt
+2,L3,,,,VAN,VU,2,AI,,saved_exported_no_label_changes,no,not_received,SDK lưu lại đúng hình học hiện hành của Truck7374 rồi GET xác nhận toàn bộ 93 shape dictionary không đổi; xuất thật r2_L3_K1.csv; không copy T hoặc import snapshot cũ
