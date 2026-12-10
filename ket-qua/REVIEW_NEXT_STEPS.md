@@ -1,3 +1,5 @@
+> **Cập nhật11/12/2026:** đã có đủT/K1/K2vòng2,205hộpK2; xem [trạng thái và bước tiếp theo](round2-integration.md). Nội dung bên dưới giữ lịch sử giai đoạn chuẩn bị; không nạp snapshot cũ hoặc làm lại lượt đã bàn giao. QC5/Gold vàcoachapproval chưa xong.
+
 # Rà trước khi duyệt và thứ tự hoàn thành lab24
 
 Trạng thái: đã rà CSV và cờ hình học ngoại tuyến; chưa hoàn thành lượt K1/K2

@@ -1,6 +1,6 @@
 {
   "stage": "round2_L3_K2",
-  "status": "reviewed_waiting_MINH_D1_O6_approval",
+  "status": "applied_exported_K2_complete_not_quality_locked",
   "task_id": 44,
   "job_id": 43,
   "assigned_reviewer": "MINH",
@@ -10,9 +10,9 @@
   "source_snapshot": "ket-qua/snapshots/r2_L3_K1.csv",
   "source_sha256_bytes": "c82fe6cc4092ab45db348550435b96e5e0e56bb33e267947327d4d585a85609a",
   "source_sha256_normalized_LF": "f27edaecf4e8d2df25d07dbb3f32aceaac8771d6876808617a85bdb605c47236",
-  "current_cuboids": 93,
-  "annotation_mutations_this_review": 0,
-  "official_K2_snapshot_exported": false,
+  "current_cuboids": 92,
+  "annotation_mutations_this_review": 7,
+  "official_K2_snapshot_exported": true,
   "ready_to_lock": false,
   "quality_passed": false,
   "groups": [
@@ -23,15 +23,16 @@
         7326
       ],
       "candidate_error": "E6",
-      "approved": false,
-      "applied": false,
+      "approved": true,
+      "applied": true,
       "cases": [
         {
           "id": 7326,
           "frame": "s02f07",
           "reason": "Pedestrian chiếu vào gốc cây trên cam05/cam06, chưa thấy người tương ứng. Footprint có75 điểm từ z=-1.200 đến4.590m,46 điểm trên đỉnh hộp; chuỗi thẳng đứng nối lên thân cây. Đề nghị xóa E6, chờ MINH xác nhận ảnh."
         }
-      ]
+      ],
+      "approval_source": "Explicit MINH approval of D1 and O6 in this chat"
     },
     {
       "group": "O6",
@@ -47,8 +48,8 @@
         7351
       ],
       "candidate_error": "E8",
-      "approved": false,
-      "applied": false,
+      "approved": true,
+      "applied": true,
       "geometry_changes": false,
       "cases": [
         {
@@ -81,7 +82,8 @@
           "frame": "s04f10",
           "reason": "Car đen phía đối diện bị lan can vàng che phần thân dưới trên cam09/cam05."
         }
-      ]
+      ],
+      "approval_source": "Explicit MINH approval of D1 and O6 in this chat"
     }
   ],
   "held_cases": [
@@ -143,5 +145,7 @@
       52.2
     ],
     "decision": "Observed cluster beyond50m; do not add. ROI is not an exact center/whole-bike measurement."
-  }
+  },
+  "export": "ket-qua/snapshots/r2_L3_K2.csv",
+  "provenance": "ket-qua/thanh-vien/MINH/round2-L3-K2-provenance.json"
 }

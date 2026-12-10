@@ -1,3 +1,5 @@
+> **Đã đủ9snapshotvòng2,K2=48/65/92,total205.** Không chạy lại prompt nhậnT/K1/K2 cũ bên dưới. Xem [tích hợp hiện tại](round2-integration.md) và member_report_v1.md; chưa khóaQC/Gold/Release.
+
 # Vòng 2 - NhungAnhChang3Chan
 
 > K1 L2 đã xuất65hộp sau MINH duyệt O7; VAN nhận K2 task45/job44 theo [bàn giao mới](thanh-vien/MINH/round2-L2-K1-handoff.md). Các prompt khởi động lượtT bên dưới giữ làm lịch sử, không import lại bản cũ.

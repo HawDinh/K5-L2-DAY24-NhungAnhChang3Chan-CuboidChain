@@ -1,3 +1,5 @@
+> **Đã áp dụng sau MINH duyệt D1/O6:** xóa7326,bậtoccluded7284/7285/7287/7297/7346/7351. Đã lưu và xuất thật snapshots/r2_L3_K2.csv:92hộp; readback xác nhận hình học/lớp/mọi trường khác của các hộp còn lại giữ nguyên. Audit MINH thêm1E6+6E8,lượt3,nguồnT. Các câu chờ duyệt bên dưới là hồ sơ đề xuất; ca giới hạn bằng chứng vẫn giữ, chưa khóaQC/Release.
+
 # MINH rà K2 L3 vòng 2 — chờ duyệt D1/O6
 
 Đã nhận VU K1 commit `fee30ea` và cập nhật checkout từ `origin/main`
