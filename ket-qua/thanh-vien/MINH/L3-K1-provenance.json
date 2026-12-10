@@ -1,0 +1,36 @@
+{
+  "exported_at_utc": "2026-12-10T16:56:23.676240+00:00",
+  "stage": "r1_L3_K1",
+  "task_id": 44,
+  "job_id": 43,
+  "url": "http://localhost:8080/tasks/44/jobs/43",
+  "reviewer": "MINH",
+  "method": "AI-assisted review; three changes explicitly approved by MINH; expedited export requested",
+  "working_source": "local copy selected by MINH in chat; original online task unchanged",
+  "process_exception": "Copy-based workflow differs from RULES.md; coach acceptance not established",
+  "cuboids": 94,
+  "frames": [
+    "s01f27",
+    "s02f07",
+    "s02f42",
+    "s03f24",
+    "s04f10",
+    "s05f01"
+  ],
+  "applied_fields": 3,
+  "verified_audit_errors": 2,
+  "quality_passed": false,
+  "unresolved_local_ids": [
+    7291,
+    7313,
+    7357,
+    7374
+  ],
+  "false_positive_candidate_local_ids": [
+    7353
+  ],
+  "source_T_sha256": "265d7da0af00bb5007d6a7b75086bedd57669f147908f83dac075f9720b2502a",
+  "snapshot_sha256": "be9260313b9f61fc88f8d72070a7244614ab9df83a4c6ee55e849df72b7c4f5a",
+  "audit_id_convention": "K1 errors reference T/source IDs; future K2 errors reference K1/local IDs",
+  "snapshot": "ket-qua/snapshots/r1_L3_K1.csv"
+}

@@ -1,7 +1,7 @@
 {
   "task_id": 44,
   "job_id": 43,
-  "status": "approved_by_Minh_applied_to_local_copy",
+  "status": "local_K1_exported_user_authorized_working_copy",
   "applied": true,
   "source_snapshot_sha256": "265d7da0af00bb5007d6a7b75086bedd57669f147908f83dac075f9720b2502a",
   "changes": [
@@ -31,8 +31,10 @@
     }
   ],
   "approval_source": "Explicit approval in this chat",
-  "official_K1": false,
+  "official_K1": true,
   "original_online_task_changed": false,
   "verified_cuboids": 94,
-  "export": "ket-qua/thanh-vien/MINH/L3-local-approved.csv"
+  "export": "ket-qua/thanh-vien/MINH/L3-local-approved.csv",
+  "official_K1_scope": "local task44 only; not original online task; process exception documented",
+  "K1_export": "ket-qua/snapshots/r1_L3_K1.csv"
 }
