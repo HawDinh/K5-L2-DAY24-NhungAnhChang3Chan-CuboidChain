@@ -6,8 +6,8 @@
   "K1_published_commit": "de8d8ed",
   "input_snapshot_sha256": "fc3cad35cdcafa42cff6e4efa2421b5ccf2156de11a2c4ad1ffdc484a30ad537",
   "input_snapshot_normalized_lf_sha256": "cfc02ed95f899a19a0c2495cddaf432d1e6780a4e8693a27bbfe476824e56121",
-  "output_snapshot_sha256": "cfc02ed95f899a19a0c2495cddaf432d1e6780a4e8693a27bbfe476824e56121",
-  "count": 55,
+  "output_snapshot_sha256": "6cf7b3007577d0cc1b46ddacbbb4a4104049200f09eccfc8ac92437040b8086b",
+  "count": 51,
   "frames": [
     "s01f15",
     "s02f23",
@@ -16,14 +16,44 @@
     "s05f32",
     "s05f59"
   ],
-  "annotation_changes": 0,
-  "export_method": "read saved CVAT Django ORM via docker exec; compare CSV text with K1 after normalizing CRLF/LF; no annotation mutation or Save needed",
+  "annotation_changes": 4,
+  "export_method": "CVAT SDK DELETE; server readback verified exact four deletions and 51 remaining shapes unchanged; actual saved annotations exported",
   "AI_visual_review": "6 existing montages / 42 camera views / 6 BEV; 12 candidate BEV and longitudinal side crops",
   "visual_assets_version": "existing author T montages; exclude IDs 7230,7246,7277 already deleted by K1; candidate geometry unchanged from K1",
-  "VAN_confirmed_cases": [],
-  "pending_flag_rows": 13,
-  "pending_box_count": 12,
+  "VAN_confirmed_cases": [
+    7187,
+    7189,
+    7197,
+    7201,
+    7216,
+    7223,
+    7231,
+    7234,
+    7241,
+    7243,
+    7250,
+    7280
+  ],
+  "pending_flag_rows": 0,
+  "pending_box_count": 0,
   "full_K2_quality_signoff": false,
-  "audit": "No confirmed E1-E8 rows added; existing VAN audit retained; pending cases kept in L1-K2-pending.csv",
-  "other_tasks_modified": false
+  "audit": "12 disposition-only action rows; no verified E1-E8 classification asserted",
+  "other_tasks_modified": false,
+  "deleted_ids": [
+    7189,
+    7216,
+    7231,
+    7241
+  ],
+  "confirmed_keep_ids": [
+    7187,
+    7197,
+    7201,
+    7223,
+    7234,
+    7243,
+    7250,
+    7280
+  ],
+  "remaining_pending": "E5 candidates and full-quality review remain unresolved"
 }
