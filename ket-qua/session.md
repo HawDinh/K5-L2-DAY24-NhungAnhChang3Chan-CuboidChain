@@ -19,8 +19,27 @@ Trạng thái: đã chốt frame và lịch hai vòng ngày 10/12/2026; đã t�
 | Phần việc | Máy tác giả | Task ID | Frame theo schedule.csv |
 | --- | --- | --- | --- |
 | L1 | MINH | 43, job 42 | s01f15 s02f23 s03f06 s04f52 s05f32 s05f59 |
-| L2 | VU | CHƯA TẠO | s01f44 s02f54 s03f36 s03f50 s04f38 s05f19 |
-| L3 | VAN | CHƯA TẠO | s01f27 s02f07 s02f42 s03f24 s04f10 s05f01 |
+| L2 | VU, CVAT local máy VU | Task 39 / Job 37, http://localhost:8080/tasks/39/jobs/37 trên máy VU | s01f44 s02f54 s03f36 s03f50 s04f38 s05f19 |
+| L3 | VAN, CVAT online | https://app.cvat.ai/tasks/2827260/jobs/4813559 | s01f27 s02f07 s02f42 s03f24 s04f10 s05f01 |
+
+## Nhận bàn giao từ VU và VAN
+
+Đã fetch và ghép nhánh VU đến `2d4b2c7` (gồm `52f8308`), VAN đến `91a6b79`.
+Đây là tiếp nhận hồ sơ, chưa phải xác nhận nhãn đạt hoặc hoàn thành kiểm chéo.
+
+- VU: r0 L2 123 hộp, r1 L2 T 70 hộp; 2 hộp ngoài phạm vi 50 m cần rà (#4830, #4831). Các cờ starter #4778, #4824, #4836 (E2), #4837 (E3) là đầu vào cho VAN kiểm K1, chưa tự coi là lỗi đã xác minh.
+- VAN: r1 L3 T 94 hộp, còn thiếu r0 lịch sử. Không dựng r0 từ bản tác giả. Lưu ý s05f01 #2013981826 LOW_VISIBILITY, s01f27 #2013981746 có rx/ry khác 0, #2013981742 có cờ E2. Phải xem camera/LiDAR trước khi sửa và ghi audit.
+- Guideline v0 đã nhận đủ 6 Rule ID, nhưng **chưa chốt toàn nhóm**: R-NAC-01 đang lẫn tỷ lệ phần nhìn thấy và tỷ lệ bị che; cần VU làm rõ theo Day13 trước khi áp dụng thống nhất. Không tự suy diễn ngưỡng mới.
+- L3 dùng CVAT online khác quy trình local trong RULES.md. Ghi rõ ngoại lệ thực tế, cần coach xác nhận cách kiểm/bàn giao; localhost trên máy MINH không mở task local của VU.
+- `rule_reverse` và `rule_duplicate` hiện là đề xuất. Test tự tạo không thay thế precision/recall thực. Chưa tích hợp checks.py hoặc tính số đo toàn vòng khi thiếu snapshot/audit.
+
+Thứ tự tiếp theo của MINH:
+1. Hoàn tất sửa nhãn L1 trên job 42, Save, rồi xuất r1_L1_T.csv; không dùng r0 thay cho lượt T. Bàn giao VU kiểm K1 L1.
+2. Kiểm K1 L3 trên đúng job online của VAN khi có quyền truy cập; ghi audit MINH ngay lúc kiểm, Save và xuất r1_L3_K1.csv. Sau đó bàn giao VU kiểm K2 L3.
+3. Sau khi VAN kiểm K1 L2, MINH kiểm K2 L2 trên máy VU và xuất đúng mốc. Không bỏ lượt K2 này.
+4. Khi đủ snapshot và audit vòng 1, gom audit, tích hợp starter + hai luật đề xuất + ít nhất một luật mới của MINH, đo script_eval và audit_report rồi đưa số liệu cho VU.
+
+Chưa gửi tin nhắn thay MINH, chưa ghi lượt kiểm chưa diễn ra thành bằng chứng.
 
 ## Task L1 sẵn sàng kiểm/sửa nhãn
 
