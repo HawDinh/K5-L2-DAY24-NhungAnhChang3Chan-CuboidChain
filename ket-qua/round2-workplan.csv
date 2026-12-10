@@ -4,7 +4,7 @@ round,lat,stage,member,task_id,job_id,prerequisite,output_snapshot,status
 2,L3,T,VAN,44,43,ket-qua/snapshots/r1_L3_POST_REVIEW.csv,ket-qua/snapshots/r2_L3_T.csv,snapshot_received_review_scope_in_member_handoff
 2,L1,K1,VAN,43,42,ket-qua/snapshots/r2_L1_T.csv,ket-qua/snapshots/r2_L1_K1.csv,ready_for_VAN_after_fetch
 2,L2,K1,MINH,45,44,ket-qua/snapshots/r2_L2_T.csv,ket-qua/snapshots/r2_L2_K1.csv,saved_exported_MINH_O7_approved_ready_for_K2
-2,L3,K1,VU,44,43,ket-qua/snapshots/r2_L3_T.csv,ket-qua/snapshots/r2_L3_K1.csv,input_available_wait_current_reviewer
+2,L3,K1,VU,44,43,ket-qua/snapshots/r2_L3_T.csv,ket-qua/snapshots/r2_L3_K1.csv,snapshot_received_fee30ea_AI_assisted_scope_not_quality_signoff
 2,L1,K2,VU,43,42,ket-qua/snapshots/r2_L1_K1.csv,ket-qua/snapshots/r2_L1_K2.csv,waiting_for_predecessor
 2,L2,K2,VAN,45,44,ket-qua/snapshots/r2_L2_K1.csv,ket-qua/snapshots/r2_L2_K2.csv,ready_for_VAN_after_K1_L1_handoff
-2,L3,K2,MINH,44,43,ket-qua/snapshots/r2_L3_K1.csv,ket-qua/snapshots/r2_L3_K2.csv,waiting_for_predecessor
+2,L3,K2,MINH,44,43,ket-qua/snapshots/r2_L3_K1.csv,ket-qua/snapshots/r2_L3_K2.csv,AI_review_complete_wait_MINH_D1_O6_approval

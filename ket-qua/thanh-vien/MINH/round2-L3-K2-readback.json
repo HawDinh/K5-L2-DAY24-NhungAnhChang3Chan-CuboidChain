@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-10T19:38:06.702922+00:00",
+  "scope": "read_only_server_snapshot_consistency_not_quality",
+  "parts": [
+    {
+      "part": "L3",
+      "task_id": 44,
+      "shapes": 93,
+      "snapshot_sha256": "c82fe6cc4092ab45db348550435b96e5e0e56bb33e267947327d4d585a85609a",
+      "matches_saved_server_state": true,
+      "geometry_differences": []
+    }
+  ],
+  "temporary_read_token_removed": true
+}
