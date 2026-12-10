@@ -15,10 +15,19 @@
       "h": 3.25,
       "yaw": 4.71238898038469,
       "occluded": true,
-      "note": "Rear and roof supported by camera/LiDAR; length 10.2m estimated because front is hidden; LOW_VISIBILITY length.",
+      "note": "Rear and roof supported by camera/LiDAR; length initially estimated by AI due to hidden front. VAN reviewed the projected cuboid image and explicitly approved retaining 10.2 m on 2026-12-11; length decision closed.",
       "lidar_points_inside": 355,
       "distance": 28.9159367823351,
-      "local_id": 7445
+      "local_id": 7445,
+      "length_confirmation": {
+        "reviewer": "VAN",
+        "date": "2026-12-11",
+        "source": "Explicit user message in this chat after viewing projected cuboid image",
+        "decision": "keep length",
+        "length_m": 10.2,
+        "quote": "Văn chốt giữ chiều dài Bus #7445 là 10,2 m",
+        "scope": "Disposition approved; does not assert a new full-body measurement or full K2 signoff"
+      }
     },
     {
       "case": 2,
@@ -61,6 +70,6 @@
     3,
     5
   ],
-  "human_scope": "Object presence and add/no-label decision; numeric geometry estimated by AI",
-  "remaining_geometry_uncertainty": "Bus length/front occlusion; estimated 10.2m length, needs later refinement"
+  "human_scope": "Object presence and add/no-label decisions; VAN additionally approved Bus 7445 length 10.2m after image review; other numeric geometry estimated by AI",
+  "remaining_geometry_uncertainty": "Bus front remains occluded and initial length was estimated; retention of 10.2m is approved by VAN, no pending length decision"
 }

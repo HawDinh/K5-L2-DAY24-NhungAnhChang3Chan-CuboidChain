@@ -55,11 +55,20 @@
     7250,
     7280
   ],
-  "remaining_pending": "No unadjudicated E5 candidates from the five image groups; bus length remains an AI estimate; full K2 quality signoff not claimed",
+  "remaining_pending": "No pending decisions for the five E5 image groups or Bus 7445 length; full K2 quality signoff not claimed",
   "added_ids": [
     7445,
     7446,
     7447
   ],
-  "E5_decisions_complete": true
+  "E5_decisions_complete": true,
+  "bus_7445_length_confirmation": {
+    "reviewer": "VAN",
+    "date": "2026-12-11",
+    "source": "Explicit user message in this chat after viewing projected cuboid image",
+    "decision": "keep length",
+    "length_m": 10.2,
+    "quote": "Văn chốt giữ chiều dài Bus #7445 là 10,2 m",
+    "scope": "Disposition approved; does not assert a new full-body measurement or full K2 signoff"
+  }
 }
