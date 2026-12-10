@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "created_at_local": "2026-12-11T03:18:45.623434+07:00",
+  "annotation_revision": "POST_REVIEW_MINH_G1_G2_O1",
+  "annotation_input_status": "frozen_by_immutable_source_commit_for_QC_preparation",
+  "source_commit": "7c39eb6287493cdb432dd4d4089ff123c789b027",
+  "source_commit_url": "https://github.com/HawDinh/K5-L2-DAY24-NhungAnhChang3Chan-CuboidChain/commit/7c39eb6287493cdb432dd4d4089ff123c789b027",
+  "total_cuboids": 205,
+  "total_frames": 18,
+  "counts_by_class": {
+    "Car": 151,
+    "Bus": 6,
+    "Cyclist": 21,
+    "Pedestrian": 21,
+    "Truck": 6
+  },
+  "parts": [
+    {
+      "path": "ket-qua/snapshots/r2_L1_POST_REVIEW.csv",
+      "sha256_normalized_LF": "209e18e02b6f50516b2d7d7fdbbc0b1b86d7cee0830d886c14cec8f6c52f0a11",
+      "git_blob_oid": "53182cfd5ba0345f4f9f86b80a9e054d9e09aa42",
+      "part": "L1",
+      "task_id": 43,
+      "job_id": 42,
+      "cuboids": 48,
+      "frames": [
+        "s01f15",
+        "s02f23",
+        "s03f06",
+        "s04f52",
+        "s05f32",
+        "s05f59"
+      ],
+      "counts_by_class": {
+        "Car": 41,
+        "Bus": 1,
+        "Cyclist": 3,
+        "Pedestrian": 3
+      },
+      "radius_buckets_m": {
+        "0_to_30": 39,
+        "over_30_to_50": 9
+      }
+    },
+    {
+      "path": "ket-qua/snapshots/r2_L2_POST_REVIEW.csv",
+      "sha256_normalized_LF": "ffb727c21c55aaddfdd4ad8c413ef5ffcb34ba0faaddebe005c22c4eb8ec64b5",
+      "git_blob_oid": "e63a36cdcfa29c6c36dc9628efa9bd9b71298080",
+      "part": "L2",
+      "task_id": 45,
+      "job_id": 44,
+      "cuboids": 65,
+      "frames": [
+        "s01f44",
+        "s02f54",
+        "s03f36",
+        "s03f50",
+        "s04f38",
+        "s05f19"
+      ],
+      "counts_by_class": {
+        "Car": 45,
+        "Cyclist": 14,
+        "Pedestrian": 1,
+        "Truck": 4,
+        "Bus": 1
+      },
+      "radius_buckets_m": {
+        "0_to_30": 50,
+        "over_30_to_50": 15
+      }
+    },
+    {
+      "path": "ket-qua/snapshots/r2_L3_POST_REVIEW.csv",
+      "sha256_normalized_LF": "9b96f2f8d5b9a82d67e8b6a3138df2fe58184a06dcbfad788942d475872bdbf3",
+      "git_blob_oid": "c4d9f21049802c09245d16e8073241deb32be925",
+      "part": "L3",
+      "task_id": 44,
+      "job_id": 43,
+      "cuboids": 92,
+      "frames": [
+        "s01f27",
+        "s02f07",
+        "s02f42",
+        "s03f24",
+        "s04f10",
+        "s05f01"
+      ],
+      "counts_by_class": {
+        "Car": 65,
+        "Truck": 2,
+        "Pedestrian": 17,
+        "Cyclist": 4,
+        "Bus": 4
+      },
+      "radius_buckets_m": {
+        "0_to_30": 48,
+        "over_30_to_50": 44
+      }
+    }
+  ],
+  "guideline": {
+    "path": "ket-qua/guideline_v1.md",
+    "sha256_normalized_LF": "8de46837c88bf215627afdaf250ade8f37c7bd74f7dcfc7d5f8709ec52d2884a",
+    "git_blob_oid": "278593ce420e0debbecfd002d6db55805771d9af"
+  },
+  "schedule": {
+    "path": "ket-qua/schedule_r2.csv",
+    "sha256_normalized_LF": "498670160c334667feb5425add50ab97a0411ca712b8d47332ff5b453bee605d",
+    "git_blob_oid": "0abc2dc8940b1429ef97e41f9e14f108140450d3"
+  },
+  "frames": {
+    "path": "ket-qua/frames.txt",
+    "sha256_normalized_LF": "b596b35ea99393386131a0b6e832120dda38e032929f001e92c935be63029940",
+    "git_blob_oid": "d194a014ebd3415db04c9ea6d5b85d77c4b29898"
+  },
+  "checks": {
+    "path": "ket-qua/checks.py",
+    "sha256_normalized_LF": "bfacec90ea00d5629bb7ff26c479bdc668d4e869b1cc0a7c394cd3d9ec846af5",
+    "git_blob_oid": "14cb0c4e9dabbeee6c7241aa1561fa90a7f82b27"
+  },
+  "provenance": {
+    "path": "ket-qua/thanh-vien/MINH/post-K2-approved-provenance.json",
+    "sha256_normalized_LF": "2f66947ab0556cc57eef54b6ec7e7cdce42166a5de639766e35f68ecf43f8607",
+    "git_blob_oid": "d50d9ca84e321831b8469bef31b621be6cfad95b"
+  },
+  "historical_K2_or_PRE_QC_CONFIRM_are_not_current_annotation_inputs": true,
+  "VAN_pre_QC_confirmation_commit": "a6910c3",
+  "later_MINH_approval_supersedes_only": [
+    "7392.l",
+    "7392.occluded",
+    "7243.l",
+    "7243.w"
+  ],
+  "official_QC_status": "HOLD_not_performed",
+  "QC5_samples_selected": false,
+  "QC5_cuboids_checked": 0,
+  "QC5_frames_scanned": 0,
+  "sampling_seed_proposed": 2026121005,
+  "effective_guideline": "v0 rules retained in guideline_v1 while CR approval pending",
+  "coach_CR_approval_received": false,
+  "coach_hard_frames": null,
+  "Gold_received": false,
+  "historical_r0_L3_available": false,
+  "quality_passed": false,
+  "Release": false,
+  "revision_policy": "If snapshots or guideline change, create a new committed revision and manifest before sampling; preserve this immutable source commit."
+}

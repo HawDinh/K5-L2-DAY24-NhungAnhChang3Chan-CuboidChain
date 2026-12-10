@@ -1,3 +1,5 @@
+> Phiên bản nhãn chuẩn bị QC5 được chốt tại commit **[7c39eb6](https://github.com/HawDinh/K5-L2-DAY24-NhungAnhChang3Chan-CuboidChain/commit/7c39eb6287493cdb432dd4d4089ff123c789b027)**. Kiểm đúng hashes trong qc5-input-manifest.json; chưa thực hiện QC5 hoặc ký chất lượng.
+
 # Bản sau sửa và đầu vào chuẩn bị QC5 — 11/12/2026
 
 Đã tích hợp Văn `a6910c3` và áp dụng G1/G2/O1 theo Minh duyệt. Đã Save qua SDK,
