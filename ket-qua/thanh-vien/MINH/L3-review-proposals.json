@@ -1,0 +1,33 @@
+{
+  "task_id": 44,
+  "job_id": 43,
+  "status": "pending_Minh_approval",
+  "applied": false,
+  "source_snapshot_sha256": "265d7da0af00bb5007d6a7b75086bedd57669f147908f83dac075f9720b2502a",
+  "changes": [
+    {
+      "frame": "s01f27",
+      "local_id": 7295,
+      "source_id": 2013981746,
+      "field": "rx",
+      "old": 0.03,
+      "new": 0.0
+    },
+    {
+      "frame": "s01f27",
+      "local_id": 7291,
+      "source_id": 2013981742,
+      "field": "occluded",
+      "old": false,
+      "new": true
+    },
+    {
+      "frame": "s02f42",
+      "local_id": 7334,
+      "source_id": 2013981786,
+      "field": "yaw",
+      "old": 1.47,
+      "new": 4.611592653589793
+    }
+  ]
+}
