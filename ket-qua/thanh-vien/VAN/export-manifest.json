@@ -1,0 +1,23 @@
+{
+  "task_id": 2827260,
+  "job_id": 4813559,
+  "stage": "r1_L3_T",
+  "source_zip_sha256": "69a01fcbb9adf0ef15073df8c20651b0b8856a095fb6649d657a753090471cbe",
+  "snapshot_sha256": "a7c2b68bcc43e7cb8c4725ede7c894b22fb198b965a8f91345e7499d7d519cc6",
+  "rows": 94,
+  "counts": {
+    "s01f27": 20,
+    "s02f07": 30,
+    "s02f42": 9,
+    "s03f24": 8,
+    "s04f10": 16,
+    "s05f01": 11
+  },
+  "id_method": "CVAT rendered annotation response; unique frame and center match to Datumaro export; IDs are server IDs",
+  "precision": "Datumaro export rounds geometry to 0.01; rx/ry preserved as extra columns",
+  "tilted_shapes_pending_review": [
+    2013981746
+  ],
+  "not_r0": true,
+  "not_K1_K2": true
+}
