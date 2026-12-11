@@ -1,0 +1,9 @@
+stage,lat,frame,box_id,action,ma_loi,muc,nguon_loi,before,after,approver,actual_operator,included_in_historical_T_K1_K2_audit,evidence
+POST_QC_MINH_CORRECTION,L1,s03f06,7226,set_occluded_1,E8,nhe,PL,0,1,MINH,AI assisting MINH via SDK,no,"cam07/cam08: cây thấp che phần bánh/chân và thân dưới của người+xe, trong khi occluded=0."
+POST_QC_MINH_CORRECTION,L1,s04f52,7239,set_occluded_1,E8,nhe,PL,0,1,MINH,AI assisting MINH via SDK,no,cam03/cam01/cam06: lan can vàng che phần dưới xe phía đối diện; occluded vẫn0.
+POST_QC_MINH_CORRECTION,L2,s01f44,7381,set_occluded_1,E8,nhe,PL,0,1,MINH,AI assisting MINH via SDK,no,"cam03/cam01/cam06: xe xa chỉ lộ phần trên qua nhiều xe gần; thân xe bị che đáng kể, occluded0."
+POST_QC_MINH_CORRECTION,L2,s01f44,7383,set_occluded_1,E8,nhe,T,0,1,MINH,AI assisting MINH via SDK,no,cam03/cam01/cam07: người/xe ở bãi xe bị cây/trụ/cây thấp che; occluded0. Tư thế đi hay dắt xe còn cần phân xử riêng.
+POST_QC_MINH_CORRECTION,L2,s03f50,7418,set_occluded_1,E8,nhe,T,0,1,MINH,AI assisting MINH via SDK,no,cam03/cam01/cam06: dải cây che phần lớn thân dưới Bus; occluded0.
+POST_QC_MINH_CORRECTION,L2,s04f38,7422,set_occluded_1,E8,nhe,PL,0,1,MINH,AI assisting MINH via SDK,no,cam03/cam01/cam06: lan can vàng che phần dưới Car trắng phía đối diện; occluded0.
+POST_QC_MINH_CORRECTION,L3,s01f27,7299,delete_by_MINH_decision,,,,existing_cuboid,deleted,MINH,AI assisting MINH via SDK,no,Explicit downloaded MINH note: bỏ nhãn; deletion event is not automatically an E6 classification
+POST_QC_MINH_CORRECTION,L3,s03f24,7343,delete_by_MINH_decision,,,,existing_cuboid,deleted,MINH,AI assisting MINH via SDK,no,Explicit downloaded MINH note: bỏ nhãn; deletion event is not automatically an E6 classification

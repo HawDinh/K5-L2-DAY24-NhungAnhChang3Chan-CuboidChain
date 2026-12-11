@@ -1,3 +1,7 @@
+> Hiện tại: đã Save phiếu Minh duyệt, xuất203hộp (48/65/90),6occluded+2xóa; các thao tác giữ đã đóng. qc5.csv có60mẫu,3frame; GoldN/A, HOLD. Xem completion-status.md và qc5-current-input-manifest.json. Các đoạn dưới giữ lịch sử.
+
+> Cập nhật 11/12/2026: Minh truyền đạt coach xác nhận không có Gold; các chỉ tiêu Gold là N/A, xem gold_report.md. Đã chuẩn bị cục bộ 60 mẫu AI / 3 frame và ảnh duyệt, chưa sửa nhãn hoặc đưa vào QC chính thức. Trạng thái HOLD; xem thanh-vien/MINH/final-review-status.md. Các cập nhật dưới giữ lịch sử.
+
 > Đã áp dụng G1/G2/O1 Minh duyệt, tích hợp Văn a6910c3 và xuất POST_REVIEW thật: L1=48,L2=65,L3=92,tổng205. #7243 L0,6/W0,7m;#7392 L0,8m/occluded1;mọi trường khác giữ. K2/PRE_QC_CONFIRM và audit17dòng không đổi; log bổ sung củaMINH riêng. Còn13cờ ứng viên. Phiên bản đầu vào chuẩn bịQC5 tại qc5-input-manifest.json; chưa QC5/Gold/Release. Xác nhận Văn về hình học7392 là mốc trước sửa, không gán thành duyệt bản mới.
 
 > Rà bổ sung sauK2 đã nhận001ecba/37c8aca (15quyết địnhL1 củaMINH). Đã rà15cờ trên14ID; đề nghị G1:7392 L0.8m,G2:7243 L0.6/W0.7m,O1:7392 occluded1. ChờMINH duyệt tại thanh-vien/MINH/post-K2-flags-review.md; chưa sửaCVAT/snapshot/audit. Giữ205hộp và các quyết định cũ. Các giới hạn bằng chứng vẫn còn, chưa khóaQC/Gold/Release.

@@ -1,3 +1,5 @@
+> Hiện tại: đã Save phiếu Minh duyệt, xuất203hộp (48/65/90),6occluded+2xóa; các thao tác giữ đã đóng. qc5.csv có60mẫu,3frame; GoldN/A, HOLD. Xem completion-status.md và qc5-current-input-manifest.json. Các đoạn dưới giữ lịch sử.
+
 > Bộ POST_REVIEW sau G1/G2/O1 có13cờ ứng viên (8/2/3), tại post-review-flags.csv; hai cờ E3 của7243/7392 hết. Bộ K2 lịch sử và số đo script_eval_r2 vẫn giữ nguyên, không đo lại audit trên nhãn đã sửa.
 
 > Vòng2 đã đo trên6snapshotT/K1 trước sửa:16lỗi so được,1E5 ngoài mẫu,28cờ,0khớp;recall/precision tối thiểu=0 trên audit hiện có,khôngphảiGold. K2còn15cờ ứng viên(9/3/3),có7392/E3 sau đổiPedestrian. Xem script_eval_r2.json,flags_eval_r2.csv,round2-K2-flags.csv và member_report_v1.md. Các số vòng1 bên dưới giữ lịch sử.

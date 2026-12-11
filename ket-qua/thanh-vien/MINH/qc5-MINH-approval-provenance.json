@@ -1,0 +1,115 @@
+{
+  "stage": "POST_QC_MINH_APPROVED_CORRECTIONS",
+  "status": "saved_read_back_exported_not_quality_Release",
+  "approval_file_sha256": "78eade58ec55e31e732dd61213018dfef8de882ce4a7fab6058de84a2b98cf34",
+  "approval_source": "MINH downloaded JSON plus explicit chat clarification and exclusive-writer confirmation",
+  "actual_operator": "AI assisting MINH via CVAT SDK",
+  "assigned_K1_K2_history_unchanged": true,
+  "parts": [
+    {
+      "part": "L1",
+      "task_id": 43,
+      "job_id": 42,
+      "before": 48,
+      "after": 48,
+      "occluded_0_to_1_ids": [
+        7226,
+        7239
+      ],
+      "deleted_ids": [],
+      "all_surviving_geometry_classes_and_unrelated_fields_unchanged": true,
+      "real_server_readback_exact_expected": true,
+      "counts_by_frame": {
+        "s01f15": 6,
+        "s02f23": 12,
+        "s03f06": 10,
+        "s04f52": 9,
+        "s05f32": 7,
+        "s05f59": 4
+      },
+      "counts_by_class": {
+        "Car": 41,
+        "Bus": 1,
+        "Pedestrian": 3,
+        "Cyclist": 3
+      },
+      "snapshot": "ket-qua/snapshots/r2_L1_POST_MINH_QC_APPROVAL.csv",
+      "snapshot_sha256_bytes": "85264246cc34a0c4bcc0a63f57dc2e92235a3b9b7069d4980dc2c5950a779404",
+      "snapshot_sha256_normalized_LF": "423fe40e0e26db3212650e9985e3bbcd5241737d31e7a492aa16bb509583d0c0"
+    },
+    {
+      "part": "L2",
+      "task_id": 45,
+      "job_id": 44,
+      "before": 65,
+      "after": 65,
+      "occluded_0_to_1_ids": [
+        7381,
+        7383,
+        7418,
+        7422
+      ],
+      "deleted_ids": [],
+      "all_surviving_geometry_classes_and_unrelated_fields_unchanged": true,
+      "real_server_readback_exact_expected": true,
+      "counts_by_frame": {
+        "s01f44": 21,
+        "s02f54": 7,
+        "s03f36": 4,
+        "s03f50": 10,
+        "s04f38": 12,
+        "s05f19": 11
+      },
+      "counts_by_class": {
+        "Car": 45,
+        "Cyclist": 14,
+        "Truck": 4,
+        "Pedestrian": 1,
+        "Bus": 1
+      },
+      "snapshot": "ket-qua/snapshots/r2_L2_POST_MINH_QC_APPROVAL.csv",
+      "snapshot_sha256_bytes": "de821e58f6411b5ac94d7028b173605179f024948eb03eb433e30a27be7d12e7",
+      "snapshot_sha256_normalized_LF": "57c725023ea132bfd6f73e273191dfb03844fb900f14979caf738848671dd3a0"
+    },
+    {
+      "part": "L3",
+      "task_id": 44,
+      "job_id": 43,
+      "before": 92,
+      "after": 90,
+      "occluded_0_to_1_ids": [],
+      "deleted_ids": [
+        7299,
+        7343
+      ],
+      "all_surviving_geometry_classes_and_unrelated_fields_unchanged": true,
+      "real_server_readback_exact_expected": true,
+      "counts_by_frame": {
+        "s01f27": 19,
+        "s02f07": 28,
+        "s02f42": 9,
+        "s03f24": 7,
+        "s04f10": 16,
+        "s05f01": 11
+      },
+      "counts_by_class": {
+        "Car": 64,
+        "Pedestrian": 16,
+        "Truck": 2,
+        "Cyclist": 4,
+        "Bus": 4
+      },
+      "snapshot": "ket-qua/snapshots/r2_L3_POST_MINH_QC_APPROVAL.csv",
+      "snapshot_sha256_bytes": "0f2625e7d649c4a132a29bf92213363fec4ce705894ae9edef57c5c80551fbc6",
+      "snapshot_sha256_normalized_LF": "5f377bae1836e47681226a00ad229bcef35eaec52dce1200037fb5893edcf614"
+    }
+  ],
+  "E5_BLUE": "MINH rejects adding candidate; no existing cuboid to delete; no claim of verified frame-wide absence",
+  "Gold": "not_available_coach_confirmed_via_MINH",
+  "quality_passed": false,
+  "Release": false,
+  "saved_at_utc": "2026-12-11T04:38:42.746993+00:00",
+  "temporary_write_token_removed": true,
+  "total_cuboids": 203,
+  "old_snapshots_and_round_audits_preserved": true
+}

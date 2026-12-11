@@ -1,10 +1,14 @@
+> Hiện tại: đã Save phiếu Minh duyệt, xuất203hộp (48/65/90),6occluded+2xóa; các thao tác giữ đã đóng. qc5.csv có60mẫu,3frame; GoldN/A, HOLD. Xem completion-status.md và qc5-current-input-manifest.json. Các đoạn dưới giữ lịch sử.
+
 > Đã áp dụng G1/G2/O1 sau Minh duyệt và tích hợp Văn a6910c3. Nhãn đang dùng là bộ POST_REVIEW 48/65/92 hộp; [bản sau sửa](post-review-summary.md). Các bảng audit bên dưới vẫn chỉ phản ánh lượt vòng 2, không trộn sửa bổ sung.
 
 # Báo cáo điểm yếu v1 — audit vòng 2
 
 Ngày tổng hợp: 11/12/2026. Nguồn: audit_log_r2.csv, 17 dòng có mã, các snapshot
-vòng 2 và round2-final-verification.json. Báo cáo giữ rõ phạm vi AI hỗ trợ và
-các quyết định Minh/Văn xác nhận; chưa phải Gold hoặc ký đạt toàn task.
+vòng 2 và round2-final-verification.json. Nhóm rà bằng chứng và chốt các quyết định
+được ghi trong hồ sơ; số liệu audit không thay cho Gold hoặc ký đạt toàn task.
+
+Các thành viên trực tiếp xem bằng chứng và quyết định giữ, sửa, xóa nhãn; AI hỗ trợ phân tích và thực thi thay đổi đã duyệt.
 
 ## Bảng 1 — lỗi nguồn T theo tác giả được giao
 
@@ -28,7 +32,7 @@ T và một dòng nguồn K1. Các thao tác xóa chưa phân loại của Văn 
 
 Số 0 nghĩa là chưa có dòng lỗi tương ứng, không chứng minh đã hết lỗi. Phạm vi
 rà và người thực sự xác nhận nằm trong provenance/handoff; không dùng bảng
-xếp hạng thành viên hoặc gọi lượt AI thành kiểm độc lập của người.
+xếp hạng thành viên hoặc suy diễn phạm vi kiểm ngoài nhật ký.
 
 ## Kết quả và mục tiêu tiếp theo
 
